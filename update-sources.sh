@@ -84,10 +84,11 @@ output sury_revision="$sury_rev"
 output revision="$revision"
 
 # Changelog entries newer than the pinned revision.
-tar -xJOf "$work/$debian_tar" debian/changelog | awk -v cur="$current_base" '
+tar -xJOf "$work/$debian_tar" debian/changelog > "$work/changelog"
+awk -v cur="$current_base" '
   /^php7\.4 \(/ {
     v = $2; gsub(/[()]/, "", v); sub(/^[0-9]+:/, "", v); sub(/\+.*/, "", v)
     if (v == cur) exit
   }
   { print }
-  NR >= 300 { exit }'
+  NR >= 300 { exit }' "$work/changelog"
