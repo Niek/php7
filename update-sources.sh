@@ -17,9 +17,13 @@ fetch() { curl -fsSL --retry 3 "$1" -o "$2"; }
 log() { echo "$*" >&2; }
 output() { [ -z "${GITHUB_OUTPUT:-}" ] || echo "$1" >> "$GITHUB_OUTPUT"; }
 
+# The CDN can serve a fresh InRelease with a stale Sources.gz, and Sury has no
+# by-hash files. A query string bypasses the cache for both index files.
+nocache="?$(date +%s)"
+
 # Verify the repository index signature, then only trust the signed content.
 fetch "$base/apt.gpg" "$work/sury.gpg"
-fetch "$base/dists/$suite/InRelease" "$work/InRelease"
+fetch "$base/dists/$suite/InRelease$nocache" "$work/InRelease"
 gpgv --keyring "$work/sury.gpg" --status-fd 3 --output "$work/Release" "$work/InRelease" \
   3>"$work/status" 2>/dev/null || true
 awk -v fpr="$key_fpr" '$2 == "VALIDSIG" && $NF == fpr { ok = 1 } END { exit !ok }' "$work/status" ||
@@ -28,7 +32,7 @@ awk -v fpr="$key_fpr" '$2 == "VALIDSIG" && $NF == fpr { ok = 1 } END { exit !ok 
 sources_sha=$(awk '/^SHA256:/ { s = 1; next } /^[^ ]/ { s = 0 }
   s && $3 == "main/source/Sources.gz" { print $1 }' "$work/Release")
 [ -n "$sources_sha" ] || { log "Sources.gz is missing from the signed index"; exit 1; }
-fetch "$base/dists/$suite/main/source/Sources.gz" "$work/Sources.gz"
+fetch "$base/dists/$suite/main/source/Sources.gz$nocache" "$work/Sources.gz"
 echo "$sources_sha  $work/Sources.gz" | sha256sum -c --quiet
 
 # Each php7.4 source stanza as "version<TAB>sha256 filename..." lines.
