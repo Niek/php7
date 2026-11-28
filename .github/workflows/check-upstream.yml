@@ -1,0 +1,74 @@
+name: Check upstream sources
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: check-upstream
+
+jobs:
+  check:
+    if: github.repository == 'Niek/php7'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Look for a newer Sury source package
+        id: update
+        run: ./update-sources.sh > "$RUNNER_TEMP/changelog.txt"
+      - name: Open a pull request
+        if: steps.update.outputs.changed == 'true'
+        env:
+          VERSION: ${{ steps.update.outputs.version }}
+          SURY_REVISION: ${{ steps.update.outputs.sury_revision }}
+          REVISION: ${{ steps.update.outputs.revision }}
+        run: |
+          branch="sury-${VERSION%%+*}"
+          if git ls-remote --exit-code --heads origin "$branch" > /dev/null; then
+            echo "::notice::Branch $branch already exists; skipping."
+            exit 0
+          fi
+          title="Build from Sury PHP ${VERSION%%-*} revision $SURY_REVISION"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898828+github-actions[bot]@users.noreply.github.com'
+          git checkout -b "$branch"
+          git commit -am "$title" -m "Pin Sury's $VERSION source package and bump REVISION to $REVISION."
+          git push origin "$branch"
+          {
+            echo "Sury published a newer PHP 7.4 source package: \`$VERSION\`."
+            echo
+            echo "This pins its sources, bumps \`REVISION\` to $REVISION and updates the revision in the README."
+            echo
+            echo '### Changelog since the pinned revision'
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/changelog.txt"
+            echo '```'
+            echo
+            echo '### Before releasing'
+            echo
+            echo "- [ ] Builds pass for every target"
+            echo "- [ ] README \"What changes\" lists any new CVEs"
+            echo "- [ ] After merging, push tag \`v7.4.33-$REVISION\`"
+          } > "$RUNNER_TEMP/body.md"
+          gh pr create --base "$GITHUB_REF_NAME" --head "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          # Pull requests opened with GITHUB_TOKEN don't trigger workflows; start the build directly.
+          gh workflow run build.yml --ref "$branch"
+      - name: Keep the schedule enabled
+        if: github.event_name == 'schedule'
+        run: |
+          # GitHub disables scheduled workflows after 60 days without repository activity.
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/check-upstream.yml/enable" ||
+            echo '::warning::Could not re-enable the scheduled workflow.'
