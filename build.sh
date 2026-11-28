@@ -63,7 +63,7 @@ export DEB_BUILD_PROFILES=nocheck
 export DEBFULLNAME='php7 contributors' DEBEMAIL='noreply@github.com'
 # Keep Sury's epoch and revision (e.g. 1:7.4.33-37) so newer Sury sources sort higher.
 sury_version=$(dpkg-parsechangelog -S Version)
-dch --newversion "${sury_version%%+*}+php7.${REVISION:-1}~${TARGET}.1" --distribution "$codename" \
+dch --newversion "${sury_version%%+*}+php7.$(cat /repo/REVISION)~${TARGET}.1" --distribution "$codename" \
   'Rebuild Sury security backports for this distribution.'
 mk-build-deps --install --remove --tool 'apt-get -y --no-install-recommends' debian/control
 dpkg-buildpackage -us -uc -b -j"${JOBS:-4}"

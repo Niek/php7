@@ -72,7 +72,7 @@ A daily workflow checks Sury's signed repository for a newer PHP 7.4 source
 package. When there is one, it runs `update-sources.sh` and opens a pull request
 with the new changelog entries, then starts the builds for it.
 
-Every push and pull request builds all releases. To publish, set `REVISION` in
-`.github/workflows/build.yml` and push the matching tag, for example
+Every push and pull request builds all releases. To publish, set the number in
+`REVISION` and push the matching tag, for example
 `v7.4.33-1`. The packages, build logs, checksums and source are attached to the
 GitHub release once all builds succeed.

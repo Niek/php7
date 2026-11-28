@@ -72,10 +72,9 @@ debian_tar=$(awk '$2 ~ /\.debian\.tar\.[a-z]+$/ { print $2 }' sources.sha256)
 fetch "$base/pool/main/p/php7.4/$debian_tar" "$work/$debian_tar"
 (cd "$work" && grep -F "  $debian_tar" "$OLDPWD/sources.sha256" | sha256sum -c --quiet)
 
-revision=$(sed -n "s/^  REVISION: '\([0-9]*\)'$/\1/p" .github/workflows/build.yml)
-[ -n "$revision" ] || { log "REVISION not found in build.yml"; exit 1; }
-revision=$((revision + 1))
-sed -i "s/^  REVISION: '[0-9]*'$/  REVISION: '$revision'/" .github/workflows/build.yml
+# REVISION lives outside .github/workflows: GITHUB_TOKEN can't push workflow changes.
+revision=$(($(cat REVISION) + 1))
+echo "$revision" > REVISION
 sed -i -E "s/(Sury's PHP )[0-9.]+( revision )[0-9]+/\1$upstream\2$sury_rev/g" README.md
 
 output changed=true
