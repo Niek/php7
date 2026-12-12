@@ -40,8 +40,11 @@ sed -i 's/#include "secure_dns_telemetry.h"/#ifdef TELEMETRY_HOST\n#include "sec
 
 # Keep Sury's packaging, including extensions, FPM units, pools and maintainer
 # scripts. Adjust only compatibility with the target's native build tools/libs.
-sed -i 's/php-common (>= 1:81~)/php-common (>= 1:35)/g' debian/control debian/control.in debian/php-module.control.in
+sed -i 's/php-common (>= 2:103~)/php-common (>= 1:35)/g' \
+  debian/control debian/control.in debian/php-module.control.in
 if [ "$VERSION_ID" = 16.04 ]; then
+  # Xenial's systemd 229 ignores commands with the '+' prefix added in 231.
+  sed -i 's|=-+/usr/lib/php/php-fpm-socket-helper|=-/usr/lib/php/php-fpm-socket-helper|' debian/php-fpm.service
   apt-get install -y --no-install-recommends -t xenial-backports debhelper
 fi
 # Use bundled PCRE2 where the distro predates PHP 7.4's required library API.
@@ -67,6 +70,16 @@ dch --newversion "${sury_version%%+*}+php7.$(cat /repo/REVISION)~${TARGET}.1" --
   'Rebuild Sury security backports for this distribution.'
 mk-build-deps --install --remove --tool 'apt-get -y --no-install-recommends' debian/control
 dpkg-buildpackage -us -uc -b -j"${JOBS:-4}"
+
+# Check the generated module dependencies against this release's php-common.
+apt-get -s --no-install-recommends install /build/php7.4-common_*.deb
+if [ "$VERSION_ID" = 16.04 ]; then
+  dpkg-deb -x /build/php7.4-fpm_*.deb /build/check-fpm
+  unit=/build/check-fpm/lib/systemd/system/php7.4-fpm.service
+  grep -F 'ExecStartPost=-/usr/lib/php/php-fpm-socket-helper install ' "$unit"
+  grep -F 'ExecStopPost=-/usr/lib/php/php-fpm-socket-helper remove ' "$unit"
+fi
+
 cp /build/*.deb /out/
 find /build -maxdepth 1 -type f \( -name '*.buildinfo' -o -name '*.changes' \) -exec cp {} /out/ \;
 dpkg-query -W -f='${binary:Package}\t${Version}\n' > /out/build-dependencies.txt
