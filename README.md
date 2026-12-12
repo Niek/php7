@@ -40,7 +40,7 @@ When it finishes, restart PHP-FPM, Apache or any other long-running PHP process.
 
 ## What changes
 
-- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 38, including:
+- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 41, including:
   - CVE-2026-109618 and CVE-2026-109619 (remote code execution), using the
     [official upstream backports](https://github.com/php/php-src/archive/refs/heads/PHP-7.4-CVE-2026-109618-109619.zip)
   - CVE-2026-129496, CVE-2026-126714 and CVE-2026-115560 (remote code execution
