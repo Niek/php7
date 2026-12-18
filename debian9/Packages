@@ -1,0 +1,1662 @@
+Package: libapache2-mod-php7.4-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6880
+Depends: libapache2-mod-php7.4 (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6455258
+MD5sum: a7228d1ccb4ba346e24a6744dfe37d21
+SHA1: 674f4d1333bbe6f7c5a2c2e9a2fecbddb92634f5
+SHA256: 824f27c00ba572c57fe38ea440af65d0964138b45ddb7aa6306c35157fdef92c
+SHA512: 7b0d00e4ac2f2d4d5f9dbd618f1849c7aebfbbece724d5cea849323fbdc0a28965d5a126ba1c55730a1db4a6a322946fb57dcf3c21669a2093756ad688f2d116
+Homepage: https://www.php.net/
+Description: Debug symbols for libapache2-mod-php7.4
+Build-Ids: 6a91a092dcada512acc5ef5683867c973362f1a6
+
+Package: libapache2-mod-php7.4
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: httpd
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5083
+Provides: libapache2-mod-php, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Recommends: apache2
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1521396
+MD5sum: 0fd4ee1080da3205446e2e5d7b8b2c5d
+SHA1: e12bb1769a2d1804fa631a9a6d007e3c2b1d8446
+SHA256: bdc92ad87f9e6912dd13b17ff4c9a08f510380e2fa4615a684dd2aeafb82f69e
+SHA512: e876166795b3b400bed04bc5e1af7489f894663872cf5233e3b4809720ef82c426e4e327cb9f283640e8861da145608b940346ade0a5ad45096a33ef2fa0ee2e
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (Apache 2 module)
+ This package provides the PHP module for the Apache 2 webserver (as
+ found in the apache2-mpm-prefork package).  Please note that this package
+ ONLY works with Apache's prefork MPM, as it is not compiled thread-safe.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: libphp7.4-embed-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6836
+Depends: libphp7.4-embed (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/libphp7.4-embed-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6411876
+MD5sum: eed278254a2867a19aa3cebbc8b67f16
+SHA1: 15feea96f28f23b1d457812a1ddbdc5fe04b87ba
+SHA256: 2e6197316f32483d4af2ab7541f3b16d4e8fcdcb5d46ec1662dfaa6d20d6fddf
+SHA512: 85df70bb54672bae404762a9c9d614943781bd66333d437d5be644aa011e4ed578620d547f530a111ca22253624c0f4ef1e532fcb2ac3f6d0036ef3dd9331081
+Homepage: https://www.php.net/
+Description: Debug symbols for libphp7.4-embed
+Build-Ids: 29b9d885ba6b2b4ca98c7908c0731099def1a2b2
+
+Package: libphp7.4-embed
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5072
+Provides: libphp-embed, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, tzdata, ucf, libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/libphp7.4-embed_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1519514
+MD5sum: dee194e11b2cfe8afe34292f7c7044bc
+SHA1: 5a980334cb5f0bd6a057df0821dd5eac844e745f
+SHA256: 803ad0f5b8cf1cca6a4f09c0a39314380c83475514f848e3b271727ac6e4f813
+SHA512: 4edd70ed202d92668bdb50f196b015676233270ebe3a3776959d00b268d6dfd6dfb0c0761de6641b464e9b12aa69d202c742cc89c349cf591675060322b6ed2c
+Homepage: https://www.php.net/
+Description: HTML-embedded scripting language (Embedded SAPI library)
+ This package provides the library /usr/lib/libphp7.4.so which can
+ be used by application developers to embed PHP scripting functionality.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ WARNING: The embed SAPI is experimental and there's no guarantee that
+ the API/ABI will be kept compatible even between minor releases.  You
+ have been warned.
+
+Package: php7.4-bcmath-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 179
+Depends: php7.4-bcmath (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-bcmath-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 149256
+MD5sum: 37a55f23506ed48e1967c28c0dc6da68
+SHA1: 7d165865f1837ac8027d869e15a0252a11d33d70
+SHA256: 50d08d41c46fe5340cca67f554ca6cf481353ecdb0be4a9998895bfd161357b4
+SHA512: 460a1dbaa3e10d044e2f4d3aad7802f83455d59635c1ff0554290ca799687f8348c7e4f72e42a83046544ff2198d4a8499ee44797f02cf345af4da36d6e6778c
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-bcmath
+Build-Ids: 479a13611d5c1103ba1bd0349f1951cbb9f3df9e
+
+Package: php7.4-bcmath
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Provides: php-bcmath
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-bcmath_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 14624
+MD5sum: 9081e386cd03724f78715a7e4d600616
+SHA1: 00507f373568a5fe7ce0c0b8b3c2191096ba6efd
+SHA256: 6006835cc0a8d2866ca8308683422249b7dd998c58a87d7a4801ce24074a3f32
+SHA512: 56f5ea334d505d95a40d27873ad018758be7ea69645e9e9ae6e14c9a11a2766c9ea189c93a0d620711cd75d36cb050674c653e5231abbf5583274c648a6319ad
+Homepage: https://www.php.net/
+Description: Bcmath module for PHP
+ This package provides the Bcmath module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-bz2-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 61
+Depends: php7.4-bz2 (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-bz2-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 44600
+MD5sum: 6bb052d4f6b0ab80a1e4fd72cda5aa39
+SHA1: 7949d8713249c5128a9f06b8d140cbc1f78d1bab
+SHA256: 69c34a380666a84adbc164f5dbf76d3cf27be4b9b358105b0dfb9ea74f211d3e
+SHA512: cd63b24f068a37d447a56cee293299da260df81a315a14ba8d3028d6af97705583808a34ccff2cf8ce94fe70d4f78ec094388b889c632c76b0adfe568d2a8718
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-bz2
+Build-Ids: 1d4a4fc42b6dcd24994c177735f178fdbfcf7263
+
+Package: php7.4-bz2
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 51
+Provides: php-bz2
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libbz2-1.0, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-bz2_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 9732
+MD5sum: 31c9c9f3da1fe2e4d49c3cbe461fad08
+SHA1: 796ca7beeb0bb2820df84386d5a371eca2323290
+SHA256: 08fb173afdc2727019f51564187e187c7ba1255fa9e0c3270e4b3161a168892a
+SHA512: 2f1d460ea05e241d4f2cd8b60dde911d0528274c1eb04b8fc7a7a814991c56a8be07dc2b1baea64d80b752c834a4098f80129ffab2f4dd17c6a6fee0b815b625
+Homepage: https://www.php.net/
+Description: bzip2 module for PHP
+ This package provides the bzip2 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-cgi-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6894
+Depends: php7.4-cgi (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-cgi-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6466978
+MD5sum: 6993668861ffedb22c1a87b770b2d041
+SHA1: 85c0af84946065d0f000ff800e7c7ae831428c79
+SHA256: a7bba6b5f55e71602696d0f9809e1b7626d31e876178c93a30350dc4060b7734
+SHA512: 7d1e7efb10fb56173af262c7941fb9cc1e7a7f9acd5d48615f161c67fa6b1b10d8c4b8b1822008757b780d968a82275953fe5ab5d693b3cf00997fc061acd302
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-cgi
+Build-Ids: 3d4a8302dab13b72ef6b3c04b682a2bf2f723936 3d4a8302dab13b72ef6b3c04b682a2bf2f723936
+
+Package: php7.4-cgi
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 10098
+Provides: php-cgi, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, tzdata, ucf, libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-cgi_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1536928
+MD5sum: 80fcf26e639b9ba1688b34ea5585e5f3
+SHA1: 825641d0c03d07ec6d85851327c1d9e618835d00
+SHA256: 7fba87ed3ff02c2496ae8490df4497e438d165f34c45bb2a8f80e3a2062b47b1
+SHA512: 1c5b7f5c095a2703668c5de3cda9fc2a5c5a33aca4d51c6f1b3cc96a1080fec4b6aa77661297cdfd0f00f1993317ce58cb327ebded50f85537912c28304d2db6
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (CGI binary)
+ This package provides the /usr/lib/cgi-bin/php CGI interpreter built
+ for use in Apache 2 with mod_actions, or any other CGI httpd that
+ supports a similar mechanism.  Note that MOST users probably
+ want the php7.4-fpm package.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-cli-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6940
+Depends: php7.4-cli (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-cli-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6511292
+MD5sum: 64fc4489c75b5e9c68ee2b00d276cbf8
+SHA1: 27937c4275d9914f23ba15f253520bc410b8d511
+SHA256: 1f776135f640cd6ba1fe6dd2d223d2439b8288092bbfbbe34d4e984305b4e4be
+SHA512: 2e7b2cb724acdf541b10ca115e304cb7970ed9762743324f4a82894bc26eee0c328ff856f31153a8b2440e7d063b297733156695219ccf3219ee18dc32db2d3b
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-cli
+Build-Ids: 80beeab1f9cb78d5cc922e03706526efc9774c80
+
+Package: php7.4-cli
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5191
+Provides: php-cli, phpapi-20190902
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-cli_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1579836
+MD5sum: 5f80147366de1706afce1f8bafca2e3a
+SHA1: f1d9f14b72f3d5c1f49fd3115606c397efd45ab7
+SHA256: 7f57543ee5578b4c52647529c9756470b9838121b2a70f41263244abf6b144ee
+SHA512: 38a7616302296763c526ed972be1393ef1e0345f891032d5dc56920b4b5230871e90b01b747545c71113078aa7d9f6e3b690f293ed4688f55580940978392425
+Homepage: https://www.php.net/
+Description: command-line interpreter for the PHP scripting language
+ This package provides the /usr/bin/php7.4 command interpreter, useful for
+ testing PHP scripts from a shell or performing general shell scripting tasks.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-common-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1808
+Depends: php7.4-common (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-common-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1618852
+MD5sum: 2994b9b3713ae8fd3ca7d769834c5e10
+SHA1: c30e507194734e094086f560ca4c9fd335f6c219
+SHA256: 5030b930c9d8cb56bae6d6effc4efabf5f15eb79c39c8391d8f9a1ac5ed32e61
+SHA512: 9fa00bce45e7e53ebd1fdf1726df0efa9b0ff2b4b42e54c9c5cccded9f4dd948d0f671bbd78fb238b4559e36fa09a84a5d19b02b1fc00673d40b94c1bccf49e3
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-common
+Build-Ids: 0a666e5634dfbaa5659b710c21aea2bf1689a41d 13255bceb34e462b913a3e186ba05b7e51680282 18f5e63ace8af5b51200396077e12945b8c96e97 1f5d3e6b3d0b4f21bef28c21f28d127973cb9833 2e2c98ccdef550eaba91e4105ba2db806283c9e4 3b3e80e59671632727136bfb5bb51f681142c9c9 4e1f9b1c8c2695e231832217b089d630c0bc9360 75e0b36fb52f51580666e1f89dbcdda25f7ff6d3 850461fd34b74d16c3a016c386feb39a4f908f65 85a8507373383fe5fcd1eab257ef51be1ed76ec8 9b7a9eb2a090d3abef729654375995868830e71d b9334f7afb5a64037da95882bdd9fc5a1cff3d72 ce641f2308e67d913bcbaaff0f4fe3177cc9113f e38c07a641c24660bd06766f5ccd0d5d39ccd803 e854fc2efade6549ad8da814948d123b32420e0d f13638a0b0537a4617a727a2b98d1b0a3e1bd591 f4cb519dca957f7e5c2281bcf573892d800f48fa
+
+Package: php7.4-common
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6952
+Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
+Depends: php-common (>= 1:35), ucf, libc6 (>= 2.15), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
+Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
+Filename: releases/download/v7.4.33-6/php7.4-common_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 647052
+MD5sum: 7ae28cb5d9bd11047e88c39e1cc99c0c
+SHA1: 2c9ab015d23cd64c5a5031ec1a808dcaaeae566b
+SHA256: 59d85b19a88193e704a705d711d051a48ac7e6da156ff7ba1263f6d8e3f58246
+SHA512: f2038e0ac69d2470b482ca235f413321eca412ccba171d482850c70a419ac41a326b9c9e3d73d4d12622c7491a2c3ebe9cee029e5813ec4bd3040980d0fc9d8c
+Homepage: https://www.php.net/
+Description: documentation, examples and common module for PHP
+ This package provides the documentation, examples and common module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-curl-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 155
+Depends: php7.4-curl (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-curl-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 135136
+MD5sum: 753f330f20f8aa35d617588713b149b1
+SHA1: 8313c89ae8f6e53eaccf6346fecdc03aaf0da2f2
+SHA256: 48901d97814da30cc7f8c1132d637ca8c3ce5dd0e5bc581ed3fc531633c34b2c
+SHA512: ecd421f5f61794924fd5f5879fefa3168618bc9b9bedae9478d3740c221e8db96885bcddbf3c4f53a5804005e7dcde28f86414216fd05ac44bf9f30751db52c1
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-curl
+Build-Ids: 00e77b59057250f644938857965f3f51459b5150
+
+Package: php7.4-curl
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 119
+Provides: php-curl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libcurl3 (>= 7.44.0)
+Breaks: php7.0-curl (<< 7.0.33-1~)
+Filename: releases/download/v7.4.33-6/php7.4-curl_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 28760
+MD5sum: d353ea9a2c51e397a04ee4f27bcd15dd
+SHA1: 180743451a29dac3d54380c8114f3f3ea22d5ab0
+SHA256: 78c4f7f76312fb0c77f4ca2e5da8d23bc18e419121a129ec6893d90486b50c67
+SHA512: 31852107d55325f13c365bf28b50fd130373f7a1fa2cf5b1b606aa84b1e27e1b7cf61a633d084d80c6506b60837eece465b8c3750e19a4c0ca221959cada0065
+Homepage: https://www.php.net/
+Description: CURL module for PHP
+ This package provides the CURL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-dba-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 215
+Depends: php7.4-dba (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-dba-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 186130
+MD5sum: a827628b794fc8458483732203f26669
+SHA1: cbaf1df5a8943036c4b624cc1f73d81db5ff0190
+SHA256: c72faa189bb5e94b738272ef3779f2781165cb77ed916da776a4a440b98b5d57
+SHA512: 80aa8e3942d20592da3962601e00cd861bc399ed16eae59849509eeb8e87a4e5ed9543d174c42f37914b1b8d04d8be2eaecdd0600fc76e1e601de5e6b863b1a0
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-dba
+Build-Ids: 5641e9ae6df54221afebefd9ecc945bee538ace9
+
+Package: php7.4-dba
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 87
+Provides: php-dba
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Filename: releases/download/v7.4.33-6/php7.4-dba_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 22660
+MD5sum: 9b41bbcef9e97e7a01ebb48005610ce9
+SHA1: cdd8d981761e09033cb89ce922e98b3cdd2b33cb
+SHA256: 89e78180e4a57df226dc9c46a3d66d51bf621e4eeb57953e0283af6e39753eef
+SHA512: 64b9666dc9fcbd34158f21f3af995481db38ecfed8e28ececfe7b649f31ee0817c9cc7b615fd5ab927656c40e22f2395dfb3b270e5a75261569fc8aec3c20488
+Homepage: https://www.php.net/
+Description: DBA module for PHP
+ This package provides the DBA module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-dev
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4980
+Depends: autoconf (>= 2.63), automake (>= 1.11), libssl-dev, php7.4-cli (>= 1:7.4.33-43+php7.6~debian9.1), php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
+Recommends: pkg-php-tools
+Suggests: dh-php
+Filename: releases/download/v7.4.33-6/php7.4-dev_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 472682
+MD5sum: 18e810bbcb879eaa5f01c55273726953
+SHA1: 1a2e9a528cfc94dfa702b47c42fbd010b591a064
+SHA256: ffe32dc8016bf56682bfa72fe515414744f3028743feef3c4a8934c0471cd9f1
+SHA512: 2ada10368e7c78b776210e2bbcfb731430d0c787d8378620a2a7bd27352e0876a63e27ad77b1548a7d51f61e03d44c604734c903295ae3276d42ef081f9d0d52
+Homepage: https://www.php.net/
+Description: Files for PHP7.4 module development
+ This package provides the files from the PHP7.4 source needed for compiling
+ additional modules.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-enchant-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 47
+Depends: php7.4-enchant (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-enchant-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 31934
+MD5sum: 02534d1b253329ced22bd5683abc0fc1
+SHA1: d71cd1051a64742632614f14c8263ac97779b57c
+SHA256: 9e1d86d9d801b6af3767d0b31453119567fe34cfb21af94f83e65146c4251cd0
+SHA512: d34a326cf7eb146cfb241cb533e07d5b7c5510a10e0a739a59688795f2093c855f4e95f7b5c894255a654ee7a7af7f2f7fdcb20424f4dbb806e430a4d4d573c9
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-enchant
+Build-Ids: 4ac1e62424ac3871e98a8a699b5f04082aa5007b
+
+Package: php7.4-enchant
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 51
+Provides: php-enchant
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
+Filename: releases/download/v7.4.33-6/php7.4-enchant_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 8664
+MD5sum: 8285fd77f0ce98692f59743fd4c01173
+SHA1: 17efc74405c190cd31a91a6698d5507b15644c4c
+SHA256: d5b25f8769daa448a5f3f162c10c3072e70930364539161ceebda6175d37b6ed
+SHA512: 348407d4a555abab853664d4dddf485199b998c75a5b8ca7c70c4132d548f4648790f5a85af33f5e5763921446fc51ed0a78a4fc363ddc5430a79b8a1daf7716
+Homepage: https://www.php.net/
+Description: Enchant module for PHP
+ This package provides the Enchant module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-fpm-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 7206
+Depends: php7.4-fpm (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-fpm-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6760560
+MD5sum: da34356df9a72ec4ffa58187deda3f9a
+SHA1: 1e442cea6d09bb57be117d43c47cda30a14a6fc5
+SHA256: e9f8deb827c95fd32ae01df43a55ea875add8a9ca08935891978bb2eab13bbf3
+SHA512: 7b7e31a478f41be4654d29e254c53bec6a39e8c1f19f46337530a47072a9eb57e500c80636b4864e0efadb54fd71a5001860e68beeb5e2c34d0398a1c2a2a569
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-fpm
+Build-Ids: eecd474e73643c981fa43182ff9cb71b5b657f6e
+
+Package: php7.4-fpm
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5233
+Provides: php-fpm, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, init-system-helpers (>= 1.18~), libacl1 (>= 2.2.51-8), libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-fpm_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1588476
+MD5sum: 045606374f90ac11aaf310ea9edec3e0
+SHA1: 4672cf575bb1ad096336981b3c897ba49d855a95
+SHA256: 2cbe40a19bad29d30845a08d6efbdcad9536d9ebfbe33150a0f86de27f9eca02
+SHA512: 2d778d9510001ba5395f0f49fbc544bff6ee4a5409107fd0c3a03abf08452cfda7807f99f8df9f7bc370069974f7b6cc51a48e38d6cc739bf49051b7b4250ad3
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
+ This package provides the Fast Process Manager interpreter that runs
+ as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
+ probably want the libapache2-mod-php7.4 package.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-gd-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 111
+Depends: php7.4-gd (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-gd-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 84086
+MD5sum: e198dbe327ff31a7f8068e2468bd2ac8
+SHA1: 62c1b5d19b714e6d758534463f8672ac4cbb4c5d
+SHA256: 352f2514b9940ec03c440091604220d0c72431e8e82c1bac0b2d8dc4ac09fe8a
+SHA512: 3b2887048163da32e4c4899d9860254938c1f05c70901900f258b42deb03dd73565228481525def78d893ba6d28006f0697c651a7f5636d819f7ce18253c4dea
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-gd
+Build-Ids: 1740d33b7964d11657ce6e6dcfcd875ee70051c8
+
+Package: php7.4-gd
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 131
+Provides: php-gd
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Filename: releases/download/v7.4.33-6/php7.4-gd_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 26634
+MD5sum: 970027a2ddaba27cf5c07d8353ff1ee3
+SHA1: 301a9955c96de83deedddf6d42d7dcd348dc0b1a
+SHA256: e86743be37a8de5d1edd00a1deecdeab8010a66c41bb55055e60f54d73841d67
+SHA512: 052ade19f364da8ec4ca78d31a647b43b33ff3577daa2469889c1af730ed62081832b4a98153ece291c6e2361bc8858dc13ed2487f3b107c373bc822e8d9f059
+Homepage: https://www.php.net/
+Description: GD module for PHP
+ This package provides the GD module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-gmp-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 87
+Depends: php7.4-gmp (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-gmp-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 69064
+MD5sum: b7ec179195182e19aebb91d4964a65d5
+SHA1: 915431114da4e076761256fa6b8103a29be9960c
+SHA256: 3b9cb0d083db3c335916a2d9186c4e71a82920c1662ecd6678ae3968522eda43
+SHA512: de01ac562930da9eba3cda1ad3af7b4d7b9e721dea06d069cde7425f0beaa9e2e9206d03a0c3d97a86de9803981ee5f06c28a42fe110b6c95f79db3f2e990b01
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-gmp
+Build-Ids: 2584f728bf364a83745cb39b03b52e3bf5c53d2b
+
+Package: php7.4-gmp
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 95
+Provides: php-gmp
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.4), libgmp10
+Filename: releases/download/v7.4.33-6/php7.4-gmp_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 19606
+MD5sum: 5975277e1bc615e4c99c27cf726ae17d
+SHA1: e15eadf703df4cf449bcf993c04b7382d5b0a21f
+SHA256: 2aaea002f6785c5498b9b9c89d1b63d40e6dec2604572a65bc368b6f1bb87cb1
+SHA512: 610b33d1fa0ec13dfa1d26020a57d8f473a5570957fd40382e48bcd0aad1f3f8ab8a65186581a536279d31c25d023c135b269ff265276c3be5ab37c0532e5fc0
+Homepage: https://www.php.net/
+Description: GMP module for PHP
+ This package provides the GMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-imap-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 103
+Depends: php7.4-imap (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-imap-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 80870
+MD5sum: d7d111e3a96864993030988d7c783556
+SHA1: b3786583d1fcb1b24ce6c8e455be1d19653844cf
+SHA256: 36b8b20ca935b499531fced346eb984dca9bef20db8faf178dafa79fee7be50c
+SHA512: 6f04a039a62c867abee39072f10c180a255a9fdfdadb2847a6dafd70a97219acc2123f8eedbfdc7485ef696b181fcef41170c11ea24c624e741dbfa75c72e13c
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-imap
+Build-Ids: dd1ac738a7902ea6f6c4b0a039a84771704dc42b
+
+Package: php7.4-imap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 123
+Provides: php-imap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc-client2007e, libc6 (>= 2.14), libcomerr2 (>= 1.01), libgssapi-krb5-2 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libssl1.1 (>= 1.1.0)
+Filename: releases/download/v7.4.33-6/php7.4-imap_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 29430
+MD5sum: c8a38b31fd90d446c12067c4e13b1d7c
+SHA1: 276a6ad4fd7361ddb49db0d330a9b0099f31e650
+SHA256: 68f98b4f6cebc7340e8b8ed8d0882c918da01eeff770a7bb338fd49072cec6e4
+SHA512: 714c5e3c7c97b7a1dd804a48323363474dca7a8bd2e29ee741b545711f3bfd270090830628b02d0d358d946ac5303a7f1ea13261d86d036cb4358669a8050766
+Homepage: https://www.php.net/
+Description: IMAP module for PHP
+ This package provides the IMAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-interbase-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 90
+Depends: php7.4-interbase (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-interbase-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 73714
+MD5sum: 99268f1bd11b26405858d40504eb7b08
+SHA1: 6d4f1d02e24652742558ff261cf4d16292bd0719
+SHA256: 14a62fa0c70f4b3935b857985ee41ee917a69c978bc2fea55299ebe2ba695953
+SHA512: cebceaa820cfdc869c89f822a81f92554077e6f52649b9b06dbc98ad22915c843cc3a11763d6de2da76c2b02e26dfcfb7100a5dabee49152807000925fb2883c
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-interbase
+Build-Ids: 8359b292a686014ca51c916decb6bdf656662a17
+
+Package: php7.4-interbase
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 59
+Provides: php-pdo-firebird, php7.4-pdo-firebird
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Filename: releases/download/v7.4.33-6/php7.4-interbase_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 13786
+MD5sum: df64b911b82f2336524fa3ee5dcb2a2a
+SHA1: 93d7a3342d22f163260bfb33d21bd6d5c4696d92
+SHA256: 1143c1f3e6c85d8a84c2299e803119f6e6495c4da92ef388fd09bf29e39c09fc
+SHA512: 16510493d51d636ea0227076b92d27678ed0e07bc5fcd9de42d2e3e2b088b3cc62912be3c8aa4c68f4ff48fdaf3671ada8a24a3a37911b3c6859e31136dd5167
+Homepage: https://www.php.net/
+Description: Interbase module for PHP
+ This package provides the Interbase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-intl-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1331
+Depends: php7.4-intl (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-intl-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1227180
+MD5sum: f8820826bb368927b600f4e4bc00ba25
+SHA1: 994a686c59ff57f48d3b5e8faf4db10f76c66367
+SHA256: f67bfa5b005732f64ae243d54898d5137b0117303c73768ebf18fcd016ff7c9f
+SHA512: fd73fa10f5036954d07fa5bb69d096af5b7198d50eaf28ac2c0414847dc8e70d425c2ada8d23109a7edc8cc07a55578151f1891c7832fe2bdc719de8263c01d5
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-intl
+Build-Ids: ebad2f1acf73cdc7271a73ce84864a4d069870b5
+
+Package: php7.4-intl
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 491
+Provides: php-intl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu57 (>= 57.1-1~), libstdc++6 (>= 4.9)
+Filename: releases/download/v7.4.33-6/php7.4-intl_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 120258
+MD5sum: c71ceb7f90bacab43ba36dfd973583fc
+SHA1: 79dd7bdd9433427e83569e3d0644fb41a316db27
+SHA256: 2e202a7cb45f25e483b433370e7a29e19bcdb50d1d12fe865f8cf6625b3c5352
+SHA512: cab085db724bdce1e80f4cc0dc6f68c5afbfaee11b238020b54e682c7ba57827e8b3412c78118c5485e40bd3a0ced898e7fc1845003e2f27c8d4e277af9fbfbf
+Homepage: https://www.php.net/
+Description: Internationalisation module for PHP
+ This package provides the Internationalisation module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-json-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 114
+Depends: php7.4-json (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-json-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 97830
+MD5sum: d8e4c773074356c1dbfa6d6772e9a003
+SHA1: ece1386a72cda05e54e49aa9059eb0191f3ce50f
+SHA256: d7f1bb6c94920494f332efad3a4644eecf89579700cf175b892889f19d683eed
+SHA512: 9f591a72248b8addb3eaa91197b99d28c91ea6492c5c859f92da1a256596b720bd291ff0cd22b2ef01d85cb6697db0f0d668455a929c318919d29015750c3c44
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-json
+Build-Ids: 5b173b1babb73b8fb9efb3950106b78bef0d170e
+
+Package: php7.4-json
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 71
+Provides: php-json
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-json_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 18352
+MD5sum: 429d0a126f7cd57f600373643fd0e745
+SHA1: 61a4fdadd2641c35eb6610426f43392aa0601296
+SHA256: a18e18562dec99dfacd41ba895df2db5865a279abdbdec2e3c8e0feace4299ed
+SHA512: 964b2decb21df6e7b47e0df7ecffaabd9822867b379d64fd54dd2a779434797aaeb3cdb2a4968c0586bd09b456356a343e650c4dd0d20bada6400a5c39a6e88a
+Homepage: https://www.php.net/
+Description: JSON module for PHP
+ This package provides the JSON module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-ldap-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 99
+Depends: php7.4-ldap (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-ldap-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 77582
+MD5sum: b643d6ec0842481b8bb793b35cf2c689
+SHA1: 07163dcd06abd2f04d20a16a772ce1842c5664ca
+SHA256: 39cc414d9269fb7e84e157639fa84f9150b2998f45a5c379029c6dd477523da8
+SHA512: 947d18c3e12640af0853c04be8bc85679f755a047c3469a079e09d6b1ed51fe335fda9862fad46473bafd32773b43734445250938e62f9ed0ca9ce75f8e488d6
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-ldap
+Build-Ids: 4dfff4f34f342b13b0498294a9db43de28d2f51a
+
+Package: php7.4-ldap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 115
+Provides: php-ldap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25), libsasl2-2
+Filename: releases/download/v7.4.33-6/php7.4-ldap_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 28380
+MD5sum: 1bfa1f632595ecf948c36f8c9bee2780
+SHA1: 83397f08441b040f36bc69eee1a4053b493e5787
+SHA256: 8b69379051c0d27f4fce637c5e8091ce4a7cd98b058507823a6fba742ceb7472
+SHA512: f85727fe7e0230413a306c5642838449779742561af951ac6da36382afebd42100cd52eaa7956c79ea404a65a7357e0099617c02d114ab7b55e6e1a913761e0c
+Homepage: https://www.php.net/
+Description: LDAP module for PHP
+ This package provides the LDAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-litespeed-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 6872
+Depends: php7.4-litespeed (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-litespeed-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6443702
+MD5sum: 719badc15120acf501552bbd48aeef97
+SHA1: b062f312a2f057155a5fc8aeb595b86a88e1d7dc
+SHA256: c9109f0c6965d7d8751bfe173799fb17413e5c4c9fbdeb172757a8115d1b01bd
+SHA512: 27d16110d90dd5c588d6e48b473f9f48db50ef36356ab3233a130aa7e9e3e0b0595c1dd5c8109b47b72e82e06cf4edec5992258ad06a3b0ad9f9051b50aedcc9
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-litespeed
+Build-Ids: e8079cdc341a821cb3743678c6ef3fcf6426bf19
+
+Package: php7.4-litespeed
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5069
+Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, init-system-helpers (>= 1.18~), libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-litespeed_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1539030
+MD5sum: cd699cd73c66e1f5910e3f751443b640
+SHA1: 87406f21c76d9265e5502a3d6f05aba2792df640
+SHA256: 64c9fdf9d2d1a360b377b1931beff5baf95b76b70b0031a993778b09845c8c58
+SHA512: 884d6ff3181e175163b38af68cc9330f7bacfe2a5cb652f084f058b7959c864146e66dd1bf957f7b94bb82328bb5a2c1d75346b64e5cbc14793ca3a729c761ad
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
+ This package provides the LiteSpeed SAPI module that provides a dedicated
+ interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-mbstring-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 365
+Depends: php7.4-mbstring (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-mbstring-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 302236
+MD5sum: 3614adb4f535eaee39d2f06f3abca3d2
+SHA1: fd61d4a144025ea2ef1a961dc6ea328ecb6d46a0
+SHA256: 2d65f4fdc206f6e27e6010848239786fcf2c217ea4bfd602778b962dd69adb63
+SHA512: 8faf41ec896734ba5d7589c3f96ab5e73b6b4c29fc8361d4c3445f9e1752356d47ddd5ad94f5a3928907194c7c88127bf4c402dddf485bba45779bf5d1546732
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-mbstring
+Build-Ids: ecf080c60c0b90f67c8b08218b5f63f8f35fdf60
+
+Package: php7.4-mbstring
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1053
+Provides: php-mbstring
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libonig4 (>= 5.9.5)
+Filename: releases/download/v7.4.33-6/php7.4-mbstring_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 395114
+MD5sum: 681a830635ab5b34afa22f399ac2d800
+SHA1: 00837b2c3ea29bd75aa7400f3efde8add5b5382b
+SHA256: 49c2d66b9a7efd474fd4bc00fd61a97199490552652b4fdc19e6f67ada7e8f61
+SHA512: 6f8383ae8fa0a1cb3038af3a3a03fd6c19400c3fc9f3f1575f63412c150e3a80ab06dd31eb750b5d1aa221722fc8668c380350578dbe898107ad77001b91a6e0
+Homepage: https://www.php.net/
+Description: MBSTRING module for PHP
+ This package provides the MBSTRING module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-mysql-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1189
+Depends: php7.4-mysql (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-mysql-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1136288
+MD5sum: b7279521a84f939994481338e72d9029
+SHA1: fb622d822eb56023905957318434e921231c2e7c
+SHA256: 38cded72ba7cc12cbc6e4b7af930a36697dd6cd2522d7f696f5e5d71856fc4e8
+SHA512: 8e6c4548dc3cdae7b942a004141fa4b217394c4650f58e874997d6080f0409819c4d4861153348942fc66b6a8f8816e7313ad03822d58906211b591047c6e4b2
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-mysql
+Build-Ids: 10758f16d33c94c3515871abb72994674a80b45e 5a843d41b9a38e6e534c19cdd7f4be2701faf3e0 974cbafbd96507a90e62ff95b3b47eb5ee86870c
+
+Package: php7.4-mysql
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 447
+Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.15)
+Filename: releases/download/v7.4.33-6/php7.4-mysql_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 118654
+MD5sum: 992cf4a7e131d9de9e74e5e3da5f8630
+SHA1: c8ba328e8db93e195f5aa52338a91a934a0d563d
+SHA256: 0bb9cd8055f620da18735a1343f92898983ecd115c53139e96203fbfc54d4973
+SHA512: 14cb6962e2e864b28f393efea5a66df88d0374196029332e537fed4704efa36cd15c369cf7e0a23bbb9da53a991b4f83f9f34bb5c08a3a1d59dfd2440143b344
+Homepage: https://www.php.net/
+Description: MySQL module for PHP
+ This package provides the MySQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-odbc-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 144
+Depends: php7.4-odbc (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-odbc-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 113154
+MD5sum: f338c8109d34529f1608fab6a6a23abe
+SHA1: 25f005ef817088f51f4a439a57018bef628e71c4
+SHA256: 603240b2cbbc843c0868c4e1923ab78bf079baabfba43f03a61e52ebf7004ad0
+SHA512: 7c55ba783add3197479e44fdd9ecde3233cd6e9f17eb0f14385ced5a88eb02e5253683c2951e741dadb2e2b127a99a42787421da94a11d858ec63adf2d91ff57
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-odbc
+Build-Ids: 2bc176525b3ceed4e6b7e813a314045663ccae67 3a1da67974a7f710ca38b4233deb8ec0eacf7fd4
+
+Package: php7.4-odbc
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 123
+Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Filename: releases/download/v7.4.33-6/php7.4-odbc_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 29904
+MD5sum: 76c104fdb16a8675d0e464e490b67484
+SHA1: dd5010af16c1ba4869f8af707fa5570285ac523a
+SHA256: 5ba0d48b6690fc8905736f4ffa30cc77382eaeff665726958c679c6f02d36fb3
+SHA512: 02f819484639576b5915c90dfb37e30028fd783da19becda10e673b7aa7bbf0e94be347d105e917d2544afec53fe43e5cb9a7a43b1a23cf1205a99167cb30616
+Homepage: https://www.php.net/
+Description: ODBC module for PHP
+ This package provides the ODBC module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-opcache-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 873
+Depends: php7.4-opcache (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-opcache-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 831830
+MD5sum: 13757e51920207bbf0a6751c9f7db4e7
+SHA1: 60fdc846e3a962e6b5d4ada66d2c8d92e0f5ec58
+SHA256: 2bdcbfaf3c3093fa98edefbf43dd35ff71b0cd7656ef17cdca56ca0cd80fa61f
+SHA512: 0aea0245b93b5f15bda8f25fd00d5a580c24ce326bab6031648258afcf660cf3f66de2a373cfc8f434eaccc1156f3e0ea7694cd7112f5dbc3d1a5743dd335384
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-opcache
+Build-Ids: 550f8d471e82b947bdb219777961421a16234639
+
+Package: php7.4-opcache
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 559
+Provides: php-opcache
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-opcache_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 192136
+MD5sum: 386403095991d2ac6468444170f79aae
+SHA1: f0ebc1c1a51e72c47e66c4fc6d2e6b8018867556
+SHA256: 560b03fa27688ade539a44a33ff94f48775cd67a1c3adc404de2119bf2f2910f
+SHA512: eedc954046099143baf61f2178820a9fa41c007658b5a3e931a7a11f468e1c34e00a6faa906ecb2964bb7a2ced4c71c37001602ad654bc31ab96178be2f2e743
+Homepage: https://www.php.net/
+Description: Zend OpCache module for PHP
+ This package provides the Zend OpCache module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-pgsql-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 252
+Depends: php7.4-pgsql (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-pgsql-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 218352
+MD5sum: c6a5d2cc61f8798f0ac56db40da5ba1d
+SHA1: 9eb69eb67aa1f163c6dd27d12db47f6187b25412
+SHA256: 57723d0595123d702c4dd6a8afdc62bff0ae4bcd55fa29c276ce0d2973786df3
+SHA512: b8554986b5c6dc40a3a4e260a83d4f87341e45aee90f4b784f705f3da9bfe92399b36a3754ddef7fdbddde503f6fbb05e3bafa03a62258a7b1101383167184ae
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-pgsql
+Build-Ids: 2c42566e5d04b0142fd9880fd247cec138ae9731 6d035eeb67024ae5a37617f54d4a45f06533aeb9
+
+Package: php7.4-pgsql
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 207
+Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Filename: releases/download/v7.4.33-6/php7.4-pgsql_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 55310
+MD5sum: e7cadd7aeb0de07bae8d8d26fa0244d3
+SHA1: 6384d74ad3305f37b410ceae679213d893befa9a
+SHA256: a45e6bac7c1ca7733396ab40f389bd896ada5fcd63ba8a71355151b45b4f4db9
+SHA512: b38f014f69975a59df449881b23c2a5665b9daef2ac6be16e80d73d29336832194b727419f8581c3b26b848603859348f6ab76eebdfd097781a85c8e8eac127c
+Homepage: https://www.php.net/
+Description: PostgreSQL module for PHP
+ This package provides the PostgreSQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-phpdbg-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 7365
+Depends: php7.4-phpdbg (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-phpdbg-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 6925096
+MD5sum: f6e04272444ddee95ffb64922a7e32d7
+SHA1: 8dfcb8d6af50e2e515ecfc52801fe8b644e3a258
+SHA256: b4c67498fbd24167d5421c351ee7dbdce72bfb5fbed2ab563214450a2d382c76
+SHA512: 1045845db9394538f2056a82a00625816510fc165f71e5e81769f7fae6b049e7f5a077c7d3ec0ca93687b5958e6ef0aad1b1764669263ca1b2b9de38425d92b9
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-phpdbg
+Build-Ids: b399a566f114763ddfdbf559375968c2d076f779
+
+Package: php7.4-phpdbg
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 5295
+Provides: php-phpdbg, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), php7.4-json, php7.4-opcache, tzdata, ucf, libc6 (>= 2.15), libsodium18 (>= 1.0.10), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Recommends: php-readline
+Suggests: tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-phpdbg_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 1615844
+MD5sum: 22b99e5534687eaca35494fd3b7334bf
+SHA1: ac6781c23b1bf23611270292ea07625b96af13ca
+SHA256: 9411fdc80c2d5876b2696f7f90eae4821161a98627d6fb6ed5337a332563c4b5
+SHA512: 3e0359956e0fabb072c697e6a79ea327b27da6452de8a104c2cae379c250a6516a836053bd52c7fa315fce8583728fb69633ba69438a5c00926b33e8b046be1c
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (PHPDBG binary)
+ This package provides the /usr/bin/phpdbg command interpreter, useful for
+ stepthrough debugging of PHP code.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-pspell-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 45
+Depends: php7.4-pspell (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-pspell-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 30020
+MD5sum: a0d6eb04c9dfb804d3e738db908fc6af
+SHA1: 0d2ffb90b16ee7f5b97ade47b3db6c842cc329ee
+SHA256: d092e0f905e7d943717136c45d269aae5e857cc5b04becfe5b212f099a88d7b1
+SHA512: 2ede987d508c6e45ae27aba9293f21f10f4f95e2565e0d4945306b9448c3d297eb25814ccab248562bb7d7eaf2c13f2856e972ac6ed3bea7f8f82d59bfc261f3
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-pspell
+Build-Ids: 79244ac11c52ab881a83d21deef2f93266a3fafa
+
+Package: php7.4-pspell
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 51
+Provides: php-pspell
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libaspell15 (>= 0.60.7~20110707), libc6 (>= 2.4)
+Filename: releases/download/v7.4.33-6/php7.4-pspell_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 8064
+MD5sum: ab427948a1a57b0078a97028e4670ca2
+SHA1: ec508af9711561eeb9187efccee9e398a86341f3
+SHA256: d6d76dce1320d3cedbd7d64fafe631541606aac5ce4c6edae0c4c0721f35f59c
+SHA512: f2f83f8b53585e8e731a5b1e6015e5cfba584469eadcfc5ab37da5d83dc6892ebac4cfe23056e4314ed2b313d142390b64a60e729a275f62a0a67789a9b07a13
+Homepage: https://www.php.net/
+Description: pspell module for PHP
+ This package provides the pspell module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-readline-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 71
+Depends: php7.4-readline (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-readline-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 54062
+MD5sum: 7aff7b35525090c685e77cd9771482b9
+SHA1: c95755b548b86e599d611404f4e04f2681a3d188
+SHA256: 0877627cf96767407ee9ab44376988abd5cad981e02ca6cf16d1afb561748936
+SHA512: c54c0476c8e4283929417ef6c570b7de6ac40c6f6cd88c3d0e453df9d604b0a13be8d7f85331c371d2b6f7d05b266ebd12702d7fc1ffc361642069acb25928d8
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-readline
+Build-Ids: eaa381916a7676a3ebe34ba39725730a76d1b57e
+
+Package: php7.4-readline
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 59
+Provides: php-readline
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libbsd0 (>= 0.0), libc6 (>= 2.14), libedit2 (>= 3.1-20160903), libncurses5 (>= 6), libtinfo5 (>= 6)
+Filename: releases/download/v7.4.33-6/php7.4-readline_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 11724
+MD5sum: b7622893d4041f8999b698877a5bac67
+SHA1: 2c71006f61800eed2f4f3cb4c6e5e9efd66a6737
+SHA256: 6b6cb761e8c8b8333fc610ddeee47d44e70dfc796b6911fa4fcd33edb70c8149
+SHA512: 293b6f53bf07cbb05021bd8dddefc190b4af8f78e41c670a77641e72e55f4ad45298e32b7eb586a1d622eba8ad18d2b2324010451437a14100fd8b05dc6fb729
+Homepage: https://www.php.net/
+Description: readline module for PHP
+ This package provides the readline module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-snmp-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 71
+Depends: php7.4-snmp (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-snmp-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 51852
+MD5sum: 05b361c06735e33a48ba7286a0ae5b2c
+SHA1: 36459febb542b88da3d27c6b1233c49cdc362001
+SHA256: 3d2757e7d85bead7252a337c726e0209179748be93eefcf4debc28b3022d683b
+SHA512: 0aecf670f1894a41d46b7f45d182425e6401d378360f6b06c416c573ca4508b72ba4f8c82189491c85c27746a0292e287dc2b9b6051e33f0137ac5a30a8ab26b
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-snmp
+Build-Ids: bb8fa57410763b749398998a31bf06af130a6cdb
+
+Package: php7.4-snmp
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 79
+Provides: php-snmp
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg-1.7+deb9u3~dfsg)
+Recommends: snmp
+Filename: releases/download/v7.4.33-6/php7.4-snmp_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 17466
+MD5sum: 723aa475df83280128182e1e80d72356
+SHA1: 9946440543671779388546a77d3b5794369b30a2
+SHA256: c1212230e7103ba32eab9aca7e64136e17a66de8a96da94222b1fe25620b75f3
+SHA512: 72711df17b8054cb143ce408b47e3908b938c4106f832a19e43c06ee464ed2cf4f09ddbb08272057939b32c89ade9928ee4bcff0f24edd099c5f64549021bab5
+Homepage: https://www.php.net/
+Description: SNMP module for PHP
+ This package provides the SNMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-soap-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 519
+Depends: php7.4-soap (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-soap-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 496542
+MD5sum: d98a33e4669f89eb67218def6710e039
+SHA1: bc1e0b7d9dda8aef51923d3d07cc029555c5a246
+SHA256: 7e2a7b1f0a373bc23c0f86473e4fd018f3505a798474ca2b3eefdf636310df22
+SHA512: 2f3ffce12bbf40330611c193720419dd107f9a0978631ee79d3c412c4db1b5d266055b31cfffba30554fad42b15521713f9b16feb09622647ef3752dd5de24d8
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-soap
+Build-Ids: eb824199f493d53436efb750f602c3914f03ecca
+
+Package: php7.4-soap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 327
+Provides: php-soap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Filename: releases/download/v7.4.33-6/php7.4-soap_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 111184
+MD5sum: 581a679c72999d0ffea23a0f21e83822
+SHA1: 62245feb0e3c6dac85d1eb0af11755fcaad6f16c
+SHA256: 744067e526bfbb7e79e88dc27760c99c9c6c00a3544e8188bcee7d230244b9ee
+SHA512: bfdf56ee9ef139cdb985c2ce74b9865760254ee1730aed63bd7be247a22f3aa6eba2dc51042d196cdd5e1fe19b533073f62de0da6097315e218e0d8f3e3e5bea
+Homepage: https://www.php.net/
+Description: SOAP module for PHP
+ This package provides the SOAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-sqlite3-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 158
+Depends: php7.4-sqlite3 (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-sqlite3-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 127458
+MD5sum: bb836914b20734fb475c7efc2cbb1e7c
+SHA1: ae7605316b298917ec512fea98b0a506fb3bf2fb
+SHA256: 9ff556850895ae827cb68819b19330c7f78ab6013bbfad11c88b864993fdbe0f
+SHA512: 337a2b967f714eb7c80171e78f2789ea957222cf8cca9e4d78181bbaa27629c1ccec6e5c0d893fe5ccf89b11bf349e92b1109b24785b52bbd88ab965c190a9d4
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-sqlite3
+Build-Ids: 231773e15a02f8f025742bfaae6e787eff5943ec 88614d1538b19019c434672e945f1889c8b8959a
+
+Package: php7.4-sqlite3
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 111
+Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Filename: releases/download/v7.4.33-6/php7.4-sqlite3_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 25114
+MD5sum: 8b2e726e8da583daa9bdf668d5b2bc0e
+SHA1: df642d4cb5e3d00f4b79e04593be1d00168afcfa
+SHA256: dcd5f3c89a92e27fe9cef61635a38a20acdc7137cb695f100f860f62683ae4f9
+SHA512: 3a75cc46425e69d6cbff711446e9c98bd7b6617fbb45d003019a62e209975d4a1d741747267fa326bd3a12f9e25bf8481ef47ad4a24e5289959dd87f30fc340c
+Homepage: https://www.php.net/
+Description: SQLite3 module for PHP
+ This package provides the SQLite3 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-sybase-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 87
+Depends: php7.4-sybase (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-sybase-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 71180
+MD5sum: 0b66fafddb0d1878cacd3636c937b34c
+SHA1: 751620950ce3ab60c6e2a8e05913fb5c604becf6
+SHA256: 9306df5035ed5ef8071a1ffcafab9ac5d55b337b964c99d1c9e1e97c0c3cb1c3
+SHA512: 12e2aae123d8a1662ae0fb333f657d240f0f4beaafd834f074fed5d6c0cef59fe91a54572b8c432fe547ae2729c7cf9ba8b737a42698f10f55de7183e5199684
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-sybase
+Build-Ids: cc497d280c615748edacedce20e134abe1c0b65f
+
+Package: php7.4-sybase
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 55
+Provides: php-pdo-dblib, php7.4-pdo-dblib
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Filename: releases/download/v7.4.33-6/php7.4-sybase_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 11524
+MD5sum: 0e1b189f5efaa54a2f89f7b451f21b9e
+SHA1: d77a8f68f7265aa7cfbd2cfd460560b27b6a986e
+SHA256: c5ad3f4728ce016e82fb242e24e620bc7ef8dd0ea895bf8e2a24eedf01c9b239
+SHA512: 82c0d9eec7231955021e86eb7cc0b8f84afd09ddb8856484152e6489db867e18b78a7bda88a5437a23277b1178d365a7f3aa2a021c6c3247f1a706c037aaee34
+Homepage: https://www.php.net/
+Description: Sybase module for PHP
+ This package provides the Sybase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-tidy-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 70
+Depends: php7.4-tidy (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-tidy-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 51528
+MD5sum: 3836dd3d9abb4a06481d22df7a273eb5
+SHA1: 4a686a9149024f25dfa03e718acf7c912eefe534
+SHA256: e500eee6726f64535e7291e84bd5f88fd7d0cdab53f173a165b4526fd6c0da1f
+SHA512: af316f9b45451fa3738a0b26f63df94060d39a87bb9cf6df304d2e8a6bb126409767c2943bc9d7b188ec8e18102345c248c30f4c39de2a7063f2bec8fd798f21
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-tidy
+Build-Ids: 6008fff144679a09360ea1e74d2ddb8b2ea1e968
+
+Package: php7.4-tidy
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 79
+Provides: php-tidy
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libtidy5 (>= 5.2.0)
+Filename: releases/download/v7.4.33-6/php7.4-tidy_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 16126
+MD5sum: 5cc6a5fef99ecb4d3863946742a098dd
+SHA1: 1d3ad77ea4cd6312312131c41f9b461e6f163f72
+SHA256: bf4d8c9f7411c5fe3b9941eaa62d926417aa3d9e4d61c92615305f0d64e4cd68
+SHA512: 21c3f005dec7112a36c22bf9351f16584d187e4ea93ea283e95bd8122f1e9825f794a628971fcffda094c6a1c60a52f36105194467b935a14f4eaa7da2d95d03
+Homepage: https://www.php.net/
+Description: tidy module for PHP
+ This package provides the tidy module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xml-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 867
+Depends: php7.4-xml (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-xml-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 739454
+MD5sum: d0e7dd86a0f568dc2938a49ea957d42c
+SHA1: b0ac441b6c545edf60a4566519327cf7a16f9924
+SHA256: b6fc122f02e4057d69963c488f01f1f18ed30d61ebbead9e9a2f500a313ea66c
+SHA512: a261f9a5bd87e18a69f6b279ced613cc0519e772661885d39f89834cbfa94d048f24bdf04807f0f3a7b3d66ec13018e8d921f18752da2f957e49bf1245a1b374
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-xml
+Build-Ids: 4954dbcc9110da6e85b1efd874c66c3d7a525488 56078cd810ba1d86dbb8f008e0bec73123c18591 8815ba7dcd41327877cf2dfe8bf10eef45b9befc 99e4c5e0d4d1272fe2566dd116fbe9cf4c3ade7a b86caaca85e17788f6d3402d51ec4f9302b5e257 dd09c48ab604b4a6da47ffa80f98a3d7fdc46bbc
+
+Package: php7.4-xml
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 405
+Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Breaks: php7.4-xsl (<< 7.0.3-6~)
+Replaces: php7.4-xsl (<< 7.0.3-6~)
+Filename: releases/download/v7.4.33-6/php7.4-xml_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 94300
+MD5sum: fb0e61110ec2f752ac730bcf4c141cdf
+SHA1: 841a4b011af231748481244136df313ce490b4ca
+SHA256: 7ab4bf1e80c5c7d9bdee5d31c687b9ff623501a9518eca25b6279b069e212498
+SHA512: 8c2b688b3b18548202a3f57039d9a5ee0db848b4163faf09aef1540f1bc485ba998c65086930611fd089a2790ba43665a39eba885a973a24cf34d641d4d3d4a6
+Homepage: https://www.php.net/
+Description: DOM, SimpleXML, XML, and XSL module for PHP
+ This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xmlrpc-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 60
+Depends: php7.4-xmlrpc (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-xmlrpc-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 43216
+MD5sum: 0b4d17a0c383a0df73b8eb2ca0f590d3
+SHA1: 125c7574c7fad46d4ad1ca6f1aba9b675224233d
+SHA256: 8f4795e88f8c11a86ed7c3d673b67c9174efe5e6672f03928833fa6464a38d3a
+SHA512: 09b13cb2e01c2361f1ebcd548b1b8fe49689ef384dbdb337bf45ae2d0dc0872e1e12713bca7aff90a2ce69177307a9afe006646a25fbf68fef19522e7da51940
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-xmlrpc
+Build-Ids: fcb387eaf8048bf35502d1a6707580c50ffdde95
+
+Package: php7.4-xmlrpc
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 59
+Provides: php-xmlrpc
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libxml2 (>= 2.6.27), libxmlrpc-epi0
+Filename: releases/download/v7.4.33-6/php7.4-xmlrpc_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 12128
+MD5sum: 7a40aa96f56ed84b708cd0e3ca96379b
+SHA1: cb498fea5f08b40c42ea3440a76a85de4fd8dba8
+SHA256: 9e910430794694c86b623a13451c7662ea09c318fb8b12dcf898a12c5d65c9a6
+SHA512: a63de707bbbe608bd8e75cb9a7610b846457548bea006ccd078482841d30fbf93b6cad9f29539448aacf74f364c8e677f9f6786eb7675507d8234ec28d923b10
+Homepage: https://www.php.net/
+Description: XMLRPC-EPI module for PHP
+ This package provides the XMLRPC-EPI module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xsl
+Architecture: all
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 90
+Depends: php7.4-common, php7.4-xml
+Filename: releases/download/v7.4.33-6/php7.4-xsl_7.4.33-43+php7.6.debian9.1_all.deb
+Size: 60338
+MD5sum: e0fc346f038fac500d83d4b6dea1e275
+SHA1: 4f46289688075427da4cd6fe9290c77e3f8f969e
+SHA256: 20a4af9134cee2899132163994efb0b90957296963c76ff1bd508b03272d7c82
+SHA512: 8655c6b4e07dd27c336c82fc756f92a1c933db1ff9ef0973a0b147c8906d2e3ee3674fda400989ec669a15b1df4014d16a273012f1c88c013d5caa234728b3e1
+Homepage: https://www.php.net/
+Description: XSL module for PHP (dummy)
+ This package is a transitional dummy package and can be safely
+ removed.
+
+Package: php7.4-zip-dbgsym
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Auto-Built-Package: debug-symbols
+Priority: extra
+Section: debug
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 98
+Depends: php7.4-zip (= 1:7.4.33-43+php7.6~debian9.1)
+Filename: releases/download/v7.4.33-6/php7.4-zip-dbgsym_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 77300
+MD5sum: 7cddded2f795be2795227e21a1d753f0
+SHA1: cb26910a49f780d4c1a94abf64de618a86976549
+SHA256: 7ecddafe37b4689f319aa40884f3824b78d008a49f02770a8038aed105d3a17e
+SHA512: a8b7707059b9d56a03ee7831216966af44b1db7ca6b3eefcf320c50ca33da2f2e8fe595a4633aea60dce532715ec9ee6776260a840eeb54a6e8446a6a685be91
+Homepage: https://www.php.net/
+Description: Debug symbols for php7.4-zip
+Build-Ids: 89f4c7cf8795907c6417192033181875cd4fcc5a
+
+Package: php7.4-zip
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 87
+Provides: php-zip
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian9.1), libc6 (>= 2.14), libzip4 (>= 1.0), zlib1g (>= 1:1.1.4)
+Filename: releases/download/v7.4.33-6/php7.4-zip_7.4.33-43+php7.6.debian9.1_amd64.deb
+Size: 20044
+MD5sum: 0cd3d9c6299c7371281d0e3244a51735
+SHA1: 66b105c3f13cd64e367e7626b61f718f47faa673
+SHA256: bb64511c0f06a5d3e25db9ca37ce64123c431dfdd4e2f84fa47fc9f9bcc3c2c4
+SHA512: 3e2b622b8bf74cbf9f3df6f7f491a7d888b12342a5728d9926b6bfc19e876cf51fda9471de73a3d1e2e779c2aa019cadf15982a03b2c6e6e691318d523ae9b6d
+Homepage: https://www.php.net/
+Description: Zip module for PHP
+ This package provides the Zip module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4
+Architecture: all
+Version: 1:7.4.33-43+php7.6~debian9.1
+Priority: optional
+Section: php
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 93
+Provides: php
+Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
+Filename: releases/download/v7.4.33-6/php7.4_7.4.33-43+php7.6.debian9.1_all.deb
+Size: 60682
+MD5sum: 5b1ca7a8590e107d7d7afe54b5b2e4a8
+SHA1: 23093620c2e9ceb6bd310548251695e111648c01
+SHA256: 1ae102087e139217d0cf78698fcfdaeed49eb79699ea53425a1d4433df00338e
+SHA512: 648315fecf074bb952c481e921ea30d8d6573b7c8d6029c2744a71371322aee37eaeb5f3e9701209f76a35e1ab682dac7ed190f3da0e50d6830f6a1040f0be72
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (metapackage)
+ This package is a metapackage that, when installed, guarantees that you
+ have at least one of the four server-side versions of the PHP interpreter
+ installed. Removing this package won't remove PHP from your system, however
+ it may remove other packages that depend on this one.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+

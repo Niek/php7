@@ -1,0 +1,962 @@
+Package: libapache2-mod-php7.4
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: httpd
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4591
+Provides: libapache2-mod-php, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Recommends: apache2
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1379844
+MD5sum: 7809d71f133e5a57b4b6fb2e86a56f9f
+SHA1: 9e8b5699f90e33537ffdb1ce0a7a3644844df0a6
+SHA256: e217279589469af0f183bf8938a6841e3f9c59a7299b7aad19e1ce9430b7463d
+SHA512: 218e4e3039c4e0a9e3722cb0b6019ca12f8f750c93e828f6dd29a3e432139a85c14b7afd4e3a6031f7defa043d80b2cbd5bc9c7769bf247e87be8e02e81a7b8a
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (Apache 2 module)
+ This package provides the PHP module for the Apache 2 webserver (as
+ found in the apache2-mpm-prefork package).  Please note that this package
+ ONLY works with Apache's prefork MPM, as it is not compiled thread-safe.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: libphp7.4-embed
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4580
+Provides: libphp-embed, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/libphp7.4-embed_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1377704
+MD5sum: c2f356f6100bbfb39b5770abd84ee70c
+SHA1: a323fcf18a10fa15b013981bc6325b03de6099a1
+SHA256: d9995bb06c5474e1c1b6b3882f2909bb5107f4334c06061e81779af3d93ffbb7
+SHA512: 1eb60062755e348814c0e176c445f46ff136b08d89aaf7cd4934efd47479f864380f06d299c58b033ab0c187b2c028f67379c355d5f7afbf385080d160d2cb57
+Homepage: https://www.php.net/
+Description: HTML-embedded scripting language (Embedded SAPI library)
+ This package provides the library /usr/lib/libphp7.4.so which can
+ be used by application developers to embed PHP scripting functionality.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ WARNING: The embed SAPI is experimental and there's no guarantee that
+ the API/ABI will be kept compatible even between minor releases.  You
+ have been warned.
+
+Package: php7.4-bcmath
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 67
+Provides: php-bcmath
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-bcmath_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 14984
+MD5sum: 1688d6539cbc3ed7b7da906422148b8a
+SHA1: 53f9cd520f1642cc19ce7682755a23a75ad0aa9e
+SHA256: 849ea7c8cc2dd34b3878ca05ec70d2738fd7735d6190b617f65371a3a7997edb
+SHA512: 275c74b03aa4ea8e6b0a7fc1a130f680fad88809c90831773e10c90a81e54e6ee96df198db6e3d1d11b12a75c7a8de7ff459c7dbb55e1fa0931932da7d277320
+Homepage: https://www.php.net/
+Description: Bcmath module for PHP
+ This package provides the Bcmath module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-bz2
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 59
+Provides: php-bz2
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libbz2-1.0, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-bz2_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 10352
+MD5sum: 881812677ba7933c8fa4d31031e152c4
+SHA1: 5e61becbceafcacb4aa07cc9d5029e58fc738b2e
+SHA256: f3cad647094699d3535becc41c9dd8eef24a9288c55845c77506df54773e12e5
+SHA512: 0f076c5a60abb13ee039bf8c8b625f8fece6e115af6f9171cb4eafb956b003671538bc165a48f60a5e015b5e8c18a1b725890f8dedf680fe0d842569f0f64732
+Homepage: https://www.php.net/
+Description: bzip2 module for PHP
+ This package provides the bzip2 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-cgi
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 9216
+Provides: php-cgi, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-cgi_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1395216
+MD5sum: 8a8e7aa819ad5ae331fe35113ea5db8d
+SHA1: dc57beead8ff602668f0d7a99ac415cf6a46d025
+SHA256: 57778adc710ae0fc7e5f00f86819dfbf6b0929fb25eb949935bcfcfa6ba74fb0
+SHA512: 1de6acbaf0e3d494fd4ed22c6634a0ef7475ffd3a1f44fce7c806e64b3db823cbfedf0edc1ab2dee5301a9e73aeafac0500584150b54658791b4f06a42e0fa70
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (CGI binary)
+ This package provides the /usr/lib/cgi-bin/php CGI interpreter built
+ for use in Apache 2 with mod_actions, or any other CGI httpd that
+ supports a similar mechanism.  Note that MOST users probably
+ want the php7.4-fpm package.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-cli
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4750
+Provides: php-cli, phpapi-20190902
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-cli_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1437608
+MD5sum: b1f4188df2eb1642c9e3f01c4082f496
+SHA1: 71cf6d76132cf8cdb23a242a517deba72ac636c1
+SHA256: 32fb6c1f2ca5719de01a1710b4b2f0fcb23df69456ef8f17cc0672ff0fefc2a6
+SHA512: 77bbdf98d3092dee185a59550080fed69a15ea3fcb1675bc962576773d9ffd767d74398342110f723873896082b2d0e0caae0494ab96f3bafc5eae49f624b51b
+Homepage: https://www.php.net/
+Description: command-line interpreter for the PHP scripting language
+ This package provides the /usr/bin/php7.4 command interpreter, useful for
+ testing PHP scripts from a shell or performing general shell scripting tasks.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-common
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 7068
+Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
+Depends: php-common (>= 1:35), ucf, libc6 (>= 2.27), libffi7 (>= 3.3~20180313), libssl1.1 (>= 1.1.0)
+Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
+Filename: releases/download/v7.4.33-6/php7.4-common_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 657004
+MD5sum: 2e5fa2aa555caad58e24a6e8401a07ed
+SHA1: d9a31e1dd7e4571511a2154deb1cf49f9cbd8204
+SHA256: 45ec05dd35032a70f15df12db0904b86a3a0aa0da6926cb6d942b6ef94859d8f
+SHA512: 567dd6fe210296f109cf2f20e443dcb650a53e1f01cff3a9c6079003f6b08c79b3768ca24be858831e48473f36590a56d17dc9da51c77c7a2e8c9d8cd476fd51
+Homepage: https://www.php.net/
+Description: documentation, examples and common module for PHP
+ This package provides the documentation, examples and common module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-curl
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 131
+Provides: php-curl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
+Breaks: php7.0-curl (<< 7.0.33-1~)
+Filename: releases/download/v7.4.33-6/php7.4-curl_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 30868
+MD5sum: 3161b3db16681ca68744f115714a51c2
+SHA1: b66419dd99a2279f1c91e34bccdc9ab4bc302cab
+SHA256: 517cc9c338f6908a4f78266d21db459cad1d22b7ac1d983e74df20763128d80e
+SHA512: d7a1a7c63d1c95f8969a35a379d8736024cd8ae938985cb9b1aad6c8adc569809e28501acaf8bd059ce62e07313af05df25ebb31a7d4b32837ebf0db29181854
+Homepage: https://www.php.net/
+Description: CURL module for PHP
+ This package provides the CURL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-dba
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 96
+Provides: php-dba
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Filename: releases/download/v7.4.33-6/php7.4-dba_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 23892
+MD5sum: 1ac527313b2058de0fc868e95f5c4087
+SHA1: 53aa8be4d894152ef62d7b8ce37691acb402bddb
+SHA256: 34a9a5a644dfdbcb41f36a5c847f1a2f75f2cf0102acb491fbb76ef8e2ca9d2a
+SHA512: e76ec9ddbf788d837757738000f5f00753ff3509818aa6d19e2d7587ca3591e1eb372d07c2d1e72d574af22dcfe2603a423d158c667f6dc7269b6df2ca5b01af
+Homepage: https://www.php.net/
+Description: DBA module for PHP
+ This package provides the DBA module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-dev
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4750
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
+Recommends: pkg-php-tools
+Suggests: dh-php
+Filename: releases/download/v7.4.33-6/php7.4-dev_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 433864
+MD5sum: 50a717a3b516159b3b054982c5cd30f4
+SHA1: 61b345e20196861f5826efe64b80b8ef7ac5f76a
+SHA256: a65e5a3c6db296d3b07461e3003ac69562fe09002a65c22dce0532092ba22688
+SHA512: 4e303f72571196a226c97c87b3dbe8abf6c3b81eafab12dfd4d1abb5c7525a22910a67bb6478957ec5796b7aef540d641fd36c1080bc6a41b6b7bcb5ff282e1a
+Homepage: https://www.php.net/
+Description: Files for PHP7.4 module development
+ This package provides the files from the PHP7.4 source needed for compiling
+ additional modules.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-enchant
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 55
+Provides: php-enchant
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
+Filename: releases/download/v7.4.33-6/php7.4-enchant_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 8924
+MD5sum: e2412eab75ac91581ba65297428b0438
+SHA1: e1d2a63cf2ccba1bf35757b8e230e339b2d120f4
+SHA256: 066764d9338e2dfd7b7256a76c3614a8cfeaab2258110a406fdebf4638e6e305
+SHA512: c8f313262d8b30c5faf4c8d4c2b659dd2a20a6264b5311d9ea8232a4f071de67a3e317ac177877d6e0cd49e4091209acb4f3755d2b9a0d14879b0a720f544b28
+Homepage: https://www.php.net/
+Description: Enchant module for PHP
+ This package provides the Enchant module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-fpm
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4788
+Provides: php-fpm, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-fpm_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1449364
+MD5sum: a2533bb76868381c43d0af7142590daf
+SHA1: db236c4fffaf1b0225ce9a50389a42ea52e3bcb8
+SHA256: 1c01a9912398bbde7f5b14a9bf6d7772833d74d59edd49b4f9bdc19a5a556e63
+SHA512: bc4d8517258d4ac964dafebf2795999346c1b7e1d3a7278bc5364a84379d3648c785b4b7ee46995074826961fbe695ed6edcbc23e60409e6f117873406dfd493
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
+ This package provides the Fast Process Manager interpreter that runs
+ as a daemon and receives Fast/CGI requests.  Note that MOST Apache users
+ probably want the libapache2-mod-php7.4 package.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-gd
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 143
+Provides: php-gd
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Filename: releases/download/v7.4.33-6/php7.4-gd_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 27792
+MD5sum: 7f801b087c8d9000d9b3123a923259bb
+SHA1: b711f5bc1339ab5e2bfe70c1daa8a5387fec6ce5
+SHA256: 834be43db4085f85fde14ee7649321b387d57a6f78302b8fa881b747ec211b75
+SHA512: f6a64d8c4cd405b0a8a0c341ab92c1352afff9b0dde7a2ae86df4cc6266fa4157d955420d9fa2e9aaad119c7e54a44f324628cbe8fcd650e9a69b6745da83aea
+Homepage: https://www.php.net/
+Description: GD module for PHP
+ This package provides the GD module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-gmp
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 107
+Provides: php-gmp
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.4), libgmp10
+Filename: releases/download/v7.4.33-6/php7.4-gmp_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 20852
+MD5sum: 3e324ef278ed67a212b58d8fb08b0c73
+SHA1: a5eb645ceba4741033de8991dc50f1d9bdf8859c
+SHA256: e5c28230b51ae17772cf65f9c34eddf4166c50fabd5a1db4a43e2f85365305ba
+SHA512: 166cc31fb8068326cb342f74956cd61c9bab7eb1fd3952ab93fb9441967bbb62f5ca24f61d2d139938db02405a947bef5ca3d113c54b67d3e7a4c33f4f4b3314
+Homepage: https://www.php.net/
+Description: GMP module for PHP
+ This package provides the GMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-imap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 127
+Provides: php-imap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc-client2007e, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-imap_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 30696
+MD5sum: 5b823ff49e4c0cb8ab8e1d348b84602e
+SHA1: 38ac5f1d09a317c0c28449ae7df5fffc8cb918eb
+SHA256: 70de1320a2997fdaf704a2086178a5537f2da292ce443ff4325c07052b846441
+SHA512: 95d49613bec96ff71b17cfe7420b3c69f32ea6ef84ad48e3bd8e7780226384b888fe17eb24f7c3c2a15da793a53e5133aed53c89d17f062de210d83aabd5c52d
+Homepage: https://www.php.net/
+Description: IMAP module for PHP
+ This package provides the IMAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-interbase
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Provides: php-pdo-firebird, php7.4-pdo-firebird
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Filename: releases/download/v7.4.33-6/php7.4-interbase_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 14360
+MD5sum: 356fa3ffcb12037a9818bf42237ef40f
+SHA1: a0fad76df86238a50bb1820ed2bb9968aa6c57da
+SHA256: 4fe2e5c7d5c73c1354f94d0b9b4f25c9676857415d6415c73a035180bc2abfcc
+SHA512: 54fa7f4b149f7c81a019be7c8840619ba4673d44f8d1bea808ba3bfc073d29c58df893438f04848e1f3c0055289d44844236b9f9959e9f7f7c2f76f664d67ce1
+Homepage: https://www.php.net/
+Description: Interbase module for PHP
+ This package provides the Interbase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-intl
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 515
+Provides: php-intl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu66 (>= 66.1-1~), libstdc++6 (>= 4.9)
+Filename: releases/download/v7.4.33-6/php7.4-intl_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 125532
+MD5sum: 07da9be2a2d15eecbce9dbfdcdd86100
+SHA1: b32124a0ed4f85b9ab178da52194c16ce976e767
+SHA256: 53c0c21a027bd217551c35e4ca4ae4ea977a654eb3201e80ca6fad9be3e1989d
+SHA512: fb6625264768e989ab5a65f235016455f81f30686862104d0ec79bb666f3e7bdaf95f222a005bcbd0d5c5bb067f99d831f983041d7d17a4bd99815c89698f335
+Homepage: https://www.php.net/
+Description: Internationalisation module for PHP
+ This package provides the Internationalisation module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-json
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 75
+Provides: php-json
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-6/php7.4-json_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 19000
+MD5sum: fc0cba341117e758a8ce123ff6472fff
+SHA1: 000ce1524c31161936fa73433cb64958717ac22d
+SHA256: fe4f205af671588e56bbfe5f925b8ddac9124cc5edef919d784d1e90fdfd577c
+SHA512: f3bdbb97f23da364279dd1b1117b4f2652710475f7c8f01f706ccc1e7883118dd890788118cf4f8138282d73af9fb3017cef7771bcc7e2ba8221aec103ae1307
+Homepage: https://www.php.net/
+Description: JSON module for PHP
+ This package provides the JSON module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-ldap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 131
+Provides: php-ldap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
+Filename: releases/download/v7.4.33-6/php7.4-ldap_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 29708
+MD5sum: d796bf87710ba549d64c9365fcacc9c3
+SHA1: ab62c1b9733eab0891dcf657989dce690186326b
+SHA256: 982533935c09865ee6615598c6e11cbcb374e84e087bf2649af9ad18a2c79a98
+SHA512: 6c544983903478a71fd826e19d1ec19d7871685d0aceb454f61df86f4c5ed0390e609a3c9c196bba71282097973d297b6fdfa6aaa88f1da0a891b5462ffc6855
+Homepage: https://www.php.net/
+Description: LDAP module for PHP
+ This package provides the LDAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-litespeed
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4625
+Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Suggests: php-pear, tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-litespeed_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1399064
+MD5sum: 4c750bd40ff30d0f0edc48b2a8542f7a
+SHA1: 19b67c815693ec5f5174d30fe5ced87a0a7361e3
+SHA256: 1b5ac7a702d0f2c399234e9d4d9774cd0bbe2a2f212147bbd87d36cae2a65f43
+SHA512: 6c07739c1be47bbdcf06f678d1a6d54902ff4f7c7a426e695e970fce6bc6985689693af29477a5cbdc18a7e3c3e875c54781846c1721a766083e303f29c12452
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
+ This package provides the LiteSpeed SAPI module that provides a dedicated
+ interface for PHP integration with OpenLiteSpeed or LiteSpeed Web Server.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-mbstring
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 1057
+Provides: php-mbstring
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Filename: releases/download/v7.4.33-6/php7.4-mbstring_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 395980
+MD5sum: 218f79c32e7707ddda974b343abc35bf
+SHA1: 66ddb2de1da3a5aa2ae592425e8fe77fc753c74d
+SHA256: 8f0cfbb34c64c85fefc0a84001232eedfb6b94ac98c2908b8dda065ff73ccfc5
+SHA512: daeac33454d19f3a700eb842b8518ff3adaf08d36c267e610664ac46a88acf2a20c76eaeaba96003aa000bc93acc10469c5705c57f7ceefb0db597ae5249acb2
+Homepage: https://www.php.net/
+Description: MBSTRING module for PHP
+ This package provides the MBSTRING module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-mysql
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 463
+Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.15)
+Filename: releases/download/v7.4.33-6/php7.4-mysql_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 122324
+MD5sum: 2254add94a9322f07200260a53f0b9f3
+SHA1: ee0afa99ec359d9ab3bf72b9a384f46a4898c701
+SHA256: 5d822745755f10adb08ea021970d68a1babe1a77f00b337f7840eb14ec2ccce9
+SHA512: a29aa90e95b1ea4f715bd31f72f3e8303b01854e018b2ea546a6ba18f20280ab48522cc7c246141804737160e55a90a59ac4470f21192d59114b3af59fdfe78f
+Homepage: https://www.php.net/
+Description: MySQL module for PHP
+ This package provides the MySQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-odbc
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 131
+Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Filename: releases/download/v7.4.33-6/php7.4-odbc_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 31108
+MD5sum: d0731d65d3a43ef5a5fe21de8779aabe
+SHA1: 8d5d470edc494552e97c9b6670c3e32f77c36df4
+SHA256: 03034e639d26db31514baf3f5763d189f76ea9ccd8c5b37d9cb1cd5d37a933fa
+SHA512: 440500b74c641fdcf4c0debe2055c840166753815a020aae2dd1ed830ded8f12ca4f6cfd14e07c4cd8dac9d4833a635d8b9b3cc3a14e0d6b52a4c3c54edf329c
+Homepage: https://www.php.net/
+Description: ODBC module for PHP
+ This package provides the ODBC module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-opcache
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 575
+Provides: php-opcache
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.27)
+Filename: releases/download/v7.4.33-6/php7.4-opcache_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 197968
+MD5sum: bd8d76286b04c504113f8d57e8d43131
+SHA1: b14ec3d66c51be8d924c0df57a54da5d487bc302
+SHA256: 46ce2ca658bf4cc3c84509fe3a0afb20b1ecce3b46a56fa16b18a70a0e52534a
+SHA512: c424092530d8ee5739d4314af18e060ad8e42bf7acf5728b229c37bf6945160349897d9879177231116cff500267e71a82996fe8cddc9c476bb7a681c9954c12
+Homepage: https://www.php.net/
+Description: Zend OpCache module for PHP
+ This package provides the Zend OpCache module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-pgsql
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 227
+Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Filename: releases/download/v7.4.33-6/php7.4-pgsql_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 57412
+MD5sum: d52c09a41901d2f19546bfb00962e8c8
+SHA1: 0db0b37ee1cda7e13046ebeb5f59ab16a9e7a2d6
+SHA256: 263d14e6873da1ed4c44d9a483559e0a1d63db5ff7bf82b931107bc1a0560305
+SHA512: 79a6c9a6db484fe9ad0aedc4f87c86722dc415b0045985de6aa3eda00a058dadfb29cf13384a0a0acec3ab53305581322bcee1a2e1f7a5181502c0d7b0ae06f4
+Homepage: https://www.php.net/
+Description: PostgreSQL module for PHP
+ This package provides the PostgreSQL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-phpdbg
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 4851
+Provides: php-phpdbg, phpapi-20190902
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Recommends: php-readline
+Suggests: tzdata-legacy
+Filename: releases/download/v7.4.33-6/php7.4-phpdbg_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 1478580
+MD5sum: 8ae452e4183f793f3def41acb4f2a9bf
+SHA1: 252e64a11989cf2d5e7137c343235122c2982d86
+SHA256: 469aacc7d7248431368383c23691063d23b0a3a5a72cbbd9599fef9ae4dca813
+SHA512: 281632d470b30149703848cff45f4ce1ff295a7bbfc4100006480c29d59012938ee04535c3a81c745f5bc2e61c32a7aaa92f509be18665f99e3857566ae72225
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (PHPDBG binary)
+ This package provides the /usr/bin/phpdbg command interpreter, useful for
+ stepthrough debugging of PHP code.
+ .
+ The following extensions are built in: Core date filter hash libxml openssl
+ pcntl pcre Reflection session sodium SPL standard zlib.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-pspell
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 55
+Provides: php-pspell
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
+Filename: releases/download/v7.4.33-6/php7.4-pspell_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 8416
+MD5sum: 796b353dd774143d59b9e3e8a227368e
+SHA1: 6642b9dd7f15aaf06b81c4eaf25eca21f5215ba9
+SHA256: 35c62ab96895f45049b826bf23527468498b4be73f8ccdedcd9a4cc6172a7f5e
+SHA512: ed9de9c388b30697d1bf8f4a2f826284a82d8e25af1beb343efa8d96f9fe305c5ed79ffcf24d71d34b908b70814944ae63a7d9af63dfc42835e9f20b4d67971b
+Homepage: https://www.php.net/
+Description: pspell module for PHP
+ This package provides the pspell module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-readline
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 67
+Provides: php-readline
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
+Filename: releases/download/v7.4.33-6/php7.4-readline_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 12484
+MD5sum: d1dc2aaff523c9511ac114e94e9aa271
+SHA1: 16638c6bd6bd89f1172627709f5b6ae4b36ceb10
+SHA256: 9a53ea0822f09fa00a09dc5efa80e45929689b02cb3e70fcd228682c6a67356d
+SHA512: cde61a719a7953869030e309c38db6f5f0bd61c18639210fe41f207965915fa539b4f333a813f5f01ea7380e9a50221658890dec5fddacd25b898ee110d900ab
+Homepage: https://www.php.net/
+Description: readline module for PHP
+ This package provides the readline module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-snmp
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 87
+Provides: php-snmp
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libsnmp35 (>= 5.8+dfsg)
+Recommends: snmp
+Filename: releases/download/v7.4.33-6/php7.4-snmp_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 18688
+MD5sum: 561ae90273f45b58cd65859866c47b2b
+SHA1: 348acf634167d8d77d9e1d3eea07c867c734dfee
+SHA256: ab533a873a35d52f6da5563831a57c79c45082438ca29c2a674c3029b5210c51
+SHA512: f95f4a57d9ab7194dcd9a3b2e7029949f865a0c98c42a3abef84b6d7b3d8029caf2bba8d1cffe43a725ce0f3e68c2a77c408f7a9b117afd0a259dbfb848db12a
+Homepage: https://www.php.net/
+Description: SNMP module for PHP
+ This package provides the SNMP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-soap
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 343
+Provides: php-soap
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Filename: releases/download/v7.4.33-6/php7.4-soap_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 115380
+MD5sum: e4d92f8e9315724fa1556bfc88264c52
+SHA1: 7abc52254fc67856a1e24031af35696ed06e7fcf
+SHA256: c95c5cafdef5db1e43efd92b9707ee5105dc7aa4a0b46d423c33146054c94514
+SHA512: 6056f8b788550a2cc7aab0d4473b77303090ceb6c16d4b8016a33679f0b332ab4eda623e8734c44820076d8a37e86496c2df0d923bbf46e2beb7ecec07ad7f28
+Homepage: https://www.php.net/
+Description: SOAP module for PHP
+ This package provides the SOAP module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-sqlite3
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 127
+Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Filename: releases/download/v7.4.33-6/php7.4-sqlite3_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 26716
+MD5sum: 827e7690bc110a0bc64a9bc7bbac54d8
+SHA1: 6598b527e43098bd6532b7a94b0ce07e0e8e5ddf
+SHA256: b3c471da26c13f08c008953b0698a7cff13607b5c352bd62109271e4e6e7a846
+SHA512: bb9afeb3fa20c0f91cf72c599b623a6f1f71ac3652618b20e56f7a714e273850e21c789b93807fa6de530dacbf2e2d20ddc47e3e062bad2d57a05b4820e1ec73
+Homepage: https://www.php.net/
+Description: SQLite3 module for PHP
+ This package provides the SQLite3 module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-sybase
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 63
+Provides: php-pdo-dblib, php7.4-pdo-dblib
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Filename: releases/download/v7.4.33-6/php7.4-sybase_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 12112
+MD5sum: b347933d11132149211b7c25e244f0d7
+SHA1: 33ba8fed535964ded87e1df185af2d8580d474ae
+SHA256: 75cd37b67ab1c00ab662259cf83a276dc028901d56da721226d961f83ac9c999
+SHA512: d4a857d4b58a04f37f62fe9d1e3c186ef9fc142b799259c3d4b6f815c76493b8e82f286d159a30854e1e226e8587418a4b22975795d026a7ca91baf9ba093f13
+Homepage: https://www.php.net/
+Description: Sybase module for PHP
+ This package provides the Sybase module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-tidy
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 91
+Provides: php-tidy
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Filename: releases/download/v7.4.33-6/php7.4-tidy_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 17720
+MD5sum: 6b413ea409a33d4113b01b153edf3e22
+SHA1: 75ab5d5b291d02107e2ecf52962656e9c8f70888
+SHA256: 42d8e51adb9c39505aa6e400706f7c8924733ec4d5b39bc2a395a831da880327
+SHA512: aa57a42c2db781bf67325055fb30b5ba484436956aa343c0b385c99bc412c9e63ae4c87ea092c0868ffd1e8086805f6fb86a37abff5dcf6169f5e1f47fa3ddc4
+Homepage: https://www.php.net/
+Description: tidy module for PHP
+ This package provides the tidy module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xml
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 441
+Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Breaks: php7.4-xsl (<< 7.0.3-6~)
+Replaces: php7.4-xsl (<< 7.0.3-6~)
+Filename: releases/download/v7.4.33-6/php7.4-xml_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 98884
+MD5sum: 4467ce6837c2402aaa0bedccf0f31931
+SHA1: 5c0da477c0c65cb571e3499f69c1d100a3ce5c8a
+SHA256: ef882ea534e3a6cae13f9a5e9d50022ae2b244601cc13c0b1d5b043bc1f08fa9
+SHA512: f859edc76e125622263e74bcd860aa99b56169cf76e1cea43247584898d51d82ca1eefe41a58f934c61049beddf20dfb3abec58499d018725e4cf458044ab0df
+Homepage: https://www.php.net/
+Description: DOM, SimpleXML, XML, and XSL module for PHP
+ This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xmlrpc
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 67
+Provides: php-xmlrpc
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.14), libxmlrpc-epi0
+Filename: releases/download/v7.4.33-6/php7.4-xmlrpc_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 12816
+MD5sum: affab692b0514acf0a1b6d74fd7f8755
+SHA1: 7919082b763feade51e0060f28e31ad5189c9e23
+SHA256: d8a035b14a6218c1f8b8df9ccdf2e94f9856eb39985276c9caa74ccdc0fc7a1f
+SHA512: 79d78c534a8ee60b0fe7d0ce6790310ccae6887056d5a3b89348ee2a671c648682edee2a20514c737a39305764f83fe97f645a13f5b8909bd946b1171abe1605
+Homepage: https://www.php.net/
+Description: XMLRPC-EPI module for PHP
+ This package provides the XMLRPC-EPI module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4-xsl
+Architecture: all
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 90
+Depends: php7.4-common, php7.4-xml
+Filename: releases/download/v7.4.33-6/php7.4-xsl_7.4.33-43+php7.6.ubuntu20.04.1_all.deb
+Size: 60432
+MD5sum: 55235e7a66704a993cdcb1bf1ee2fa83
+SHA1: 6ae60e7cef3f5c5009ea4f25086da9f08b1c8294
+SHA256: 87293379868eef5bc21078cad22385ef902eefc5226b13408feaf47036937782
+SHA512: 7774a5785460bec472c070f52cea817365d4be2c2d72049926d17ef7ad40d24e1f504d86d0d6984dc30e0d3ae75d4d84f660edee85e61c5ec7616e708addb398
+Homepage: https://www.php.net/
+Description: XSL module for PHP (dummy)
+ This package is a transitional dummy package and can be safely
+ removed.
+
+Package: php7.4-zip
+Architecture: amd64
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Source: php7.4
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 99
+Provides: php-zip
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu20.04.1), libc6 (>= 2.27), libzip5 (>= 1.5.0)
+Filename: releases/download/v7.4.33-6/php7.4-zip_7.4.33-43+php7.6.ubuntu20.04.1_amd64.deb
+Size: 21360
+MD5sum: 51af7193cf44806f188c66853d972427
+SHA1: 3e6b5ab600b48ed4766518eef54b6753b6fe9eef
+SHA256: 3098ae267e3c722d5cd059a895ef32b4109205e37aa0fa081cd3f372443376df
+SHA512: b578641b2db390c936b787b4ead645f4c6f56b942c98abe15c84e0c016b3b787929163e6ca00c5389d11a5812420aee4233d755270032f8dc3d6e8ba759dc330
+Homepage: https://www.php.net/
+Description: Zip module for PHP
+ This package provides the Zip module(s) for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
+Package: php7.4
+Architecture: all
+Version: 1:7.4.33-43+php7.6~ubuntu20.04.1
+Priority: optional
+Section: php
+Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
+Installed-Size: 93
+Provides: php
+Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
+Filename: releases/download/v7.4.33-6/php7.4_7.4.33-43+php7.6.ubuntu20.04.1_all.deb
+Size: 60808
+MD5sum: afa15cbf49c1f85634df41ca7ca43b50
+SHA1: 0393a9ace23e35de9043c753ab0b82e72b40c4fe
+SHA256: 4860d892d9309da23c94436973e7d4c6e44a36000136467d24a04b57c955aaf0
+SHA512: 68c60af930cdd2817982c7032a5b4d5c94c0b605905a120f8c26f9ebb7916b2aee838a7506518b9aadbae88eebc5c0e1dad937a702db3616f8f6f578707ad14d
+Homepage: https://www.php.net/
+Description: server-side, HTML-embedded scripting language (metapackage)
+ This package is a metapackage that, when installed, guarantees that you
+ have at least one of the four server-side versions of the PHP interpreter
+ installed. Removing this package won't remove PHP from your system, however
+ it may remove other packages that depend on this one.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+
