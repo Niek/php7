@@ -38,6 +38,13 @@ cd /build/php
 sed -i 's/#include "secure_dns_telemetry.h"/#ifdef TELEMETRY_HOST\n#include "secure_dns_telemetry.h"\n#endif/' \
   sapi/apache2handler/php_functions.c sapi/fpm/fpm/fpm_main.c
 
+# Sury's OpenSSL 4 patch also uses ASN1_STRING_get0_data in xp_ssl.c.
+# PHP's OpenSSL 1.0 fallback is private to openssl.c. Use the same accessor here.
+sed -i '/^#include <openssl\/err.h>$/a\
+#if PHP_OPENSSL_API_VERSION < 0x10100\
+#define ASN1_STRING_get0_data M_ASN1_STRING_data\
+#endif' ext/openssl/xp_ssl.c
+
 # Keep Sury's packaging, including extensions, FPM units, pools and maintainer
 # scripts. Adjust only compatibility with the target's native build tools/libs.
 sed -i 's/php-common (>= 2:103~)/php-common (>= 1:35)/g' \

@@ -40,7 +40,20 @@ When it finishes, restart PHP-FPM, Apache or any other long-running PHP process.
 
 ## What changes
 
-- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 41, including:
+- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 43, including
+  these 13 fixes from [PHP 8.2.37](https://www.php.net/ChangeLog-8.php#8.2.37):
+  - CVE-2026-151113 and CVE-2026-150630 (Apache module memory corruption)
+  - CVE-2024-8928 (temporary files left behind by aborted requests)
+  - CVE-2026-150387 (XSS in the sample PHP-FPM status page)
+  - CVE-2026-151070 and CVE-2026-151083 (MySQL escaping bypass with GB18030
+    and mysqlnd packet over-reads)
+  - CVE-2026-150690 (OPcache type confusion)
+  - CVE-2026-151112 (uninitialized memory in PDO Firebird BLOB results)
+  - CVE-2026-150728 (disclosure of whether a path exists in strict session mode)
+  - CVE-2026-151055 and CVE-2026-151056 (SOAP WSDL schema crashes)
+  - CVE-2026-128988 and CVE-2026-150185 (command injection and hangs when
+    escaping shell arguments with multibyte character sets)
+- **Earlier fixes include:**
   - CVE-2026-109618 and CVE-2026-109619 (remote code execution), using the
     [official upstream backports](https://github.com/php/php-src/archive/refs/heads/PHP-7.4-CVE-2026-109618-109619.zip)
   - CVE-2026-129496, CVE-2026-126714 and CVE-2026-115560 (remote code execution
