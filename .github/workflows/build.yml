@@ -3,7 +3,9 @@ on:
   push:
     branches: [main]
     tags: ['v7.4.33-*']
+    paths-ignore: ['README.md']
   pull_request:
+    paths-ignore: ['README.md']
   workflow_dispatch:
 
 permissions:
