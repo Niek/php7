@@ -50,9 +50,22 @@ sudo unattended-upgrade --dry-run --debug
 <details>
 <summary>Ubuntu 16.10 certificate errors</summary>
 
-Copy `/usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt` from a trusted,
-up-to-date Debian or Ubuntu system into `/usr/local/share/ca-certificates/`
-on the server. Run `sudo update-ca-certificates` and retry.
+Ubuntu 16.10's CA bundle lacks [ISRG Root X1](https://letsencrypt.org/certificates/).
+If the repository key download fails with a certificate error, run this on
+the server, then retry the upgrade. This one download skips TLS verification,
+so the SHA-256 check must pass before the certificate is installed.
+
+```bash
+(
+  set -e
+  cert=$(mktemp)
+  trap 'rm -f "$cert"' EXIT
+  wget --no-check-certificate -O "$cert" https://letsencrypt.org/certs/isrgrootx1.pem
+  echo "22b557a27055b33606b6559f37703928d3e4ad79f110b407d04986e1843543d1  $cert" | sha256sum -c -
+  sudo install -m 0644 "$cert" /usr/local/share/ca-certificates/ISRG_Root_X1.crt
+  sudo update-ca-certificates
+)
+```
 
 </details>
 
@@ -121,10 +134,10 @@ A daily workflow checks Sury's signed repository for a newer PHP 7.4 source
 package. When there is one, it runs `update-sources.sh` and opens a pull request
 with the new changelog entries, then starts the builds for it.
 
-Every push and pull request builds all releases. To publish, set the number in
-`REVISION` and push the matching tag, for example
-`v7.4.33-1`. The packages, build logs, checksums and source are attached to the
-GitHub release once all builds succeed.
+Pushes to `main` and pull requests build all targets unless the only change
+is to `README.md`. To publish, set the number in `REVISION` and push the
+matching tag, for example `v7.4.33-1`. The packages, build logs, checksums
+and source are attached to the GitHub release once all builds succeed.
 
 After publication, the `apt` job checks the package names and SHA-256 digests
 against the latest public release. It signs each distribution's index with
