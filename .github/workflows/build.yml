@@ -136,3 +136,61 @@ jobs:
             done
           done
           gh release edit "$TAG" --draft=false
+
+  apt:
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: publish-apt
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: apt
+          path: apt
+      - uses: actions/download-artifact@v8
+        with:
+          path: artifacts
+          pattern: php7.4-*-amd64
+      - name: Check package indexes against the public release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! command -v apt-ftparchive >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y apt-utils
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" \
+            --jq 'select(.tag_name == env.TAG) | .assets[] | "\(.digest | ltrimstr("sha256:"))  ./\(.name)"' > digests
+          bash apt-index.sh "$TAG"
+      - name: Sign and verify each distribution
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          GNUPGHOME=$(mktemp -d)
+          export GNUPGHOME
+          trap 'gpgconf --kill gpg-agent; rm -rf "$GNUPGHOME"' EXIT
+          gpg --batch --import <<< "$APT_SIGNING_KEY"
+          unset APT_SIGNING_KEY
+          for release in metadata/*.release; do
+            target=$(basename "$release" .release)
+            cp -R "metadata/$target" apt/
+            gpg --batch --yes --digest-algo SHA256 --output "apt/$target/InRelease" --clearsign "$release"
+            gpgv --keyring "$PWD/apt/php7.gpg" "apt/$target/InRelease"
+          done
+      - name: Publish the signed indexes on the orphan apt branch
+        working-directory: apt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898828+github-actions[bot]@users.noreply.github.com'
+          git add .
+          git commit -m "Publish signed APT indexes for $TAG"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$TAG"
+          git push origin HEAD:refs/heads/apt

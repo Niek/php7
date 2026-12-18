@@ -19,24 +19,60 @@ code execution bugs such as **CVE-2026-109618**, **CVE-2026-109619** and
 
 ## Upgrade
 
-You need Bash, `curl`, `xz-utils` and working APT sources for your release.
-Back up your PHP configuration first, then run:
+Back up your PHP config, then add the signed APT repository once.
+You need working APT sources, `curl`, `ca-certificates` and HTTPS support
+(`apt-transport-https` on older systems).
+
+```bash
+. /etc/os-release
+sudo curl -fsSL https://github.com/Niek/php7/raw/apt/php7.gpg -o /usr/share/keyrings/php7.gpg &&
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/php7.gpg] https://github.com/Niek/php7/ raw/apt/$ID$VERSION_ID/" |
+  sudo tee /etc/apt/sources.list.d/php7.list &&
+sudo apt update && sudo apt upgrade
+```
+
+Future PHP updates come with your normal system upgrades. Review the full
+package list before accepting.
+
+<details>
+<summary>Enable automatic updates</summary>
+
+If you already use `unattended-upgrades`, allow this repository and check the dry run.
+
+```bash
+echo 'Unattended-Upgrade::Origins-Pattern { "origin=Niek-php7,site=github.com"; };' |
+  sudo tee /etc/apt/apt.conf.d/52php7
+sudo unattended-upgrade --dry-run --debug
+```
+
+</details>
+
+<details>
+<summary>Ubuntu 16.10 certificate errors</summary>
+
+Copy `/usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt` from a trusted,
+up-to-date Debian or Ubuntu system into `/usr/local/share/ca-certificates/`
+on the server. Run `sudo update-ca-certificates` and retry.
+
+</details>
+
+<details>
+<summary>One-time upgrade without adding a repository</summary>
+
+With Bash, `curl` and `xz-utils` installed, upgrade only the PHP 7.4 packages
+you already have. APT may install required dependencies.
 
 ```bash
 target=$(. /etc/os-release; echo "$ID$VERSION_ID")
-cd "$(mktemp -d)"
-curl -fL "https://github.com/Niek/php7/releases/latest/download/php7.4-$target-amd64.tar.xz" -o php7.4.tar.xz
-tar -xJf php7.4.tar.xz
-sha256sum -c SHA256SUMS
+cd "$(mktemp -d)" &&
+curl -fL "https://github.com/Niek/php7/releases/latest/download/php7.4-$target-amd64.tar.xz" -o php7.4.tar.xz &&
+tar -xJf php7.4.tar.xz && sha256sum -c SHA256SUMS &&
 sudo apt install --only-upgrade ./*.deb
 ```
 
-This detects your release (for example `ubuntu18.04` or `debian10`), checks
-the package checksums, and upgrades only the PHP 7.4 packages you already have
-installed, including extensions, the Apache module and FPM. APT may install
-required dependencies. Review APT's proposed changes before accepting.
+Restart PHP-FPM, Apache or any other long-running PHP processes afterwards.
 
-When it finishes, restart PHP-FPM, Apache or any other long-running PHP process.
+</details>
 
 ## What changes
 
@@ -89,3 +125,10 @@ Every push and pull request builds all releases. To publish, set the number in
 `REVISION` and push the matching tag, for example
 `v7.4.33-1`. The packages, build logs, checksums and source are attached to the
 GitHub release once all builds succeed.
+
+After publication, the `apt` job checks the package names and SHA-256 digests
+against the latest public release. It signs each distribution's index with
+the `APT_SIGNING_KEY` Actions secret and verifies the signatures against
+`php7.gpg` before updating the [orphan apt branch](https://github.com/Niek/php7/tree/apt).
+That branch holds the public key and metadata. APT downloads the actual
+`.deb` files from the versioned GitHub release.
