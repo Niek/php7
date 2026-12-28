@@ -70,7 +70,7 @@ so the SHA-256 check must pass before the certificate is installed.
 </details>
 
 <details>
-<summary>One-time upgrade without adding a repository</summary>
+<summary>One-time upgrade without a repository or after HTTP 403 on Ubuntu 20.04</summary>
 
 With Bash, `curl` and `xz-utils` installed, upgrade only the PHP 7.4 packages
 you already have. APT may install required dependencies.
@@ -82,6 +82,11 @@ curl -fL "https://github.com/Niek/php7/releases/latest/download/php7.4-$target-a
 tar -xJf php7.4.tar.xz && sha256sum -c SHA256SUMS &&
 sudo apt install --only-upgrade ./*.deb
 ```
+
+If Ubuntu 20.04 hits HTTP 403 on GitHub redirects, replace the last command
+with `sudo apt -o Dir::Etc::sourceparts=- install --only-upgrade ./*.deb`.
+This ignores all entries in `sources.list.d` for one run so APT uses the local
+PHP packages instead of fetching them again.
 
 Restart PHP-FPM, Apache or any other long-running PHP processes afterwards.
 
@@ -134,8 +139,9 @@ A daily workflow checks Sury's signed repository for a newer PHP 7.4 source
 package. When there is one, it runs `update-sources.sh` and opens a pull request
 with the new changelog entries, then starts the builds for it.
 
-Pushes to `main` and pull requests build all targets unless the only change
-is to `README.md`. To publish, set the number in `REVISION` and push the
+Pull requests build all targets unless the only change is to `README.md`.
+Pushes to `main` skip the build. You can run it manually from Actions.
+To publish, set the number in `REVISION` and push the
 matching tag, for example `v7.4.33-1`. The packages, build logs, checksums
 and source are attached to the GitHub release once all builds succeed.
 
@@ -144,4 +150,6 @@ against the latest public release. It signs each distribution's index with
 the `APT_SIGNING_KEY` Actions secret and verifies the signatures against
 `php7.gpg` before updating the [orphan apt branch](https://github.com/Niek/php7/tree/apt).
 That branch holds the public key and metadata. APT downloads the actual
-`.deb` files from the versioned GitHub release.
+`.deb` files from the versioned GitHub release. After publication, separate
+jobs download `php7.4-fpm` with APT on Ubuntu 16.04, Ubuntu 20.04 and Debian 11
+and check its version and SHA-256 against the signed index.

@@ -1,9 +1,7 @@
 name: Build PHP 7.4
 on:
   push:
-    branches: [main]
     tags: ['v7.4.33-*']
-    paths-ignore: ['README.md']
   pull_request:
     paths-ignore: ['README.md']
   workflow_dispatch:
@@ -112,18 +110,28 @@ jobs:
             [ ! -e "$file" ] || mv "$file" "${file//\~/.}"
           done
           (cd release && sha256sum ./* > SHA256SUMS)
-          # Reuse a draft left by an earlier attempt, and skip files it already has
-          # with the same checksum.
-          release_id() {
-            gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.tag_name == env.TAG) | .id'
+          # Retry reads only. A failed paginated request may have emitted partial results.
+          read_release() {
+            local delay
+            for delay in 0 2 4 8 16 32; do
+              sleep "$delay"
+              if gh api --paginate "$@" > "$RUNNER_TEMP/lookup"; then
+                cat "$RUNNER_TEMP/lookup"
+                return 0
+              fi
+            done
+            return 1
           }
-          id=$(release_id)
+          releases="repos/$GITHUB_REPOSITORY/releases"
+          id=$(read_release "$releases" --jq '.[] | select(.tag_name == env.TAG) | if .draft then .id else "published" end')
           if [ -z "$id" ]; then
-            gh release create "$TAG" --verify-tag --draft --title "PHP 7.4.33 backports ($TAG)" --notes-file README.md
-            id=$(release_id)
+            # Verify the tag exists. Use the creation response before the list catches up.
+            gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --silent
+            id=$(gh api --method POST "$releases" -f tag_name="$TAG" -F draft=true \
+              -f name="PHP 7.4.33 backports ($TAG)" -F body=@README.md --jq '.id')
           fi
-          id=${id%%$'\n'*}
-          gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$id/assets?per_page=100" \
+          [[ "$id" =~ ^[0-9]+$ ]] || { echo "::error::Expected one draft for $TAG, got '$id'"; exit 1; }
+          read_release "$releases/$id/assets?per_page=100" \
             --jq '.[] | "\(.digest // "" | ltrimstr("sha256:"))  \(.name)"' > "$RUNNER_TEMP/uploaded"
           # Upload one file at a time: hundreds of parallel uploads hit GitHub's
           # secondary rate limit. Back off and retry when that happens.
@@ -196,3 +204,28 @@ jobs:
           git commit -m "Publish signed APT indexes for $TAG"
           test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$TAG"
           git push origin HEAD:refs/heads/apt
+
+  apt-smoke:
+    needs: apt
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ['ubuntu:16.04', 'ubuntu:20.04', 'debian:bullseye']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: apt
+          path: apt
+          persist-credentials: false
+      - name: Download PHP-FPM through the signed APT repository
+        env:
+          IMAGE: ${{ matrix.image }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          docker run --rm --platform linux/amd64 -v "$PWD:/repo:ro" \
+            "$IMAGE" bash /repo/apt-smoke.sh "$TAG"
