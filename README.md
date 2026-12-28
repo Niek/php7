@@ -70,7 +70,7 @@ so the SHA-256 check must pass before the certificate is installed.
 </details>
 
 <details>
-<summary>One-time upgrade without a repository or after HTTP 403 on Ubuntu 20.04</summary>
+<summary>One-time upgrade without a repository or after HTTP 403</summary>
 
 With Bash, `curl` and `xz-utils` installed, upgrade only the PHP 7.4 packages
 you already have. APT may install required dependencies.
@@ -83,7 +83,8 @@ tar -xJf php7.4.tar.xz && sha256sum -c SHA256SUMS &&
 sudo apt install --only-upgrade ./*.deb
 ```
 
-If Ubuntu 20.04 hits HTTP 403 on GitHub redirects, replace the last command
+Older APT clients can hit HTTP 403 on GitHub redirects, as seen on Ubuntu
+18.10 and 20.04. If that happens, replace the last command
 with `sudo apt -o Dir::Etc::sourceparts=- install --only-upgrade ./*.deb`.
 This ignores all entries in `sources.list.d` for one run so APT uses the local
 PHP packages instead of fetching them again.
