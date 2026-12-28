@@ -89,7 +89,7 @@ Restart PHP-FPM, Apache or any other long-running PHP processes afterwards.
 
 ## What changes
 
-- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 43, including
+- **Fixed:** every security backport in Sury's PHP 7.4.33 revision 44, including
   these 13 fixes from [PHP 8.2.37](https://www.php.net/ChangeLog-8.php#8.2.37):
   - CVE-2026-151113 and CVE-2026-150630 (Apache module memory corruption)
   - CVE-2024-8928 (temporary files left behind by aborted requests)
