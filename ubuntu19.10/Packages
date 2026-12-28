@@ -1,21 +1,21 @@
 Package: libapache2-mod-php7.4
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: httpd
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4591
+Installed-Size: 4595
 Provides: libapache2-mod-php, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1379864
-MD5sum: 6207c945fa4c718a7c8b7ab45dda6719
-SHA1: c42954213eda8c88faca54ae81da70b41ca03490
-SHA256: 22495676b5120f5430602c40104c3835ea44cf8d630873e50c61ccee13d74999
-SHA512: bee9d6471fd372ed81d765498e754bacab7bec427bbdd774d5d4219dce3ed8d547983e9bae0b998db969cea5c2bc79997ee72b4aa90de434b946ee0fbc587d32
+Filename: releases/download/v7.4.33-7/libapache2-mod-php7.4_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1381128
+MD5sum: 76e28f16739c3dbba2a9bdbbd88fc4e9
+SHA1: e83b475a45aef9dc68c8d6eafe51e0875d124321
+SHA256: 478a250df65db43f13e06ffaf22131d28c21d670d4065dc54ae81b9df06c5c6c
+SHA512: 68221644d8ebef4e7306ef084a98bdf9fa7bf3fb4d11678806dd4c632d4219f374006062b257b5dec416a59af4e4fb44b3f73c4027f20ca8ba10a1db0925325b
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
@@ -31,21 +31,21 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libphp7.4-embed
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4580
 Provides: libphp-embed, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/libphp7.4-embed_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1377624
-MD5sum: 624197b6bd78b99c259f6c5dd86f40f2
-SHA1: 24cfb83434f8c70ac96e97f5eee03f43859cac0a
-SHA256: d156a3c0bd39a790746d6b73cd67501691bd727f6da4bff84abb0394e72eb9c9
-SHA512: 6b34b5e208b235c3200e114a71441311cf6992c6ea5b569387466560f1ad9cfbcb62c12f9268535c6e0e41aa1fbe04c93931a97294a317ae49de15a0c25f4b3f
+Filename: releases/download/v7.4.33-7/libphp7.4-embed_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1377236
+MD5sum: 109bf2b9f7d759b618d14b4bd8d1ce97
+SHA1: 2901de6085fdc16126e1823c9f7039db94c3da47
+SHA256: c2dba653e3716bff7afa1df2ef720047cb22e877bab9256294ce0303cbab395f
+SHA512: 1554b9480e57d3c02b418e3c48e6ce88741fb7f73d040cf7638670028b1048c6854ef369679bec7361aa71140fb8fb9a4c9ed6e1bd2f4ae67613047b7c90e4ea
 Homepage: https://www.php.net/
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.4.so which can
@@ -64,20 +64,20 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: php7.4-bcmath
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
 Provides: php-bcmath
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-bcmath_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 14980
-MD5sum: 655ae5d712ad1f21545b65e2e741fa20
-SHA1: 7b0f0189de83ef8b652a7337dce434305a4fb0ef
-SHA256: 7b6488c71f776fa60f65a04ea9a5f270a13c078b55f965ada61a064cc93f7372
-SHA512: dd5bbd3ed729f6e01b8de3db82959cb4307bf6e354f8da18bb816d527fbf94d2668105204d495e6574b69e0c20280a128897924fd039b6de66b8d75e8775a88b
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-bcmath_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 14984
+MD5sum: d42f5f8ed32a9ffb9e6a06156eca5773
+SHA1: 809adf10a4c048b1d68a79b4282f39c485f3382a
+SHA256: 32b39d74df37cbb13abc5de499cef48f3dfe5c5579c394f34dff38edd570c357
+SHA512: 66f2d9061b86735bce88b5df4c58cee8c09b5f9d2cf993b0215b19f0650d26988165da987257a3834f4134706342986cc39746e251b6da888125381f0dc77af1
 Homepage: https://www.php.net/
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
@@ -88,20 +88,20 @@ Description: Bcmath module for PHP
 
 Package: php7.4-bz2
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
 Provides: php-bz2
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libbz2-1.0, libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-bz2_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 10356
-MD5sum: a86feb73cc6ebf7b143ebdcedeaf6da1
-SHA1: 9960ce2132da79f0f337fb4e250f50d8441d24fd
-SHA256: 3ca19601594bc1d035d68f57288533cbae5c45994aae8167e878a23d97b49b80
-SHA512: a108c2461e546d66f9476bc5f5f63dfc37e4ebf2b33107f71f2153ff3d58a9ccd40e8e6b99734a24080228a19c3201b22ca12f615eb12be6358dd5c2989e547c
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libbz2-1.0, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-bz2_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 10360
+MD5sum: cca5f34a5e1ab885a1b77a474b2ca901
+SHA1: 634c8aec951bdee69e26f7304367cc359c6964b2
+SHA256: af1e4dc7eb7e2584f8f5fa4e3ca589e7599074a70a210b9c4be15ad7ebc6a0bf
+SHA512: 322bf5f88e5efc0909b058939a0d8dc1eecfdc820d0f45d6594ffc4cc40214fb868d15670fbf03c91f61e30244b76804cd95068540712de9f9a26de3d4ac79a6
 Homepage: https://www.php.net/
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
@@ -112,21 +112,21 @@ Description: bzip2 module for PHP
 
 Package: php7.4-cgi
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 9216
 Provides: php-cgi, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-cgi_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1398588
-MD5sum: b70fc76c4303dbc74188bb7fad5a1413
-SHA1: 4863d08af752ea771c638ea7f27b69e8dc708e38
-SHA256: ebf74a52ee655afabe62b8ae3454d171617e7b67b36a94216d3d35d2c5e2a032
-SHA512: 2ebae418fde3ded9e0df68c79c8fb794b845a4ef696532d88f4ce8f4322fde548abfe325e1ff6378e200e5ab09bdf8ed7e1d48eb46e840e35114bc54ce9e7488
+Filename: releases/download/v7.4.33-7/php7.4-cgi_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1397360
+MD5sum: 4829ab1e24b05452a9fd5b913050bf3c
+SHA1: 62202064ab054de180ca4a688b2ae46a37a089cf
+SHA256: a61ea05b102af5ee6049f43ceae0381592e491e9362da7041da0575dc1fc5991
+SHA512: c3043e4d3f56a8d5e89eb33fa96894381b9f10bc82ab3f8d6a5f8756145f4081fade0cc97319eb1a2c6359bf6569655816b0bbd733b37706266e9b5e288b1275
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
@@ -143,21 +143,21 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.4-cli
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4745
 Provides: php-cli, phpapi-20190902
-Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-cli_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1429308
-MD5sum: 794a47cec6732ec0144c22ae00483dca
-SHA1: 12feeb70db1a92f3339a490ed5a91d736672ec79
-SHA256: e7cbcf14b7a559f83120bebda4b49a610f18b2873e9fac629113defc93a3d81f
-SHA512: c62c5c5f729113efd5879f7270e83f25e35afcc336bbe771414eb653b070515a74946b283f8a3d3c685acb23232e64077111f828508116ddb8dfa597a59f0d6f
+Filename: releases/download/v7.4.33-7/php7.4-cli_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1429768
+MD5sum: fed85dd62bd599ae27e58ca950ce5df1
+SHA1: 963904b9d7e749a79d3e07ca1bfaedb7d8add439
+SHA256: 2c44a1b6b4979e8779e62c268bfd430b1392e6bd77779c7ae07c9f9c08a730d4
+SHA512: d57da907a11e1bfc721ac77554252da0b84b6765035a501250316bdb2b24a7cdd6ec47937af85f648853fd6a0d37c7b9bcc79ed714c498cba785aabf8f262598
 Homepage: https://www.php.net/
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.4 command interpreter, useful for
@@ -172,21 +172,21 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.4-common
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 7068
+Installed-Size: 7069
 Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
 Depends: php-common (>= 1:35), ucf, libc6 (>= 2.27), libffi6 (>= 3.0.10~rc8), libssl1.1 (>= 1.1.0)
 Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
-Filename: releases/download/v7.4.33-6/php7.4-common_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 657040
-MD5sum: a67d6954e654e4ec6859bcf34b7302b0
-SHA1: 268ba2f9f2b962c9dd5de3428ee3015933f0f7e8
-SHA256: 2cb0a21858a3e727912e4f7998c068c70058e28005b6b5073db6f7872041208f
-SHA512: 63a577af4f4657cfb30a3dcb87624597ad715c93a620060450e499cafaf1bccb3890f24a37416d38b05290052ebf4494433f60a607e3f40452c24c5cfee3b394
+Filename: releases/download/v7.4.33-7/php7.4-common_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 657748
+MD5sum: a6b0e315c003660b316c3a11c2b3298d
+SHA1: 116b1004934a5431425b640ab2a696e2ac3d3c3b
+SHA256: a2bc0eeaf52ee9d4a9cc284b8fa300b314a8ad14f63dec20aca167aab375a505
+SHA512: 0978c6428d216ebfeaa16d65ae1471617abde087af75a852d8708ec3728aebbff166e1d434ca498d72746c82275be6b1955a59b57b195e249da4413b8aef9f2f
 Homepage: https://www.php.net/
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
@@ -197,21 +197,21 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.4-curl
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-curl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
 Breaks: php7.0-curl (<< 7.0.33-1~)
-Filename: releases/download/v7.4.33-6/php7.4-curl_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 30852
-MD5sum: 3965f71c68f8ce4fdf88e11b70904171
-SHA1: 272e32d1c1f27c2700860d685b686d38fc97eccf
-SHA256: 3bf931b94b8ffebddc7c7bc7f41c2dcb4341254bfc09612f1ed4613c39bb6357
-SHA512: 4a2f8327a749ced1f03ab213b398a84cd099a685af998a4528415db41e0801ca72592493fb795ed972fc1a1cb4e25210e04bdc912a642bebe8641f8b30a2ac15
+Filename: releases/download/v7.4.33-7/php7.4-curl_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 30764
+MD5sum: 14205a0ac64cbe9ddbf3b6ad4365ffc9
+SHA1: ed152ba9c91230dd76c330fc0e8ee902419e4579
+SHA256: 1a3a2ac857d183dded54a89b807838cb730baf5ff6ff08019e8825e4eb3220d9
+SHA512: 7cf2a66d6103e317435f217ac1da8ea40e4bb86b347176ea7ec208b041d0a9c05e23b1dc35bebb949fefa084b657d2dfa61bd68106ae0189817d119136f66d2b
 Homepage: https://www.php.net/
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
@@ -222,20 +222,20 @@ Description: CURL module for PHP
 
 Package: php7.4-dba
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 96
 Provides: php-dba
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
-Filename: releases/download/v7.4.33-6/php7.4-dba_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 23884
-MD5sum: edf8a35851c630d4e10dd97c253078ce
-SHA1: 3977c11e19139bf0783c8aaf3337c97e58a9b270
-SHA256: 401ee60736533ae3048154e9997a11302e9894dc004b9222b61c5c18c17a3347
-SHA512: ea36386c46aa99486e043bf4edfaa6a7512ec6f2b988995abd1b3add18070aef13eff36925f84a05c543f8bc0b066c82253b2ccaaf3740c890a8feed4f8c7b26
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Filename: releases/download/v7.4.33-7/php7.4-dba_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 23888
+MD5sum: 6ed1a4122d7208ae99f465586e6c476f
+SHA1: 2bf8cfb9fd8307d03fd20faad69ac0e3de559224
+SHA256: 17b7a384243adda112c586fffb21feb7ca6f30df32e41af433afc61f3547d90b
+SHA512: 9c46359d418540a9a216c095cedac659e37bddaf8ddf103392a5a74bbe59b86505218b50eafd75b9eb2adf38c69dbaf3d22c893c7daaaa8922c8d619544462cb
 Homepage: https://www.php.net/
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
@@ -246,21 +246,21 @@ Description: DBA module for PHP
 
 Package: php7.4-dev
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4750
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Filename: releases/download/v7.4.33-6/php7.4-dev_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 432568
-MD5sum: f30fd5c29d528831c35b60fadf380132
-SHA1: a25dc5e62454283c131fa353599ca86d66475a2c
-SHA256: 660ca90b5f55116e1b1132cc821b28365b214b993657e2bde1f8bb4bc85065a6
-SHA512: 7173351693b1d203815ba4faff18dfa502222f111e3fdffd8ad6e85f4186f48b79c76fd816fe8cb32be98ef047ced2584139b302100418ae2ca1d8bd1246644b
+Filename: releases/download/v7.4.33-7/php7.4-dev_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 432560
+MD5sum: ee05e7c51adec5be1c37457228f50cc5
+SHA1: ef01cfa874c3511adca2ddc843ab230d9038e5f1
+SHA256: c0460daebebe1e5a675d64bc445b8a47698f8e23cc148467cdd717507774c3f5
+SHA512: 1765621e39c9df8c245510556ab51d6d92a7266be6960681f781973bc2bb21b7f9c6b6f5989003dd5cb69e42b5875e7324fa3b39217c698d6f2a9755cd6753cd
 Homepage: https://www.php.net/
 Description: Files for PHP7.4 module development
  This package provides the files from the PHP7.4 source needed for compiling
@@ -272,20 +272,20 @@ Description: Files for PHP7.4 module development
 
 Package: php7.4-enchant
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
 Provides: php-enchant
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
-Filename: releases/download/v7.4.33-6/php7.4-enchant_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 9296
-MD5sum: a083e8676e6377fa9b26c2b4ffe05f39
-SHA1: 7fb281f81a4b6e37fc5e5c471c5eb3d673bc6aa6
-SHA256: 6feb5e2e88a9d06962e0bf10c3392022a810796ab70ed88b0168c7f1bbd57930
-SHA512: e8ff4823e1770bc59704545c369a79c3f1fdd00e147011c1431ae83e19f2c40be0e608f7713f573fde1c1c2a1f557519e3015e660efa7f073052cbc48cbb3208
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libenchant1c2a (>= 1.6.0)
+Filename: releases/download/v7.4.33-7/php7.4-enchant_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 9304
+MD5sum: fba0951bd6981ecadb99041bfacba294
+SHA1: f86b6d1f73fe99450e55e5f8ac2222dfc9932401
+SHA256: 89d392d2aacb10c69ab297e92e319644507d0b744db25b5bb803c0bd4dca2db8
+SHA512: 75e5db347041733901903b69778c79bf95bd8a1a0ec670f780264e0324fb3e492ff63f416f9b8aad07f016054be14805229edef30f631dad5cdd4a41653c7e9c
 Homepage: https://www.php.net/
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
@@ -296,21 +296,21 @@ Description: Enchant module for PHP
 
 Package: php7.4-fpm
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4791
 Provides: php-fpm, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-fpm_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1448180
-MD5sum: d0b7d3388e373f4325676088cbdb2200
-SHA1: 111bd059ece5f7cef62765828e8942fa0598a6f6
-SHA256: 56a5932e14d80110daed8d84f877516899b2b3864eaf25ca0a62bd84efb07a16
-SHA512: 3b00e862f7a40bfd3a00ba8cd48b827c8953474ca7b2d3ff9701ffec955b7380a680cd15c448097ce98c58cdbf78ecd7e641cbc69f633292be348f7c4f7cf666
+Filename: releases/download/v7.4.33-7/php7.4-fpm_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1448184
+MD5sum: 6d39ec2b7533526d694f5a27f43d8b58
+SHA1: 5b306ab311e5ae9e23ea869d458cca794350a3ae
+SHA256: 1b638a44cd1a4bb248c91378a4d6d03bed96e7132155b0891feb6f488fc52dc9
+SHA512: d0dd4f77533bdc03b8f6604d25f58c93962916f982decbb6215e250281043cc049d0fc910b084b01b75c46ae87cbe57eb2d2d100534b1d4dcb897d25ed1e8391
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
@@ -326,20 +326,20 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.4-gd
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 143
 Provides: php-gd
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
-Filename: releases/download/v7.4.33-6/php7.4-gd_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 27880
-MD5sum: 43b96e31302ac0e2b142e9fc49febdb0
-SHA1: bd8e56c6bcc2274efbde6ebbf1493a7bcce82c6f
-SHA256: 2b190c633b0a0fb67ddbc6d995416751ad0c2a6705ae2786fa87b3d2ca9ac7a0
-SHA512: 1bac79b5d7c40e0f5cb72d3c4be88cb5cdc607dd12b5c074209faf09bd3e0d7ed366d828b21823848ec618e1cb8485510d369a10e95d9254c747c8cabba5144c
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Filename: releases/download/v7.4.33-7/php7.4-gd_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 27720
+MD5sum: 14811ac4d642d0cc35d76ac6d29565da
+SHA1: e742d974ceea97e64254831541e268d969356133
+SHA256: 7be40469275112f431d348b22e6549c5ab2f3d7c38cbcc7a82312fec048f1e22
+SHA512: 1a28276dc127627f3b2bfc18d5bdcb86a6cd9850188e25418d7ba52d6a32e6f4bdd1ed98d6b9cedc0b2e2b42a57ace5dfbc9541c45e38b75e2d79c4c64dc12dd
 Homepage: https://www.php.net/
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
@@ -350,20 +350,20 @@ Description: GD module for PHP
 
 Package: php7.4-gmp
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 107
 Provides: php-gmp
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.4), libgmp10
-Filename: releases/download/v7.4.33-6/php7.4-gmp_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 20776
-MD5sum: 466aeac8a48122bcb00d23c766c9f429
-SHA1: 56d1bf79116224e97da472c22616a2b56cf526ea
-SHA256: 7be95867ceda7d9f24a268463f85855dfbfcb589d8c469bf3f8cd9f082b72e75
-SHA512: 4a0598bfb768429d1dab61b2df3b9e8ff5e3d9edd9d428b5cf0d026c5fb9f9c492deac8b7857c7ad94810871ea04fd6b134df2e6c16ed4740225d4d26efa46be
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.4), libgmp10
+Filename: releases/download/v7.4.33-7/php7.4-gmp_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 20792
+MD5sum: cccd5462494df2885651a3bee392c01a
+SHA1: cfa052dcad658da454789a27f569a386b81e31f2
+SHA256: 8471c09850fe6a515743f4f7ab3bc14ee469e975db08caefdd7fd5b626c8be10
+SHA512: 368179bd78b0f859a8dc5416b2ba3ef701685185d70f1e45cf401759fdf03d0a19c3a0c156d8af73868e575258b69aa61c092984108a09e6d677ca59ced9a5b4
 Homepage: https://www.php.net/
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
@@ -374,20 +374,20 @@ Description: GMP module for PHP
 
 Package: php7.4-imap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 127
 Provides: php-imap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc-client2007e, libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-imap_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 30724
-MD5sum: cbc8d6ff1402417d5f347b3999a53189
-SHA1: 8d8d5fd611772baefcea1987870f1e2723811e71
-SHA256: 44feee818fb5dd8edc2f090e6c2139c3b40a9288028cd2ecf7ba1d961977397e
-SHA512: 7d55a16a4ed0b20ba8228be0c7775e51bc4ed810bd5e74c03f5dac1a8a3ccd80ca4f3532c101e113f8a644d5f9b85645b5da9f1a173a7b34ce5496ef1b551606
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc-client2007e, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-imap_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 30652
+MD5sum: 58700ed4cee3b25b0e992ffc8c66b263
+SHA1: 4aad4aab141443a7da370b86a07909405c175da7
+SHA256: 2198eeceeec0214f474ed24e159fafc73e269fd268a4c0e03a124f297c069a4c
+SHA512: cf5b5d6c76ee767d5f3165f1afc68cc0b2857a282145c8579fe76431acd92360ca607f3d0bc23a25a6eb46d6e4243f2515528ac5fbddb8945c78b252ebd07d19
 Homepage: https://www.php.net/
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
@@ -398,20 +398,20 @@ Description: IMAP module for PHP
 
 Package: php7.4-interbase
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
 Provides: php-pdo-firebird, php7.4-pdo-firebird
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
-Filename: releases/download/v7.4.33-6/php7.4-interbase_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 14352
-MD5sum: b2927b04895ef35db61a1bc141f24aa7
-SHA1: d71baa32408c13496d9eb3d070930b203f997119
-SHA256: 58b1cdf7faabccce701454392b553473e8eb741436342368796c64deb92bb95a
-SHA512: 029cce9fd28a7e8f633ba1b800f610f8555de90fa1bf30f0574f1e8b5ef06d2a71369ca9b112875d06ffae5f8c02104c44660067a05260d7eafa81fd5cbb87cd
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Filename: releases/download/v7.4.33-7/php7.4-interbase_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 14360
+MD5sum: 3c2224bf31e2315b87e8ed379c481505
+SHA1: 7ba27e57b5c61241960b1a14265cd134fcdf49a4
+SHA256: 0674f51740c490fca28ff010899639ea7963a4f14e1d4b5dd9e6d285c11ae3c0
+SHA512: 5136a5694bee65149f79d967191fd3ad1d22dd8e5b5812fb81db6d344404bb863be8f1efef6ee1f1cac3288d4782cf6f9f9c6706b05c06f33924ae3a0369708f
 Homepage: https://www.php.net/
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
@@ -422,20 +422,20 @@ Description: Interbase module for PHP
 
 Package: php7.4-intl
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 515
 Provides: php-intl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
-Filename: releases/download/v7.4.33-6/php7.4-intl_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 126008
-MD5sum: b72fb1cf3ba0a067a7e1c9c2078a199e
-SHA1: c242c75e0e7329df66822e18568581912a84fe69
-SHA256: 27546e2bee44a71ddb7fa1472a0a28642e84b88bfa9d10a371684855e22c74ab
-SHA512: caecb63fdc17aacc59013b564c6223ae6787344d61c125445b6797af361c69f8efd36ff2b2b24263773be0d2a389f9cc90e8fcbd50072bb7136f94ac614fc5f1
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libicu63 (>= 63.1-1~), libstdc++6 (>= 4.9)
+Filename: releases/download/v7.4.33-7/php7.4-intl_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 126288
+MD5sum: 9dbb4fe74ae132de7b86086203894cb9
+SHA1: 92e51603938cabe0f906e76ee856a96de22a1fc1
+SHA256: 40bb18c7c5a14bb0ab99e057e9b56692da89e17d9165ec60a822d4a2320c8c78
+SHA512: 6736e18d69f8bac29f15a3d75e26aad7200f128fa3c9bde0934449a29a3a6713a66a7f56a533aa3d1f6c033fd9fddfe630dd3ac819369a75fa37f37d6f702e2b
 Homepage: https://www.php.net/
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
@@ -446,20 +446,20 @@ Description: Internationalisation module for PHP
 
 Package: php7.4-json
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
 Provides: php-json
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-json_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 18988
-MD5sum: 872dc7dc290528692a1c5a81b462252b
-SHA1: 89f9ba6fe587850d4f9aabb6c9b982999f869be5
-SHA256: 3341dd14ed49e8a63cd0865ee46d51cf7209efad89472518ba6992faccaa5739
-SHA512: cdc6b19fbc3ffe5f371b6d64a79885295d6d7208de17d3eb90d08989f429cc1fc46e0cb7b8ff6424bf24ce3f7dcc684db98cacffd8979bea932e4d998f5f431f
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-json_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 19012
+MD5sum: 93351a84439ad46cc59d689002c6849e
+SHA1: c8dc74c86116027619968fac3b664c6b7822e25b
+SHA256: dc03dd708836bea5a1a37c6ab2027099adbe1ab8005c09b5719149c9e97a4c47
+SHA512: 46ca3d34c179660cf49ba8f445422dcd9897b11fa5170c094a189bd2519c7986c17f7709f4a42362bc6d7c8e9ef1137048fdcfb5fe77e1c0abc1072df97b87e2
 Homepage: https://www.php.net/
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
@@ -470,20 +470,20 @@ Description: JSON module for PHP
 
 Package: php7.4-ldap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-ldap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
-Filename: releases/download/v7.4.33-6/php7.4-ldap_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
+Filename: releases/download/v7.4.33-7/php7.4-ldap_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
 Size: 29680
-MD5sum: dc17967cc68b8545fa478f78b3db1870
-SHA1: 9887cd70e1ca74512d2bc3804b31c4784a6886e7
-SHA256: 06b2f47db3d548af437330c7156e1358397c3078bd34f189fec61312df0c22f4
-SHA512: 90894b435602105d47c7857d95cb12b5601fcb0ce7c0577cadd056296cd20d8453ab1639075a70f7fb5723500214f4d76e2e890423ac47f0470f22179a5c5129
+MD5sum: 163f4042ea231ee4bb469c23d13077de
+SHA1: 4f672359c54ded147bf59bbfb274cf828cece3f0
+SHA256: 9d017ee347fac8b8df47a0bf02eeb145334878d26d052c3f3aad97fdaed38b76
+SHA512: f6314b781110240299ae330492b7398e3ac15647fcf71e81c9fb513fbc95be31630466654a57859819d9ae6173fb2f9a8dab4283d11642f737d0d1be068aff28
 Homepage: https://www.php.net/
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
@@ -494,21 +494,21 @@ Description: LDAP module for PHP
 
 Package: php7.4-litespeed
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4625
+Installed-Size: 4629
 Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-litespeed_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1398520
-MD5sum: 83adacce7837256eaef9f91552e5f484
-SHA1: 3c8e43551d5c1485e798e0251ba3a99e9efab231
-SHA256: a333a0f8562c78f0697139a194bf5c91f94d56f46ccd829b9524d2b6bf1e9cc2
-SHA512: 45c9a597c17fad6b3b2f54468d299d37d041e04c95e72cc60b9dc518eeb50e74b57f35aaf0eb02cb17fc58fc5472e06ba3bebf6c7870b2a6e8605609e163a30b
+Filename: releases/download/v7.4.33-7/php7.4-litespeed_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1399652
+MD5sum: b31e1be38b0e765c6476e9171d0dba1b
+SHA1: 356b8bc31825031a8e7d4f21bc2d296747b0498f
+SHA256: 3dccf4b74485aa25a428d21780dff3c787a150898406818f13c7c766ea84957a
+SHA512: 2bba0524ba7418e0868e50ab5e3c7e5041d16ccf61071bdb49daf0556a245e0663afd7433d7b41d70bd19ed01756fe410511f2c63192ac77f63e4b874f1a6dfe
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
@@ -523,20 +523,20 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.4-mbstring
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1057
 Provides: php-mbstring
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libonig5 (>= 6.8.1)
-Filename: releases/download/v7.4.33-6/php7.4-mbstring_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 395132
-MD5sum: d4033278a0ce8c42cbb6431c48b596f3
-SHA1: 27187a32aeaf3d0338f29ac50bf6e60ea530a494
-SHA256: 471531ffcf2ef2da15f7fd08d446d15453d5645bf9d216e57008cbebd6062970
-SHA512: f721c0fa2e9fd6c5f81870d7696bb52524fbd3b00ed93b56865f7efb549c3146267604cffa128da5af6852e19904d7134c94860c294c4fa699dbb058d128d829
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Filename: releases/download/v7.4.33-7/php7.4-mbstring_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 396228
+MD5sum: 1fd6d1c1b0179b9ed7437594ce4a6dc4
+SHA1: dd830cfed55f5d499a9b135ef58d683d942fb86d
+SHA256: 0fbb3199d87647f746c5a9f64ad4ca1eeb7cdfde2f4640e0f4b9ed4a7e3e2ae3
+SHA512: 8ee010a4d28c844cb6cf9c920ed0d191dab1d0f3372273d2a2a66dd76d5acdd8c744c3a40e2c74f81de52dc731457521ca5277492fdd577288815508f1712eb2
 Homepage: https://www.php.net/
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
@@ -547,20 +547,20 @@ Description: MBSTRING module for PHP
 
 Package: php7.4-mysql
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 463
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.15)
-Filename: releases/download/v7.4.33-6/php7.4-mysql_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 122020
-MD5sum: 0d08160d89032c08020c086d0b45e1f7
-SHA1: d7fff7875283804b912cab60b1c47ca4d785f584
-SHA256: 137b21490261293e08fb3283a25ea99c59c2232f335ad89b1a56c59992f479a4
-SHA512: a360b57b20ec2fa390798ec56e4703dfd6a99a791f7195b592f8f2ca33b3e5353114a1549fff02ee7e375ded4437cffb118ca655705e7a3d75decc097ff15cb3
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.15)
+Filename: releases/download/v7.4.33-7/php7.4-mysql_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 121980
+MD5sum: cfbaaf5ce9071b0ec073a705d70fcf13
+SHA1: c867d970ec7ee4114df39d13753e15b5bdccecc5
+SHA256: 2fd54d72d581c33fb37a4f279b493824e9045f7e03fc2fe58f8215f0b3173971
+SHA512: 2ed2436e9bc382e1e7d561c2c56b5bc855a5062c145225a5d34398994953756b994a400f714cd70a1ef9aa54cbf6218affe53539804f5c83b1a00e81694bce7f
 Homepage: https://www.php.net/
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
@@ -571,20 +571,20 @@ Description: MySQL module for PHP
 
 Package: php7.4-odbc
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
-Filename: releases/download/v7.4.33-6/php7.4-odbc_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 31092
-MD5sum: 37dcb1a4ba068ad2117447b92ab75927
-SHA1: 2264712cac4a9d0cf0f1fd53ea2ca6708caa6c40
-SHA256: 101094881daf98a06099408a60d9cdccd906ce6fb180360fbf35079854f7b385
-SHA512: 643df1709d0353142e3b6f4ae62da7f5d2567318f7581cb21004958930ef36dc57554909a0079b67919bc74bafcca76d2e2397c5e07c09057050de0e3636106c
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Filename: releases/download/v7.4.33-7/php7.4-odbc_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 31088
+MD5sum: a70bea07f4f442640113e626027d9600
+SHA1: 5faee49c7f019cc470c359c40e95110d442568d3
+SHA256: 6cae14771f7d9a99a3e5507a6340480b5ad605241214cab5f1afb7a8a13e1545
+SHA512: ee08387a2fe6abc66ce177ebf028123030f31353c031b6c580df234f6f92e8c27e8868f016ca6621ca0a5b946c9204b43113a5cc3b5b39d210105264f3a54297
 Homepage: https://www.php.net/
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
@@ -595,20 +595,20 @@ Description: ODBC module for PHP
 
 Package: php7.4-opcache
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 575
 Provides: php-opcache
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.27)
-Filename: releases/download/v7.4.33-6/php7.4-opcache_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 197796
-MD5sum: ec56aa286aac08d7b6548b0f497b4bc4
-SHA1: 48ff592c2062d7a658908d91f7e4501e456ca486
-SHA256: 3391fbe8cc9c2f1a42b67c3965e78e416792487a601d7d4fc8c4aac4074e9ef4
-SHA512: 39dc26dae1be61130e551a560778b6b92f8537d9c3959b00502d360d08c5ddba2afe47a11708770b485aae188d4884ba71cd0c50d125015898701c2c27322b42
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.27)
+Filename: releases/download/v7.4.33-7/php7.4-opcache_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 198544
+MD5sum: debe920f7d0829adf8e9101a69bc9a63
+SHA1: 6091e95387a8d72cef8d480e6fb51ad0cf74018d
+SHA256: 27814db1cf8eb8a725513baec402146fc3cf549b815b021092371be9438eddd0
+SHA512: 63a69b6d35c9c30a6799e40c9769fdca69450a069bb37be4336e74a3117abcc49d36caed60c8a6ce064bfee3624a4359cfbb6a92b3f9ba9160023ae51cef1073
 Homepage: https://www.php.net/
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
@@ -619,20 +619,20 @@ Description: Zend OpCache module for PHP
 
 Package: php7.4-pgsql
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 227
 Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
-Filename: releases/download/v7.4.33-6/php7.4-pgsql_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 57140
-MD5sum: a26d06f8f6bc4e2fa53b2e82eb182337
-SHA1: 460f267375dea324be55448eb96b330072ce0579
-SHA256: d58e583d20e4d51b8ac8833b3ef2ce60976900185c247b75d36acd0fb9e50be4
-SHA512: 2ad69480444e2b6399fc4f6bd1bfebbacd1149fb0a6739f29ea137d3ad6cb50c1811098421ae5a0bbc97771f6372f607d0bdbea96e4eecb3b6bee0ac307efdea
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Filename: releases/download/v7.4.33-7/php7.4-pgsql_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 57164
+MD5sum: 49dacb9e51bc640bbb5e8e19e2d962bf
+SHA1: 5091801d4546e48f240ff04d50b78aa62000f2d6
+SHA256: 93ddf1ec2762fc850f62342a1bfdf67bf9fcc23fedc5c4803f738ca520c6c12e
+SHA512: e3864dc571bade2e6d9929918f1c43db555d70af69040bf4808c1ed13025fe20a3b6977ea0f03b9bd5a6bfb2d72e05274dfc986cf239296c9e11b88bc5fd89e1
 Homepage: https://www.php.net/
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
@@ -643,22 +643,22 @@ Description: PostgreSQL module for PHP
 
 Package: php7.4-phpdbg
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4850
 Provides: php-phpdbg, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
 Suggests: tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-phpdbg_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 1477972
-MD5sum: ca7655ec742d5be9a3a5512375acd24d
-SHA1: 069349b3e185179a10642bd6025c9ccfaaa96e12
-SHA256: 916b66d331b81044a3956972d9efe66a27543ace6755d5a823623c744d883fd2
-SHA512: 88c927d41296819642262a4446df6b5d5ae4bc94280f922acf96a8f65b7fe9e61fdc7bd7698caa6025ccac83b980273a041081ecf443483837b701c37d4b02d8
+Filename: releases/download/v7.4.33-7/php7.4-phpdbg_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 1477848
+MD5sum: cad6ccb2495b207ea9d9446ba57ca7a8
+SHA1: 4bfcb2b4f2ecce69f9f114bc604258073ce05baa
+SHA256: 11a5e9ba187ce3bb60ce0a3e1f3df9d802b2c67f8ebd2ffda79ed88ec4db5a34
+SHA512: 5f496f533bc9e0673176aa2d6eef71310087c84fc88e3a8169d33d907ee00ba4b9ac022a0932434ac6f86708817e698de9da61e0aa47194e33a0456b20124b02
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
@@ -673,20 +673,20 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.4-pspell
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
 Provides: php-pspell
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libaspell15 (>= 0.60.7), libc6 (>= 2.4)
-Filename: releases/download/v7.4.33-6/php7.4-pspell_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 8420
-MD5sum: 68c235db504a1c0bdec70e5b4d21f62b
-SHA1: 547b4140a67a1067085ebb0c7ba8b6385b51db63
-SHA256: 0c46e0bdeaae91d1c9c3e8e38373257ee41e77aa34bf49afd3d4883752feb148
-SHA512: b84afcabd3ceadb295fa320aef9ef800a28c35828eeb831c9bec6d2d9a08743397b2f3928d16a7acfd2aba2647c6f4550dc04b40df953a56846a8c65ffa9e2ce
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libaspell15 (>= 0.60.7), libc6 (>= 2.4)
+Filename: releases/download/v7.4.33-7/php7.4-pspell_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 8428
+MD5sum: d4ecac5aeccd06d0088225d041fad289
+SHA1: 72781e3910f9070d821cf24c2e86471c69de29a7
+SHA256: 50d6579b83925a4b105b9bb3868ce746287340f12a7a3b6c03105c11f36dd248
+SHA512: 3089d1ba4205d71091be0f54280bb2186bca54cb47e01f25fa5eee643f861900cff6f673b8c344033993076d3d8d6dd90fdbd23707b5168e999b355c8123624f
 Homepage: https://www.php.net/
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
@@ -697,20 +697,20 @@ Description: pspell module for PHP
 
 Package: php7.4-readline
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
 Provides: php-readline
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
-Filename: releases/download/v7.4.33-6/php7.4-readline_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 12452
-MD5sum: d45f46e8445f84d1c9216185a93ffd20
-SHA1: 37dc0751ea46eabe5d29a1a32122bb2214382f5e
-SHA256: 44bc372c8312ab38fd8fb0c0afec68f9da361e024dcc1028e98727947f8a9135
-SHA512: 4fc215ede27ea2a74f05589e227168b8d67cc866c8f94910f4e4aeaa83fb919f8ca48652d9289ebb67f4d0f57a1e0157b1e2a6e5babd74fc92732269afcca734
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
+Filename: releases/download/v7.4.33-7/php7.4-readline_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 12492
+MD5sum: f2cd625f163212ae5faae0a1c95a6a84
+SHA1: 888682ed2561acf4ac03f9ba96826ca9c96c1e71
+SHA256: e8231d104fd4a44028930e85e02f9a4e921632d7e49385a588867516a7499c9b
+SHA512: 8074e262114b672b8bcc49cd17c0c73e7a150cf06610d2658c408608cfe64ceedd1d6976cf0ac32a214c3d8f8d5fff56471c459364b12e444d2e2f293976bb0b
 Homepage: https://www.php.net/
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
@@ -721,21 +721,21 @@ Description: readline module for PHP
 
 Package: php7.4-snmp
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
 Provides: php-snmp
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libsnmp30 (>= 5.7.3+dfsg)
 Recommends: snmp
-Filename: releases/download/v7.4.33-6/php7.4-snmp_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 18696
-MD5sum: dddcb59c82634943064a6e6ad0e07e99
-SHA1: a77636434cbb7e22730041cb5f196253a71d1df8
-SHA256: 65bd172d515bfa447079328f91bd966f632b7f9b1862d00358002617966c50c2
-SHA512: 22a227f3ad44bdf89829a7cda0d8414e2f51ae4cd857307e604d57e87c050fc3c8229cc1f90646f82f2ea0f2e509b3639038781e6bb9c678ff9a5576ed9000dc
+Filename: releases/download/v7.4.33-7/php7.4-snmp_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 18624
+MD5sum: 31165e8f60cb4f917c02f4348bb701b2
+SHA1: 1583b5e6ba1f5d810a5367b8db41795d993df839
+SHA256: bb80612c28659eed0fef1bcde2d3018b0d09e99c557d3e1b69f9e2803a093115
+SHA512: 560e295a27dd523523f2b23666d92830072132e1170d2843dfd86cacc9189b93cd9ff41a5282637298bdaceed73457dd6abaf1c1d935080753ec0b47a9c22378
 Homepage: https://www.php.net/
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
@@ -746,20 +746,20 @@ Description: SNMP module for PHP
 
 Package: php7.4-soap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 343
 Provides: php-soap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
-Filename: releases/download/v7.4.33-6/php7.4-soap_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 115444
-MD5sum: bd48ae881c940067333744fd866bbf2e
-SHA1: 01b30e966610137df4c203b0dc0ac63144ad90b9
-SHA256: fe94d64d0dc19bc525759572e93970baad787f38540bbcbaf0f6fb737bb3777b
-SHA512: b526b8dd0e6d2ca2365b83d1cb351f5c31db0d781101872182e3ba6ab674ce271a2815eae9f7fe98c758e3268d183261b615e92132fb9eddc811ea68064222a8
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Filename: releases/download/v7.4.33-7/php7.4-soap_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 115612
+MD5sum: bc91332442684acc6a12af23ace180f8
+SHA1: 655d602da80fadcfea3c73da2526b5bcffc00ab9
+SHA256: 7e61a5dc088724c69a07baec1c7540ae637ba548e75513cd1654a8d5c4f87434
+SHA512: d8125c25f1c09ef2cde8c3c5d0a5cb0d1ccfd6fba9b35057b7701359bdc4a6dc6ccc364d16f266a06485b4e0cfe73180c4dbbc281447493e9005c84cd834c8b1
 Homepage: https://www.php.net/
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
@@ -770,20 +770,20 @@ Description: SOAP module for PHP
 
 Package: php7.4-sqlite3
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 127
 Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
-Filename: releases/download/v7.4.33-6/php7.4-sqlite3_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 26736
-MD5sum: ffce2218d9d641ff3ea46f8c86fceacb
-SHA1: fe926c4c7ffb65767b1e851e9df02fe566124e97
-SHA256: 8c0e742282d10817ec875534327142307c5f56b37584283656a9e7eb4fa39b2e
-SHA512: 709d352fb065899812ecdde4bd23c58013e279c9290e699ecc43322599066f7104bf9bba5533ae9cb9c39ae48f3c5767d32207a83abc141bc92d492abead6777
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Filename: releases/download/v7.4.33-7/php7.4-sqlite3_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 26716
+MD5sum: 7a441021f6f22003abd57a7bf7d72be1
+SHA1: 919002476b4c6b3262dc1756096269ebdbd881df
+SHA256: dd7fff40e13950d969b44cb54956455a17737395786d84093300020b1149f6af
+SHA512: aaaca6ed04921a2d6d4c734704bff575fa0dac279d0084b95d845e332b3a0344eb723c43fd3a38cb3c5cb74bc13f6d26f71965c7dd645354a9ee22ed3cc2f572
 Homepage: https://www.php.net/
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
@@ -794,20 +794,20 @@ Description: SQLite3 module for PHP
 
 Package: php7.4-sybase
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
 Provides: php-pdo-dblib, php7.4-pdo-dblib
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
-Filename: releases/download/v7.4.33-6/php7.4-sybase_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 12100
-MD5sum: 4c57cf50aa5f081f75a5cd0b067df37a
-SHA1: bd573fe2016206da3dd7b6382ee6bedccc422abf
-SHA256: 51b0555c262cf549d5a491e5a2cfecfa49116de2a3ee0b2acd96274f7babd03b
-SHA512: 1e38d07f57a12bb4fcbaa5bbffdc6272279af50a5ad1d92907118d28ff0a1a6f9ac2c7205f06826c1d6c3e5253bafd560d9cfd2bd6adfd77874ff9295e42029e
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Filename: releases/download/v7.4.33-7/php7.4-sybase_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 12092
+MD5sum: 935e42a996d559abf11f330ab3be7343
+SHA1: e9b22336f63d26903380233fa5de2dd7c51a3b00
+SHA256: bf096064496d6d361069a7c8428cb49a82ba6316c7ade8eaf7d2394c59b1264c
+SHA512: 99e60826ed4e0a87f3f8488c02574e1c32a13588b040d3128eb3372a929590847b8b9d9c37097d6986407fe2135fd0e9af8fec9659e272c60729d1811f8a3582
 Homepage: https://www.php.net/
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
@@ -818,20 +818,20 @@ Description: Sybase module for PHP
 
 Package: php7.4-tidy
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 91
 Provides: php-tidy
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
-Filename: releases/download/v7.4.33-6/php7.4-tidy_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 17740
-MD5sum: 4a276838911b0a99c875411ca93d9bbf
-SHA1: 12acfa2592c333f14381450f2191b4794dbca27b
-SHA256: e23ace6d7ed24d3f1d91a8770338621f3fa42abd67cc7f64eb50c167f5562f9d
-SHA512: 20c608f4f0374730d0f47b91a636a2d8d2639e123bfe05729c0d7b5703c29c8183389d7f768fc7b057d0e7f73f21078ef5bad7a6365fa266fffd3c010856394f
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Filename: releases/download/v7.4.33-7/php7.4-tidy_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 17564
+MD5sum: 520382e1e228cc2605cd8b5722298c40
+SHA1: 37823fb3c0698c71568a530721b90edfdaf9cff7
+SHA256: 7f97718c77914e3af43a44afbdbb92387a7fd9d706579b68ec61a6ea875c81e3
+SHA512: 86f7d9c325efb60971ef220c158ea4e61687004d1c18009fe23104ed81ff43f9c5b7e3b361998ba15412f5f1eb78edb429644a23fce9afbdab4194ec2e4a8883
 Homepage: https://www.php.net/
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
@@ -842,22 +842,22 @@ Description: tidy module for PHP
 
 Package: php7.4-xml
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 441
 Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.4-xsl (<< 7.0.3-6~)
 Replaces: php7.4-xsl (<< 7.0.3-6~)
-Filename: releases/download/v7.4.33-6/php7.4-xml_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 99408
-MD5sum: 243d7f2c4f2f4df38fa596de24a44555
-SHA1: 8d75f113d05dc683c63415d24fbec3c5c1f8f25f
-SHA256: a322beb9ebca1b7bef886d802516e045fc2fb0626eef75499221ccd7bf5de896
-SHA512: c5e7bffd42e0731dfb67588129822150a86813f371dbfb4a99906e03365d265fa7ec6c4e5a2d68d2f976763009d2351e8dac49f02f89e056116c71af7f7adadb
+Filename: releases/download/v7.4.33-7/php7.4-xml_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 98992
+MD5sum: 0a0a30737be6532fd8def3c12bb6fe54
+SHA1: 6010a5aee81618b7e2fec361ec44268773da83fb
+SHA256: 08b4fc67e3dc0b034045154eb95af27936fa56f926bdc660f636de649197240c
+SHA512: 15eb3e72b128adaecb0aed990106c8f3a4efbee9f35025b3559be48872c69221e89d45d8109a438d14b62ccc4cd079aa4a0c7eed747358939673a50bb312a4df
 Homepage: https://www.php.net/
 Description: DOM, SimpleXML, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
@@ -868,20 +868,20 @@ Description: DOM, SimpleXML, XML, and XSL module for PHP
 
 Package: php7.4-xmlrpc
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
 Provides: php-xmlrpc
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.14), libxmlrpc-epi0
-Filename: releases/download/v7.4.33-6/php7.4-xmlrpc_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
-Size: 12828
-MD5sum: 78f7f5dfcac3540f334c26965fce2f3d
-SHA1: 2ce5b53bc01ff44ad185922af382c3b64ae8ad02
-SHA256: 685c65a214be052b001d191be72d591ec4bf604279d6865ee2cdcbb380b0df9a
-SHA512: e9da6ce1879ee616f930bf90677ffe4ce47894fdbfe24091183b75baf701e240dc751f0ac7876a206438e4f359eee447a60433fc4aa0efc9a9d706a2ddfa902b
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.14), libxmlrpc-epi0
+Filename: releases/download/v7.4.33-7/php7.4-xmlrpc_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
+Size: 12884
+MD5sum: b1dc32cdcdb6aec65cd0790e0fffa14c
+SHA1: 0d69358b719f64847764fb5d54bd9e9f1dd6b4af
+SHA256: 835267fc4b66382e49ad92606a19ec37073488583c984f9e942b90f317b2f62f
+SHA512: 1ef3eb349088fcbd1bbf48ad4b4d815af7ea27de859fb40e1915fd5a0e575e1201bf19572bdb84fe62dcfe035833bf05bda144d8f78e10b34796a7db4d097cdb
 Homepage: https://www.php.net/
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
@@ -892,19 +892,19 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.4-xsl
 Architecture: all
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 90
+Installed-Size: 91
 Depends: php7.4-common, php7.4-xml
-Filename: releases/download/v7.4.33-6/php7.4-xsl_7.4.33-43+php7.6.ubuntu19.10.1_all.deb
-Size: 60432
-MD5sum: 129d6bf15e1d73b44ce127ebf3793589
-SHA1: acbcf6f8a6833fa313ff3544b8e386f1d2f3b651
-SHA256: f2318ab5548c46abee6d62be66e4abb02c8019b6cff2beeb97462b27691e20eb
-SHA512: a1258929461d6074affaf0865c4e9071425859daa5aec62aea3ffc8a95c7871d24d07a22b029231f302378c0714d597d2f9e386253d1758157e2143c1c70a2ab
+Filename: releases/download/v7.4.33-7/php7.4-xsl_7.4.33-44+php7.7.ubuntu19.10.1_all.deb
+Size: 60696
+MD5sum: 7ecbe83e8b996054c4a7064fdb42cc8f
+SHA1: 8821d7e676e169b39cd63b995ba6ba0e9ed7439e
+SHA256: 5e07ec6af20c5d2eaf27cc65c80443d0e0b5619ac45ee93f14553134582f4328
+SHA512: 4b8089416cefc3a2123d13fc0ab4323b22582c096a615f0f013bca79468a57049359e48083db7cb0fe5eaac772fb0aaf1615947f26e3a26460834adf5cd08b90
 Homepage: https://www.php.net/
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
@@ -912,20 +912,20 @@ Description: XSL module for PHP (dummy)
 
 Package: php7.4-zip
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 99
 Provides: php-zip
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~ubuntu19.10.1), libc6 (>= 2.27), libzip5 (>= 1.5.0)
-Filename: releases/download/v7.4.33-6/php7.4-zip_7.4.33-43+php7.6.ubuntu19.10.1_amd64.deb
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~ubuntu19.10.1), libc6 (>= 2.27), libzip5 (>= 1.5.0)
+Filename: releases/download/v7.4.33-7/php7.4-zip_7.4.33-44+php7.7.ubuntu19.10.1_amd64.deb
 Size: 21396
-MD5sum: 0ca5ae8deeb22405ec7c6b7d61e94974
-SHA1: eee4ee6b6533b138bdf65d613854771e75491d41
-SHA256: f42194242e6c37c31ac8a26ba9a414c8b602303805bd90f8971c5fab2b624d88
-SHA512: dea26d7578627a7ee332a9c634dab0bd1c3cc8a6a9e2cea4b0750bc9727cf9fe57a129ade0486e2342626401eb6822209a15d3505edfcfca98e3d4c9fa10026d
+MD5sum: a9152ada33feefee03009b78382060ca
+SHA1: 691042bbd3981629584095860e26e6e7368bd530
+SHA256: a43a0011c71afe8491c682a779b969e5d8e44026f715459d7cc68f27ea8ee37a
+SHA512: 291f35414156b2ab20091ef92860e73c776daddba73e274e25a6dac3cdb19716d8bd37e8e80ea67520b8ed2e35633137e16f35fb8ba8c857fd4b1027a14ff4bd
 Homepage: https://www.php.net/
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
@@ -936,19 +936,19 @@ Description: Zip module for PHP
 
 Package: php7.4
 Architecture: all
-Version: 1:7.4.33-43+php7.6~ubuntu19.10.1
+Version: 1:7.4.33-44+php7.7~ubuntu19.10.1
 Priority: optional
 Section: php
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 93
+Installed-Size: 94
 Provides: php
 Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
-Filename: releases/download/v7.4.33-6/php7.4_7.4.33-43+php7.6.ubuntu19.10.1_all.deb
-Size: 60804
-MD5sum: dc6f98898e1fdf54873edc41b2498274
-SHA1: eb213b6405b49e21af2233e5661d12b805640b67
-SHA256: 06b093fbf071e9bef3851044565cbd6a75857405bbcdc5e7c7b17c60ab86dc8a
-SHA512: 221508303e5a0e5e6096b8bca1167d3799d135a4a0fd11c9ca7057eb5504456a7fb747183ffee7575fb88fb5f9b02d8a21182a4d2d525a7aa0a3b491cec30f62
+Filename: releases/download/v7.4.33-7/php7.4_7.4.33-44+php7.7.ubuntu19.10.1_all.deb
+Size: 61076
+MD5sum: 8ac55b4955dd1ecf8aefca0d5001dcd4
+SHA1: ec77643c6feee1779a7d9d2216a6289f537febc0
+SHA256: dcfb8510efbaf67ffaa4a79fb51cac138f9b7b3de8ead537e9d33fc71b9f0e39
+SHA512: 70215cd7f5076b03255bff39ea78a6c9d00171bd9726b8ab80067f39af2bfbac5f9c382efed7e18021be4ffc0f7bbcdfd58227c564f3e24f979a150cfd12686a
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you

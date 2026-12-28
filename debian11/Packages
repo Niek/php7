@@ -1,40 +1,40 @@
 Package: libapache2-mod-php7.4-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 6894
-Depends: libapache2-mod-php7.4 (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6450604
-MD5sum: 732258f80433f6a2b0c11213b8fd9303
-SHA1: 0391849a018be92c036ffcba97df310c25453a64
-SHA256: f8998b4d79ff88968c550928c9deb9e5b543a49e757acde58506c8a8d91fd0ff
-SHA512: a94697d652d236cb1545a1fc046c00590fcea790576ae70d8d84abf429e4de8f1fbf5cf7ed19ead3d2b92d0a11e96353f6a355c4c4ed6033495adab3499572da
+Depends: libapache2-mod-php7.4 (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/libapache2-mod-php7.4-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6452688
+MD5sum: b973ffd47f9f08324e97ae44641a2bfb
+SHA1: dbcfa36c9d1e729850d8ce0fda3a698c258c6b77
+SHA256: a4cb454bfb80ad5c9f70c48cf4574a5daa3a31486b26ebabb5647a3e4d393bf8
+SHA512: c55c5ba1a94af68f5c852942c930ec249a2a5c38019505ce9f7cabdf420299fb04b53159948ba9965cb295973814b6715333b7c3b74ec0f735cda535d1d8c028
 Description: debug symbols for libapache2-mod-php7.4
-Build-Ids: f9d67d14b6a5e79a7343d7da384d774052495a38
+Build-Ids: 8b9a017d303c0c976c128f92f24d9ce494b0f667
 
 Package: libapache2-mod-php7.4
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: httpd
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4622
 Provides: libapache2-mod-php, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: apache2
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/libapache2-mod-php7.4_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1382792
-MD5sum: a0228a489b243d9ac2d26a03d361240b
-SHA1: 3274f87ec89e43edd0c8b9bb3f991015ddc965e7
-SHA256: b4af1251db649e3679386891b15e05201c587960f571a4bd2beb10bbffd223e2
-SHA512: 874ed50a0339bc069140b00bea4663f82fe71b707c10cdd0938f85410a7aa7c4d733d17768ca8f6752d3be256987131c40c38173b44bbc7495cdb7c6840f5ce4
+Filename: releases/download/v7.4.33-7/libapache2-mod-php7.4_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1383024
+MD5sum: 7304debafed1dc286841714234e161fd
+SHA1: 3c30848708b58d720f8b64005165fcde905b0418
+SHA256: aaab7154e677f7294a1636a1bc95b1e065563b1a77d7382727d94e7222011adb
+SHA512: 3c4b1fc9ef2a61f1e744b054690b1dbdf6ec0f96b9a1984ea61974ac4c053700a10c35ffda043c5ddfc07d53f8d0a519635c9315ec0ebfa617c867212736eeec
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (Apache 2 module)
  This package provides the PHP module for the Apache 2 webserver (as
@@ -50,40 +50,40 @@ Description: server-side, HTML-embedded scripting language (Apache 2 module)
 
 Package: libphp7.4-embed-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 6867
-Depends: libphp7.4-embed (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/libphp7.4-embed-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6423988
-MD5sum: f8c7120a5a5679951b29cea52534002a
-SHA1: a3f8c13cdf97a97ccfa9918678ef3ef669bfa4af
-SHA256: de07caf0e4e5fd643414fd07bb02c5bf1e12095b2d4e3aa7d9b09fd09b821a41
-SHA512: e65aa8dc1625d9f197d065fc0ba20f41c37629e643545351c40763d35d2ba4685535303159c3c7f9ad0312b204d66f3ac6416f081fcd538a1bc00f64a8632c2d
+Installed-Size: 6868
+Depends: libphp7.4-embed (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/libphp7.4-embed-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6425524
+MD5sum: cbd932d19bf82a5d2a5fe7b888052f81
+SHA1: e90c1f8cb2ebe88efb516cb3a2e515bbcf1af3e6
+SHA256: 0a5fba5c13360cd134e845929d829304b43ffb37e390f02bd75902de55115aeb
+SHA512: 4c76e825e70d24564c212462cb9ee022a06d0f696b28232af278d3244862a7e82e1f9ac7e67dbcd44aa49eaf992384c6a4d69931280cc33d0ae35a819a2327dc
 Description: debug symbols for libphp7.4-embed
-Build-Ids: a26ca8fa1f4311c2f64d90b25e9db3fb0af9ad02
+Build-Ids: 4506660416ce6228938d73c2db1a63472bc72b08
 
 Package: libphp7.4-embed
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4607
 Provides: libphp-embed, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/libphp7.4-embed_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1379576
-MD5sum: a58b59e97fea3f2a14a1b970e74c928f
-SHA1: b05e6d7a728d939be3b98af4ca694b3dabbc6148
-SHA256: dbf1f714922a698c6ed56c8a02873f5f1f16132794ef52a5c6d1284ff6038c73
-SHA512: 74541f219c868fbfa37c5d5e6a006afacabc3a7858b6cd6f2802891d1b3fa20b246fb5b311fc51f84473668af1b9fdb2e594232417336b8c506bf530ac6f8b2c
+Filename: releases/download/v7.4.33-7/libphp7.4-embed_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1379040
+MD5sum: f399297ade0f9caaa7d0573ee16ad9d8
+SHA1: 26be280e1e5a1fbe96a824167acc2b3ab6a554bf
+SHA256: fd5e48b5ac4fb2e5317757f38c53849b128bef85b24a4c9d4acd179910372b49
+SHA512: ca8d6775904aa76b9931e8ef19c752a5b3b8feda1eea550c7473674a153bc438087459eb549df20fa0d70540ace8ed59894eeeb9758c6e77bf46f71eed9e72b0
 Homepage: https://www.php.net/
 Description: HTML-embedded scripting language (Embedded SAPI library)
  This package provides the library /usr/lib/libphp7.4.so which can
@@ -102,39 +102,39 @@ Description: HTML-embedded scripting language (Embedded SAPI library)
 
 Package: php7.4-bcmath-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 71
-Depends: php7.4-bcmath (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-bcmath-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 55252
-MD5sum: c189313c2a6175df3b572f272d40d8bb
-SHA1: 7c619895eedff763e8e7fdb822601b4b18355bb7
-SHA256: 398ff5fef089b3eba2088caf8fe1acfc249afb083be563f320a059d342402c47
-SHA512: 8d6d45021b9a12c1f849a98a25b48348b9461abd1bab86794249956bb3121d737a01a3aac090cb4828adeb3407bba5c848183b1ba161bb5d29e841ae6115b352
+Depends: php7.4-bcmath (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-bcmath-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 55260
+MD5sum: f9a935b7997d53cde5359a6d69ebd3f0
+SHA1: e3a996d30cb560f4c3d2227fa57923b255eaa202
+SHA256: 659ba2b0bfb731b08e8be87eb5802f8765d357ddd09e822eef8d18e9584a0911
+SHA512: 37f52339bc0e433fb04572f396141d75bc17711f12e68da24eee437529777e0cd3c1583f0fd0ea547f507e3217d92d7311647be2323d4f362520aa9dd3b93b4d
 Description: debug symbols for php7.4-bcmath
 Build-Ids: 340ffd285807462090d367c0aacee225d2cdb446
 
 Package: php7.4-bcmath
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
 Provides: php-bcmath
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-bcmath_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 14724
-MD5sum: 6879d1373cc6727ce20e77f5207e5460
-SHA1: 7a973055d86000f50b476785e0e3f079c453936f
-SHA256: db00623f18b936b4cadcb397098e82bce6239194e8e05f527d1add10ab2f3cc8
-SHA512: 79477812107e1fcaab49324d89f7e2891997649d7b487a0b94c7441d6acacc9c553fabe2c8e92804315b5b52f8360769d76d59f59f24d191ade23fa4c90c9497
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-bcmath_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 14720
+MD5sum: 8e5b8cd2cb49c6d6adda7f0508c2fb05
+SHA1: 7d9d5bc318d284d99908f03cb9a1d138146a583b
+SHA256: ffdfe00e76475c30dda3768c2ae02dcf0d8f1ecc22dae31a90398de3c5b3acb7
+SHA512: 6627a8c8e7986117b30a0ba3d0b5e76db888b04df35fc856073b80ca062bd03d34931f94ffe42d90fb0aa6aece566827ad859bfc2b96c82bb6693bfee188ffab
 Homepage: https://www.php.net/
 Description: Bcmath module for PHP
  This package provides the Bcmath module(s) for PHP.
@@ -145,39 +145,39 @@ Description: Bcmath module for PHP
 
 Package: php7.4-bz2-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 51
-Depends: php7.4-bz2 (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-bz2-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 34580
-MD5sum: 6b43eb02c5a02906a4970d7d1b64cdf3
-SHA1: fa3f458915a65aaba3a93959008df22221f46294
-SHA256: 9a77398dff7859f7b015737e70ac8487e02d415061c8bd0a3761ec4e630f946e
-SHA512: 2667113e79f19079b66ca6299aea969b1c78c457ebf7ede7d203f6d33d722a472534501f5ce08e9959fe1b924c04c4b89b141e9630258ea70408c4a1f755064e
+Depends: php7.4-bz2 (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-bz2-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 34584
+MD5sum: b04ea9a303a7699933a307ae102309fe
+SHA1: a2dd97bdaa60098a363b73dd94cfb8b80ae08791
+SHA256: dbdd470a7c67100b9ddf29d7277ada51ffe0d37046173203f80a43904c72a32f
+SHA512: 564c442f36baec38608f5a08c581aa470f9ff9e2ca3ec95e6c7e508e855812a8135e78f954e9638b4741ba65a6e0a4af69829d07336a2c54405acf456b0fe95c
 Description: debug symbols for php7.4-bz2
 Build-Ids: 6bdd40250fe8f75911f2a263fc7a7c36b8bdb3d8
 
 Package: php7.4-bz2
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
 Provides: php-bz2
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libbz2-1.0, libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-bz2_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libbz2-1.0, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-bz2_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 10236
-MD5sum: 023404e19d7541fddbe8a7bb9ee0c246
-SHA1: a654a9b2708b071723b2e6c141f90271ec206046
-SHA256: f1a49f598bf4e2eeca92cfe0a7efbdd1f81104ec460249d8d796dc8501280e8f
-SHA512: 68786d5a7cb3dba30bf65bb89568caaa47ad580e539a1015556bb4bde8024c7dd03f52bc6661ef76ace0aa3efe5dfdb496030a0629bfc48873a284af6b302554
+MD5sum: 0929a7dba07df6c6762f6b797ee729e1
+SHA1: 2f090678729562da8c46c966b1d39787fbab21d4
+SHA256: a02ced5105b3fd2bb02c772ccd48b3fe898c5083347c9468e44ad52d03cb07cb
+SHA512: 19cf9c3bdf348ce74750cf4918917c3280da07a787af53eb0e4f6318eecc1fc105714e50712f70b2f3a6823dfdef9dc3a30e79cbded8b7020f3a1eb53cb7c868
 Homepage: https://www.php.net/
 Description: bzip2 module for PHP
  This package provides the bzip2 module(s) for PHP.
@@ -188,40 +188,40 @@ Description: bzip2 module for PHP
 
 Package: php7.4-cgi-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 6932
-Depends: php7.4-cgi (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-cgi-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6486848
-MD5sum: 12679b33f6b33c04ab494448bc96f33e
-SHA1: c84115685e91b01776e50fc55504449e9775ad82
-SHA256: deabcee4ca933166894643136265cdc1913d63daa7496b155310a41ee92e80ad
-SHA512: f7c90e1d8c58c4a8984f0bd6ef225f84da36a404451925a6b590e94e904db3996bea3c141fecc02056907dec8748767bbe45270a322900ee3d1eca1a858e7363
+Depends: php7.4-cgi (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-cgi-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6487120
+MD5sum: 1e90beb609bf162d9ca7c0225713398d
+SHA1: 52f5ad634d07702ef8c1a758a00141c88ec20c20
+SHA256: 6ee2ffb5775a8b7f9e81bfd168e422d5626af5edfcaaef2a078dfd558e8945e1
+SHA512: cfeedf97305e270567f88c29979e3f735f9774dfbd48acb99265f1898845abb4664d8b1280e5eeb128d058321abc1b764a04410a56bec0291e82740d8e0bf318
 Description: debug symbols for php7.4-cgi
-Build-Ids: 1dbd788de498cb5d33fd9877f2acce6f34fb0455
+Build-Ids: 828fd83a4c8c36efae3a9df640b9e991f3d85755
 
 Package: php7.4-cgi
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 9158
 Provides: php-cgi, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-cgi_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1395412
-MD5sum: 378424ec0b7c7772cb8073401e1cce5b
-SHA1: ab53a8c64eeeff78b8b4e877418407ab7debb461
-SHA256: 6f19ebd39420993a0ab23a7f5ce4a952bd0064f04495339cc0d578f80308cf3b
-SHA512: 341618a69009fad4581a86d84c45202f149f9ab1b2c6eb28f236306d2b8509870f74d2264f99be68b8ad1dde36f9d0b1a1035f63ff08abf0fa0e45cd0ee48f3b
+Filename: releases/download/v7.4.33-7/php7.4-cgi_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1394472
+MD5sum: 1a2156939531117f71db0480531f52c8
+SHA1: 66ddc452a237558d51e0f2aa1b1f108bb32e26cd
+SHA256: cb0851937c1ba644c9925c9b21eda254aa9f4c2b71d724ec9fca7275661d288a
+SHA512: cf118a5057fa7e9f627598d3fa3bbf0fa27897d0e265f91f96e68c9f26e0309e7ef9b3f2c6a00c15c55670599ab299aa0946983965a3cbca006c8cf262b4af77
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (CGI binary)
  This package provides the /usr/lib/cgi-bin/php CGI interpreter built
@@ -238,40 +238,40 @@ Description: server-side, HTML-embedded scripting language (CGI binary)
 
 Package: php7.4-cli-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 6982
-Depends: php7.4-cli (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-cli-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6537240
-MD5sum: 215795df35682bda6f4500a33ac9e380
-SHA1: f6b046ba98a180d862c52ceaa90b7daac59abc6b
-SHA256: e8e4557fded688b39fa29ba07a3712ebc6b9414d1e28ea76fb6306acfe602c17
-SHA512: 3c257ff8c06ba0d826b520fc402ca9fde41859ecc39df7d727cdafc7ef90426515fdaccae314b04f175e81a7f082810f0e67fc5b652a6f74d7adcc2e71fb7113
+Depends: php7.4-cli (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-cli-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6538052
+MD5sum: e3607d03164d67a2edeefae50e85356b
+SHA1: a36635536eaea92c17cead11fb06ca2c9844a63d
+SHA256: 01116103f575b65e548278833321b2322bb12c0addb5032720d620eb7142aa2c
+SHA512: d989d4640d3fe0137e48121f24032b020204ed7979fcce9f26dcb9c8102688a635dcb0aeec2bc6534fe6ff9e8baf17154caa4703a94edb0dddab7b711c33dfc6
 Description: debug symbols for php7.4-cli
-Build-Ids: e3284aca0547193f8403d82ca482ff7dbb551560
+Build-Ids: aed68dfcc9c12ad8929778e9606172917a4e019e
 
 Package: php7.4-cli
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4717
 Provides: php-cli, phpapi-20190902
-Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: libedit2 (>= 2.11-20080614-4), media-types | mime-support, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, php7.4-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-cli_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1432756
-MD5sum: fc9495a696a342e36cc6a9492d62d482
-SHA1: 16b7c6915a4319677d74004965eb3e04bca946df
-SHA256: 154527bc9f8b8ebe7aa0c1cfaf329c576c5ea366b114f1e8e56dd5e3309fab99
-SHA512: 58ebee5af633f5bc463bdc36f33d1465237091e9da9dd4c16b6a3a8d98c391d1e1678a1da8618e6666a2a093916f886eb8487ac1d431a980fae5e0353a236ecb
+Filename: releases/download/v7.4.33-7/php7.4-cli_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1433536
+MD5sum: d2778003964cd63af710b2cd3997b233
+SHA1: 6906bf2f20eb4915068526b807686f73392d08a2
+SHA256: f2dd4cba3e0057a9ca30793bcdbc5fdb425584ac2361d6b008cc3adbe0416556
+SHA512: ba2247ba8ee820fb5cf900a94ea2f856f179927b3cd7f8bc1069946e2acf6b75a5e9a2f3327990d8d0e0527b26172580c46cb73dd48a6052cea6b5371bd9b978
 Homepage: https://www.php.net/
 Description: command-line interpreter for the PHP scripting language
  This package provides the /usr/bin/php7.4 command interpreter, useful for
@@ -286,40 +286,40 @@ Description: command-line interpreter for the PHP scripting language
 
 Package: php7.4-common-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 1608
-Depends: php7.4-common (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-common-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1420560
-MD5sum: c160a6cc28d13c07f037b9323183d4bd
-SHA1: 69a12cd1a3bf45515cf90a09b89afa28761cda4f
-SHA256: 85b063cd9ab227d4be382b2bb049513fe3600009e23f7986f80f566b83d2dd96
-SHA512: 3580ef95fa27e868499e7ffa14a5119aa1a5eb1bdfc50798787e7d2baa4b90bfc05f8be74d5c5127ed971b13de856779a8974e0f77a6128b51b665fb52ee9f02
+Installed-Size: 1609
+Depends: php7.4-common (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-common-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1421700
+MD5sum: 65345b01227f06d070686b4318a59392
+SHA1: fe1868f299ea55bef5b1c54145f7a55638df17c8
+SHA256: d34ae9c43ad4788534ee723abfe7dc42839de7b9311e12001b86c9e433b65589
+SHA512: 8b87331dc66108f055f801e61b50f289c18f47dce9353b86ca2320b866b7f8694ccc6f9d2cf9581ec25ab9a69f4c1b5f8b02ed92c6ec544b896a9f96fabea18e
 Description: debug symbols for php7.4-common
-Build-Ids: 045164fe6f0b7c1129676a3a3cde3cf0621e9b2a 3c601eed5bad7b888d5f501fd930edb28b99075b 3e46c0c156b3b282c6500a49274ca26e457bb986 4998fe322c6cbb1c8559457ae5b6c44a28e5ebd9 5096edc2ef3f07d8f6720ea5e0a47e34a92afcdb 636eee09cf893ef574187cc3c8859af5045f4a21 64688992f3cf65c3f5b4192a31b5a53b1bd37bc6 6a7acf2eaa40b143961aa47d582ee0bfdac9b904 8da784800de10071ad0705725428ab27225beda6 8fe281d262009d320c830ef9aa0268d37ffc8c80 a106b41308b7f4025f43493d86de117aa62d3e92 adb3b6f5c1050f44b6d8b9ab0bb4c7f2ea487344 bee6d90d27f4d2c76d7b091f649a0137a22b9f65 bfbc24ab1b06f027e0d521f4787ef1bcbb098d37 c27167a5e842edc51c4b2854aaabb062e71488b8 c4677ca229ba2bfd6ca2950553b6acbdb29064b5 fc439d5d21c96481e4e634289b0d3ec32ae5c31f
+Build-Ids: 03ecf3c597af66011cf310d7140c18c260453dd9 045164fe6f0b7c1129676a3a3cde3cf0621e9b2a 3c601eed5bad7b888d5f501fd930edb28b99075b 3e46c0c156b3b282c6500a49274ca26e457bb986 4998fe322c6cbb1c8559457ae5b6c44a28e5ebd9 5096edc2ef3f07d8f6720ea5e0a47e34a92afcdb 636eee09cf893ef574187cc3c8859af5045f4a21 6a7acf2eaa40b143961aa47d582ee0bfdac9b904 8da784800de10071ad0705725428ab27225beda6 8fe281d262009d320c830ef9aa0268d37ffc8c80 a106b41308b7f4025f43493d86de117aa62d3e92 adb3b6f5c1050f44b6d8b9ab0bb4c7f2ea487344 bee6d90d27f4d2c76d7b091f649a0137a22b9f65 bfbc24ab1b06f027e0d521f4787ef1bcbb098d37 c27167a5e842edc51c4b2854aaabb062e71488b8 c4677ca229ba2bfd6ca2950553b6acbdb29064b5 fc439d5d21c96481e4e634289b0d3ec32ae5c31f
 
 Package: php7.4-common
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 7032
+Installed-Size: 7037
 Provides: php-calendar, php-ctype, php-exif, php-ffi, php-fileinfo, php-ftp, php-iconv, php-pdo, php-phar, php-posix, php-shmop, php-sockets, php-sysvmsg, php-sysvsem, php-sysvshm, php-tokenizer, php7.4-calendar, php7.4-ctype, php7.4-exif, php7.4-ffi, php7.4-fileinfo, php7.4-ftp, php7.4-gettext, php7.4-iconv, php7.4-pdo, php7.4-phar, php7.4-posix, php7.4-shmop, php7.4-sockets, php7.4-sysvmsg, php7.4-sysvsem, php7.4-sysvshm, php7.4-tokenizer
 Depends: php-common (>= 1:35), ucf, libc6 (>= 2.27), libffi7 (>= 3.3~20180313), libssl1.1 (>= 1.1.0)
 Breaks: gforge-common (<< 6), php7.0-curl (<< 7.0.33-1~), php7.2-sodium (<< 7.2.12~)
-Filename: releases/download/v7.4.33-6/php7.4-common_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 657412
-MD5sum: f7dc0dc003ef5028fdd992dd7776b0c8
-SHA1: b8a29716e7cb6f7a43d9be72893cab7ee3aa0246
-SHA256: a47900877561cc2f8edfcb0f53be18a916a9b969d30cb19fd14a586b3f881086
-SHA512: 7ad74525e7d418a65beacfb1851bb5ab5eae55cc6ad73025753cd88ecce86d14a7286691da0313d012880b7d8b0b5650e9a0081a2df610f2a4e9534513341aa7
+Filename: releases/download/v7.4.33-7/php7.4-common_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 658460
+MD5sum: 4177e7812750b2096f5b4693417ea846
+SHA1: b93c78a850cc0734c2fcd8df9254ae37e288e6ac
+SHA256: c95abc97ebe97dcea3673e3c57f72657afcd0c915a4081671445a736ade6019a
+SHA512: 51afb29d832f069cda14acfed56571ffc1d0b59c36231af75cedab9d1b22fe81d1456f5b255c0dc10c668b8ccc51587f731a0a9b8b47741700214467e9170751
 Homepage: https://www.php.net/
 Description: documentation, examples and common module for PHP
  This package provides the documentation, examples and common module(s) for PHP.
@@ -330,40 +330,40 @@ Description: documentation, examples and common module for PHP
 
 Package: php7.4-curl-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 158
-Depends: php7.4-curl (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-curl-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 135248
-MD5sum: effb727bc19d2d72ee1fd143fd7809d6
-SHA1: cfb536056098a04478d14121852bf61087ab68bf
-SHA256: dd2fef9ed0e4f898977c420d0d238e66ee642d48aeaeecd4fcfef8022bced733
-SHA512: e575225fe64518c831cc43347677e208be13d3088157542246c4ed0da07e07150b53ab127154c2818c492d9bbbf825c9ade9e9e56fcbe19ef593ff9a8f855b24
+Depends: php7.4-curl (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-curl-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 135284
+MD5sum: 909e6ff8dcfde5e56fda9136e8688139
+SHA1: 7d6c1e8faaf0860a05ab1db5298211aed962858f
+SHA256: b5bf3db31f9eef9e1a1d7006973d31c19cf9624acd555015f5abf7daaf23eb87
+SHA512: f0c46132b93ef7ff06bfe4f495dc7725d4ac4921ad681278b11b7e77515b3a30d6dfcd3ba158d76c4d7ecbefb5ac2ae79ea17af695d249a1eed500acf281dbf4
 Description: debug symbols for php7.4-curl
 Build-Ids: 3eb9deeb5bec2168f8dfda4efe859d459d9cf278
 
 Package: php7.4-curl
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-curl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libcurl4 (>= 7.56.1)
 Breaks: php7.0-curl (<< 7.0.33-1~)
-Filename: releases/download/v7.4.33-6/php7.4-curl_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 30860
-MD5sum: 4de632a2e9244df1f5e14bede2873910
-SHA1: 6e666aa3f6d407419ae7b7501a97060a9a3e804b
-SHA256: efa7882a6a29a9324e89083bf8c8be0ce2a7cd4eea0fa754ef27a23321e9f731
-SHA512: 5c4e94845d947f3a3f6bac710ec356986d9d00f2a6f67c93a1add55b11eea5451837d4472e58bc636a7f979484ec53ca257f3254342af8026ce3ee0a947cf354
+Filename: releases/download/v7.4.33-7/php7.4-curl_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 31000
+MD5sum: 5a3119d5fce9a2574a8c738c0833f2fe
+SHA1: a5494fe0c46196b5d99a8605778ef879a53e9135
+SHA256: 891b66a661eb4ba0cb1a9718e2e647f1c211d79946086fbd5154fe54af975fd5
+SHA512: 5941465d3940667f5c35136a7a46573bbfb9ced856a3c51855a5736379d72eb926b8135c4cdf6a0ec11cff0392c375814708e360e10dd63ba772302655fd4c44
 Homepage: https://www.php.net/
 Description: CURL module for PHP
  This package provides the CURL module(s) for PHP.
@@ -374,39 +374,39 @@ Description: CURL module for PHP
 
 Package: php7.4-dba-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 165
-Depends: php7.4-dba (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-dba-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 140964
-MD5sum: d027d8d665682c0d8971c3a8195f2b85
-SHA1: 286a7c7c7e26502c6042d6aa1498d1da18027f07
-SHA256: 261021c317803a3670038f19c96766c4090f282cef8c9526df059f0431a00aa4
-SHA512: 638131b6cbd93d71cdac5a491027731e5a4c186818036d5909b89882b8369e346c34866cbc2791af5c9e8f196342ec793a861b1c1f1a3b8d3d2e45f7945eaeee
+Depends: php7.4-dba (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-dba-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 140976
+MD5sum: c3797d899fc7a6f8dc2bed184bf5d604
+SHA1: 6852028692c579641ebafad622615726b022d125
+SHA256: 8e275868c440cd5b5ed01e806c0a26734ae8cc0b453a48755ad99b07deae1878
+SHA512: 712550487953ff0826b8bfe9ac4e4d353cff9e3134ac4a80b226d53b3f4a02b6879445d05dbb13dd16dd526bad80c7169433460ac91ab430dfee3d4b8b942d0a
 Description: debug symbols for php7.4-dba
 Build-Ids: 4040b548ca0d735d1a7a29832564b95b629d7f50
 
 Package: php7.4-dba
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
 Provides: php-dba
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
-Filename: releases/download/v7.4.33-6/php7.4-dba_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 23372
-MD5sum: 7e1ccf72cbe0f5091e38ac6b29a816cf
-SHA1: 7267b2ab1486925e8c2f807033a616308925a1f3
-SHA256: 7cfba9421568c47d5db424a2adc65b40240bf737de70ed1497859c7dc54378fd
-SHA512: f2a40a155fa99b92682ea383fc4050a6be85764c87efa77f11da79146f67108799158e0d0bd03b59bef2f82a024c920630630cda0a945f770d147ea86d40a6ba
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libdb5.3, liblmdb0 (>= 0.9.7), libqdbm14 (>= 1.8.74)
+Filename: releases/download/v7.4.33-7/php7.4-dba_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 23444
+MD5sum: 9ecb4ac687cfb7e6b431544aa4eefadc
+SHA1: a325e09f683d4fa3525efd44e95965a2b8a2197b
+SHA256: 86be486279764f7b6feddcf2ee1b96a62233bcba5a15476a44fff253dd48ef81
+SHA512: 6b72ef6d11247dcbe70c391f71f21c70f07ac0f821a62b0c6f8f34d17438bd565bc696f650d336d02e30a919eeb235d5590a12662a0d1fccb01143ae011ff99c
 Homepage: https://www.php.net/
 Description: DBA module for PHP
  This package provides the DBA module(s) for PHP.
@@ -417,21 +417,21 @@ Description: DBA module for PHP
 
 Package: php7.4-dev
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4750
-Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-43+php7.6~debian11.1), php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
+Depends: autoconf (>= 2.63), automake (>= 1.11), libpcre2-dev (>= 10.30), libssl-dev, php7.4-cli (>= 1:7.4.33-44+php7.7~debian11.1), php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), shtool, libtool (>= 2.4.6-0.1~), pkg-config
 Recommends: pkg-php-tools
 Suggests: dh-php
-Filename: releases/download/v7.4.33-6/php7.4-dev_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 433824
-MD5sum: 95f422cc972dbe2b7adc7fc7c9544a68
-SHA1: 5d194058b1fd68022f4fbb6c03748cf90d21a1ba
-SHA256: 5de9ed155353a52cb651b89a6c7cf3714634e314cf8fb3db57bc4d05927303ba
-SHA512: 1b30ba14465ab6201ef413429269b4cd2043755361d69531124782345d776c28f0159bb6bf765e69fa22d7b1197a0119b6b53053097c5a6d7f0049967d890a46
+Filename: releases/download/v7.4.33-7/php7.4-dev_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 433836
+MD5sum: e9a7a611490a7bc38c60355576f40aaf
+SHA1: 5ef863f1c6bce8abe002d8e6bbe6977b19b86e11
+SHA256: 3191c3b4b882600aefbabb10eb75e195c5ed0eec2a29e157c4dd81e5034c698e
+SHA512: e7be16ae12e11fa1e64a46cdd87203e9546bc95db5e8c718f4253c19494315a199830ae8f15e2bc33a394b2694e17a6fdead37dbd1be21cb6c002525db089037
 Homepage: https://www.php.net/
 Description: Files for PHP7.4 module development
  This package provides the files from the PHP7.4 source needed for compiling
@@ -443,39 +443,39 @@ Description: Files for PHP7.4 module development
 
 Package: php7.4-enchant-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 39
-Depends: php7.4-enchant (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-enchant-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 22436
-MD5sum: f4e58d4a4ec5247a9a57358f704aa1df
-SHA1: 8e7bdac19f1db4a49b55a07b71e16e11f05f5359
-SHA256: 215706bbffbcf3d2b79e9cb12bcb6614df9c042d3c8fbf64492dd4df7cd377c1
-SHA512: bfc1ea9e2e1fe85fec397bd1cd74ceb8f0572bf4cd8ed6cde42862a87e9b5cd1dc660a2c56799490ba243520e3f6486d4c4449d08a090cd1749f0d980957c151
+Depends: php7.4-enchant (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-enchant-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 22428
+MD5sum: d9429c8e4e3d9211d6faea99283d8935
+SHA1: f31df30da96d9fae0913a71ed679924ebf2db592
+SHA256: ad6d1d8712d0b4d1f9bd276872de82b00c5de82576fa512579ceb5676319f9fe
+SHA512: d5ff3a585663e0a0cd974e12592eaf05079c042a9e7489ce2b7eb9f768fa5bc646cca4f9868844da18a3ab09a3ffff5f84f1fec78189df9b800e3d4f08faa689
 Description: debug symbols for php7.4-enchant
 Build-Ids: c8ef36c3e7745ec868076e6bc5e8873ceb1baea8
 
 Package: php7.4-enchant
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
 Provides: php-enchant
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
-Filename: releases/download/v7.4.33-6/php7.4-enchant_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libenchant-2-2 (>= 2.2.3)
+Filename: releases/download/v7.4.33-7/php7.4-enchant_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 8800
-MD5sum: 41c9e25ac479f02287bb32363e417f21
-SHA1: a703cd70531f29f3145cecc9201da79f4a00a16c
-SHA256: a1b9d5e722f4726da354d1fb58784a339db01dbf2a9746874eabbc6c95fe847c
-SHA512: ad06a5523e8e53e7691f61b3445653fb4631637262c68b0567ffbf8e1dbedff8ad94dba7d2bb4a34314b5053fbc3c61f18925261ed60cd4e0a8a13eb17a567f8
+MD5sum: 08dd8637916e5f9048a8f16f6809f8bb
+SHA1: 5e85be6dd8c287b70ee4d9ec365500946dae5b7e
+SHA256: 96f6e9f988fdda81c43cee78eba0f91f1aef350222c1c2f3a73568442ab1c672
+SHA512: e8f549d4ee26763feeb242b48aad22ee8fd042707c33aec9494cd8ff4a23e22551558a20a6a2a8d35698a71594cc53756b0177465228e20a6703f23bc2be5df6
 Homepage: https://www.php.net/
 Description: Enchant module for PHP
  This package provides the Enchant module(s) for PHP.
@@ -486,40 +486,40 @@ Description: Enchant module for PHP
 
 Package: php7.4-fpm-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 7098
-Depends: php7.4-fpm (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-fpm-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6645556
-MD5sum: 3a0faea4b7e3f22875b2e81b473f771b
-SHA1: 145d613d80186a8fa465d22a94fa56c919c985b9
-SHA256: 527963baab27732a17c8080bb3afb06142a6bcefc86405719eb5574ab5f828d4
-SHA512: ec00207b715a7df509dfa7a53fa343b6df39281aca0ed6d82a1593a181e71c634a5aa007762b076736c83e85ae46bc62b38f82b2bb1e9d676ebd830ad227384a
+Installed-Size: 7099
+Depends: php7.4-fpm (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-fpm-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6646128
+MD5sum: ad9213f49963600946f6e14828378c61
+SHA1: ff7f09b4264c91886ba416a3c27ad6dc43aad037
+SHA256: a64a5b88d42f06064754951312d9fa2497ce18b94ee6bc11ae580366c23a4dbe
+SHA512: ed9797c6cdcef429afb8dbfd2e49e5f9fa751a40c158af016971d3971286464f7dd099c7282602ae1d8b3972228eebe43dfef3fb07c8328a65cb8072a8f4113c
 Description: debug symbols for php7.4-fpm
-Build-Ids: b4926fcb4629467d84e27992e676779dcfe2b4be
+Build-Ids: e703584709f0af148e2a7c32f9a302ddf215fac6
 
 Package: php7.4-fpm
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 4755
+Installed-Size: 4759
 Provides: php-fpm, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, procps, systemd | systemd-tmpfiles, tzdata, ucf, libacl1 (>= 2.2.23), libapparmor1 (>= 2.7.0~beta1+bzr1772), libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libsystemd0, libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-fpm_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1446112
-MD5sum: 34a186a8bd641878303a2ce44a849ecb
-SHA1: 831bb503a6980d2e3fd35c24fd076a2d3ddfe074
-SHA256: fc3e93709b1a58cf321a555644f94f4a0faa4b136051495dc3159e4232c5e5a6
-SHA512: 3b3970b982e6e623b07872c8692d725721e45dce13448cef2e9147b68fb5bd19d3685ee288f60f9a0b8dd30ab5eb5797e435948c88474e8ef499c5e6b837c05f
+Filename: releases/download/v7.4.33-7/php7.4-fpm_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1447028
+MD5sum: 2c75c04770a2f0f08cb018f49e3de593
+SHA1: 94bb4893b0cd671fa7cdfedffa7c74aef915da09
+SHA256: b6839b2ba92a8cdcdddea884fafdf171699595c2f935812d3308e331b717240f
+SHA512: 3ec5003ee197e722890f4a76a396c75f4d1925571b32388e393b146fa6dd7c03d7b1846deb22a0e48477d0114f683091207aca2c329a0c1a719b23c9f94ffadb
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
  This package provides the Fast Process Manager interpreter that runs
@@ -535,39 +535,39 @@ Description: server-side, HTML-embedded scripting language (FPM-CGI binary)
 
 Package: php7.4-gd-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 103
-Depends: php7.4-gd (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-gd-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php7.4-gd (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-gd-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 74628
-MD5sum: 987d02b602786784bd816f6c410f5789
-SHA1: 2477e5c443fdc816dccb429f992fb69d00659168
-SHA256: dc0b270b1c9e841bb237dfd3e814e63addb8d2fad1d618c347276e6c0583254a
-SHA512: 0fd36d905627f00fa6e3225a7940a616755e571946aea061010da0f7b1fabebca05718ae79c758d901bf940c3dfef73477370919002015c42374f2384986cdc4
+MD5sum: 5b473eff5873d68f67d3222439ea6e71
+SHA1: e307c5807aef1f4244616cb574f1ed2285d79b7b
+SHA256: 9b6f5f076435fd73a21e9c304dfab51f098172a0d26ce839cb8016f47fa0067e
+SHA512: 9920199463a8150f3369771dc66a16bb913ca193d9b8c0f223908860f15ae7f3608fa5441a9eebd03ccefa47046f5676afc6a6ede77eea826eb63bcfb04992e0
 Description: debug symbols for php7.4-gd
 Build-Ids: f1c4e0974f95f257ef4425ed9f13cd1518a43229
 
 Package: php7.4-gd
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 139
 Provides: php-gd
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
-Filename: releases/download/v7.4.33-6/php7.4-gd_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 27688
-MD5sum: 5cc686d7657aa473e078c03a4f0b9e43
-SHA1: 3cebabf872f8052a8cb1a9f5f4863bd5c73f41ce
-SHA256: 665937c4825c6a61517b755476872892ba7b457f770b47b6332aaf0f5ee0e6ac
-SHA512: 52dae34300b0d8f17084db5b0b49daa27c3263157d654695286ba77386c4a25013ba39a6b3b0ef67fc75813d62117fcf95c3190e6c506855976ca406927a9904
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.4), libgd3 (>= 2.1.1)
+Filename: releases/download/v7.4.33-7/php7.4-gd_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 27780
+MD5sum: a1e8210d2c83ddf60fa8f97fc2f30770
+SHA1: 2dd2f95a41815c2d01e83d8f1be5a6afe1e05104
+SHA256: 6f799bb356a1c0f1ba7cb1daead832511f225b2b65a16ba45ea6e389779473df
+SHA512: c208898451ee3c775535c2df22f61cbda32c692f942bdee028c0881f02a1f8d4132cbe9b7fa521ffdde806c2c29ef1d4577a28ebe91f4d806e7c09df64d4caff
 Homepage: https://www.php.net/
 Description: GD module for PHP
  This package provides the GD module(s) for PHP.
@@ -578,39 +578,39 @@ Description: GD module for PHP
 
 Package: php7.4-gmp-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
-Depends: php7.4-gmp (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-gmp-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 54896
-MD5sum: fd51e4106466a37edc9556d57e8f5ead
-SHA1: c8be0551d195114f4c60d296c7fed21737abcea5
-SHA256: b9b1835dcbc271d9d0ced20d423553bad3270aecfa61a44ce72f9cca22ecb0f9
-SHA512: 37d16b4dff1ba50f561dde492d8daac3d35cb8f6790af7badc8afd9b95c5fff3c933816e45d92d72690c64cac347935287008e358841d2c91d47786d513ed6bb
+Depends: php7.4-gmp (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-gmp-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 54916
+MD5sum: 9dcf11a5342c5ec7a44c7d506893465b
+SHA1: 676d363f834a4c747b46a12f1e3ff97339f8d4be
+SHA256: 1023bd0dc296920aa3640e317a4cc7681a47c1eb06ba67c8e8e1c230bc62d498
+SHA512: f3d6131001861046a682a92afa6a007529d11d6cf6ef13096e14ad881223945d951688c02f81607d89c4ee39062ab8cde0da8f10e41c074481647b9811e35194
 Description: debug symbols for php7.4-gmp
 Build-Ids: e4a2d1b29320f5d8872b333c169147d02624436c
 
 Package: php7.4-gmp
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 91
 Provides: php-gmp
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.4), libgmp10
-Filename: releases/download/v7.4.33-6/php7.4-gmp_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 18372
-MD5sum: 1e6209ced245d97503cac1e4ac5f896c
-SHA1: 337c1574a56ffaae21c54f32ff6fdb06291e793e
-SHA256: f610874ae27745bd9465f901609d658ae85fd3667c96cc5883112e04325059f5
-SHA512: 8766b13ee6807c8b8b9aa5f53c493830fc4c4d845819457f615d2d5776ef533ddc977cd6f8cf5aa5527e4ab51136e5236860135125d1c6f36758223c81b5c7cd
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.4), libgmp10
+Filename: releases/download/v7.4.33-7/php7.4-gmp_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 18328
+MD5sum: 177454c7970f7cede8316e9c6fe9816a
+SHA1: 2353fa910f0a462ed3fb7d81aeda25046a16e687
+SHA256: 69d0ac0f456c5df3107288f9207647399db6b59d5bce3632652517183ec62984
+SHA512: 2441ab362390c3ef3adef84fa476526d39195fa695c4005480d1843ba7bbcd5d09429bb91ddabbbdfa9deb728eb1af053cbda3d1ed5da8adf407159828ea9fde
 Homepage: https://www.php.net/
 Description: GMP module for PHP
  This package provides the GMP module(s) for PHP.
@@ -621,39 +621,39 @@ Description: GMP module for PHP
 
 Package: php7.4-imap-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 116
-Depends: php7.4-imap (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-imap-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 93312
-MD5sum: d2d96bafb7ced8c2289cca1437b035d8
-SHA1: 8de8d5d40765613f709c6ce33d7faeccf439b6aa
-SHA256: 2e45ac38640c061ec10ead2789e6348a05d0498d0f98c22089e9b6257d774186
-SHA512: 50bfbba3e79d0162e3e159750cd8aac88609f654aac7a622e3587a4c93c118b2ead6d78a53e63e919c9a8f529b3e08d721bc99fda4abec3707b38ed2d77cf3ef
+Depends: php7.4-imap (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-imap-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 93288
+MD5sum: 7ee302090e1ac9e99ae62cd854b9e81e
+SHA1: 50f2ced6d80fe3f3883e7922dba1dbc2317552f8
+SHA256: 65680047dbc0cacb4f985567116ce469bb25cc25ba469cc9761a552ebeada1f7
+SHA512: a74dd8ccc438a192f9e2e37c91a5b792ef3f8e0b004a23155fe1d76dff40fc53095d21c0a82fdd47612d537cb94a2b07f7835aa98aa2d7cb2c92685ede2fc5e9
 Description: debug symbols for php7.4-imap
 Build-Ids: 1e6f58e9f9bec5bba577baf3e9dc1d236ac7402c
 
 Package: php7.4-imap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-imap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc-client2007e, libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-imap_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 30716
-MD5sum: 41e9e69727f330e6f6ee6881c8e0ea0a
-SHA1: 1b0e7cbf09003f116b6070c18b380ace61f918a0
-SHA256: 50515ad76f1189e179538ec5743f6025ceb100f037a27f593c3f3584937ea1fa
-SHA512: 90384e2aaf0da2e4612802a6a5904b7c03f8328f2f643bddf5566785cd55009baa291c049f10c0011659f99a81e2d3f5826f5d448effc937a22fa3d58c896bce
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc-client2007e, libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-imap_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 30784
+MD5sum: 7b83702ce0f359f44f60f7895d110723
+SHA1: b6d6d14089e57c778c02e2ad3c536d489c5303fb
+SHA256: ad281324e834c4a8285195e7a038bd1f5b741c6bb1f96677e75922ec50eb12ab
+SHA512: 2ee7ce9c66e8c5e1b9282c1072ece720addfe8e535223e09e8222b77f863125f1b6cf7c7c5f1e10b8b5c7a8002587f2d464e8beff0bb4688e4d427659e663f6f
 Homepage: https://www.php.net/
 Description: IMAP module for PHP
  This package provides the IMAP module(s) for PHP.
@@ -664,39 +664,39 @@ Description: IMAP module for PHP
 
 Package: php7.4-interbase-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 76
-Depends: php7.4-interbase (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-interbase-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 59816
-MD5sum: 142c6650e57eb13b34a9fdbca6314c4a
-SHA1: 78a23db3aab5a30a40bd1534c34834199f55e3dd
-SHA256: 3409cee552f34eb42d7a5b44d96f387e1600b2b6bd012a97744a3411b3e817ec
-SHA512: fbdbf7e303c660d902921da0b0e155c69674faf5f4f8f53ad6ba9db67649529881e5e13bf0d88fff3d51fac0d9ec74d43290b74950d60105bb79c36fbe627674
+Depends: php7.4-interbase (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-interbase-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 59820
+MD5sum: 7e28c519263041f9f903123095b05150
+SHA1: 40b8adff0f3b1ea06be917cc44f4739830feaa9f
+SHA256: 64ddc437eab42e875edd4088ba196a5cef1012dd69a02329d644d7eba5b1ca90
+SHA512: 1d6af58de98b79dddcd9cf818f36f0c0b189cdfe23e7f31df2d4fb3369ca6f8ec2a656d818268011a6a872d3134ae7c27ddc24030c492e4cccc67d22df3db711
 Description: debug symbols for php7.4-interbase
 Build-Ids: f8cbb2011eabf7c2a6b82344086833bb27986543
 
 Package: php7.4-interbase
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
 Provides: php-pdo-firebird, php7.4-pdo-firebird
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
-Filename: releases/download/v7.4.33-6/php7.4-interbase_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 14248
-MD5sum: 1fd4d34a168ac29545aa491f860ab706
-SHA1: 9cd48e154a38c2b9eaf249364309f1f7f1d3e867
-SHA256: a8d8bdf604eee5c3360a4ced43a6f209bcc754f2669375a07408cb7e454b76af
-SHA512: 1fb5799be96fe9a4129b8ae7fc94873803732f59ba8c03f538a330b1996425c819e343397bdd67ca6d1bff741962bdeb5cd431cccf5c0d36cec12f99a55fdc02
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2)
+Filename: releases/download/v7.4.33-7/php7.4-interbase_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 14268
+MD5sum: c2c7d297648c3b6f4207043a2b1f15d0
+SHA1: 3db2221b0ec8143186daef38735c352e3ab35345
+SHA256: bb6ae6f4085df1069553719334772d0a9345e0a8c6e2fff1ba363ab3423caf3e
+SHA512: ac4e814cad1cce1883c9641ad82aff67c4acef9712890b539420676c3999d0f9eb03057d799632bf1422c58a1b2332bbdd8193551dd63242a2979be235d82d40
 Homepage: https://www.php.net/
 Description: Interbase module for PHP
  This package provides the Interbase module(s) for PHP.
@@ -707,39 +707,39 @@ Description: Interbase module for PHP
 
 Package: php7.4-intl-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1010
-Depends: php7.4-intl (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-intl-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 911636
-MD5sum: f0fc73ceb2073c224e4f6648ad44d5ad
-SHA1: 41c790a603cc4d4ec0e417fe27063bf7ae9fda9d
-SHA256: fe75d0fda1d949d1143d3a901c06e4fe9323f506b1b53b37edfedf38a1ecebd3
-SHA512: 35360c527d48434c3dba91ecb5c424ee1d90e02f2a1b78d491c0c1afebdd7b21f1fbbc57a5ec6b4d5635606c8aca25736e53263ee3193ed104e111a7bea5168e
+Depends: php7.4-intl (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-intl-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 911652
+MD5sum: 0b5883814676a6d20759e8eca3db3baf
+SHA1: 03c62022582a5bfdd26d32c514cba3ab0349bddd
+SHA256: 0cef9028217a3f4b4661a7711d7a7b07868792438dbe1af342d7a2a7b25cb58a
+SHA512: 13cbd2c95fb3592bc4e47c0934a0fe90fc36ffbd47357d696b8fa179a701c91a2da260adf55b0774a8c85c5faa69e00d0a6c466e0e47647897533c8f92d4a27b
 Description: debug symbols for php7.4-intl
 Build-Ids: a45cf68c2aebab622a50968d61aa533d4c029228
 
 Package: php7.4-intl
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 483
 Provides: php-intl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 4.9)
-Filename: releases/download/v7.4.33-6/php7.4-intl_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 122532
-MD5sum: 5aa6b7f8c738c2caa83e1f7fdf4c5415
-SHA1: b98d608ed1a06a62437e7ab78aa9b12c07893e26
-SHA256: 3a4a9c7e600f2e07d411663e51b0eb75c3c032add4199ff171644c11377600e0
-SHA512: 82c1de48fa7cd14e7187d3a604891c67cc0a677d84db89380fef75e163c1eccb4557e7626f0d204b313607a9998a0b5b8a352eb9a5d5d675418e88cedae12d7e
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu67 (>= 67.1-1~), libstdc++6 (>= 4.9)
+Filename: releases/download/v7.4.33-7/php7.4-intl_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 122784
+MD5sum: b563dc2de696b2485487ec1d38c7677f
+SHA1: f18cb4845b41873fb7c673aa2913371399181dae
+SHA256: 76f425200bff53325897514b295d650fcc3e49cc3f8c685b4171d86d13fbab8e
+SHA512: 2aae35095ed12798d8a9bd1742f4a44e6eeb78769e6b12ebbdee406fcdd1d91fc5de160a94f777ea45e5e7f35926edbf4489c0283b9b88990ba654190a3d533e
 Homepage: https://www.php.net/
 Description: Internationalisation module for PHP
  This package provides the Internationalisation module(s) for PHP.
@@ -750,39 +750,39 @@ Description: Internationalisation module for PHP
 
 Package: php7.4-json-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 103
-Depends: php7.4-json (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-json-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 87828
-MD5sum: fa1ac88fcc86fdc81034cd8bfcf22661
-SHA1: 8aff1712fae3e9346361eb2c056af2159c305c3a
-SHA256: e013b688ca1961d7ddd69fde13d4a77dd279a001352fd4836ef61b117b3855f0
-SHA512: d629bdc51442257219f999f28f2ed68b98281f6f04c65e11961ac3abf0f27e01b3f6f93c98395fde46ed621dcb7ddd0bcae246be387676efe522f28e2458c7da
+Depends: php7.4-json (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-json-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 87836
+MD5sum: 1db8f92b86bd7cbca238e4ac3e2de4a1
+SHA1: ece7e271ee945cea8ebdd9f2fb03b09e57824c82
+SHA256: fc50efa8fec9569fdd181da202dadb31d28f11be3cb85362e0efd48b5de8bd13
+SHA512: 1913b9f66689eb4b42e98da970f738c193290a86b0e043ffe474f5782cddc0d2177273025588358c7915c21f191c3258831dd613cb8018e688d7a68a563f2732
 Description: debug symbols for php7.4-json
 Build-Ids: b8504dd74da51e656dce07f3cef73fa6a69826bd
 
 Package: php7.4-json
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 75
 Provides: php-json
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14)
-Filename: releases/download/v7.4.33-6/php7.4-json_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 19140
-MD5sum: 1ba4c830a592fc2960686e3677c85d70
-SHA1: 92069e0c206811518610babce2c65f2f1c5601a0
-SHA256: 671c8a408a1aa71756d2b035f72da6694f14b145d25c630351aea6b4b9ea2a70
-SHA512: dd2fdf1bc781b8bc33ab83b7c27a83864af42f8e548f9836b9d06fd899f40cdcb0b0ddc5adf86a2e18c3caf7cb70466a66a321c99cb7ac5498729eefc427e9da
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14)
+Filename: releases/download/v7.4.33-7/php7.4-json_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 19156
+MD5sum: 766c1a51ec02fae64368de11f7ae09f2
+SHA1: 2ebda584b1f9320935c0549a88a21a352b0da3c6
+SHA256: ede2baee1e26f985babc891ae4dc4cfdb8e1b3f3f64784b69ae4859130350948
+SHA512: a41a1145a6e73d95871397367ac1c0309b69ecc090993e3b384d7ba18c4ffa9b5a68a99200e78b13f5b99208398556c793f0ec7d42812f3390ab35adc7a0db52
 Homepage: https://www.php.net/
 Description: JSON module for PHP
  This package provides the JSON module(s) for PHP.
@@ -793,39 +793,39 @@ Description: JSON module for PHP
 
 Package: php7.4-ldap-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 108
-Depends: php7.4-ldap (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-ldap-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php7.4-ldap (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-ldap-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 85572
-MD5sum: d48348edefb61b45bc53780399b8ffbd
-SHA1: c92d57f66d8b3b6e218ae9b44f53dc72b471f091
-SHA256: bce6a742aeca6dea01a681df99c3e28e6ff0ce66a9989f78aec007a517ac58e6
-SHA512: 19bdfcb6adffd1731c97c74c6d981b39daf4e50a8bfc05a3a3e280d98d69eb596419db3114459e955eb488d4a3f352991034d546c5378694c7326394a1c737b6
+MD5sum: 6945d4855bcb5e6ea1be58f2675bb21f
+SHA1: 6b4205e9b7560b8357f1fd1812cc9cd35ccd3252
+SHA256: b44617c29562a93dd82b0c62fc0ea9a4f315fb43aa51876befbd38ed4a5adc98
+SHA512: 117c72c8f1152ec59e71f8f01cc74904881ef3a162d93b38516efec8ef49939e82f6eec19508d9ea5f74fc66b214dd007090816ad52e2674f3f870ee792aadd0
 Description: debug symbols for php7.4-ldap
 Build-Ids: d9ced02811be57272c93f69c404d501dde58b048
 
 Package: php7.4-ldap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 127
 Provides: php-ldap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
-Filename: releases/download/v7.4.33-6/php7.4-ldap_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 29540
-MD5sum: 011f18367f076a93aa3f43a8a6c7f5e7
-SHA1: dd3f769d5c11a44250a9b5498ccbc7dc6c52b52e
-SHA256: db059f336df9356ffd01808376e190af164f07886581736b34fa0ad471304d0e
-SHA512: 5206fd9cbdd3206a1a58e5f9406a9f392bce9ac2981ff8000720e2007ff602691d10ff5032c4fc776f3032a74144c2bd95604e947e3ce9a6cac13666648dc37e
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libldap-2.4-2 (>= 2.4.25)
+Filename: releases/download/v7.4.33-7/php7.4-ldap_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 29472
+MD5sum: 4faf861f5cb58c809ca6980113637cff
+SHA1: 318702d1a16f25149404ddb9036e392f2ee414e4
+SHA256: 77470e76224ab2b222382f7effd213a151f5b11bae86b3e60702a085262c570d
+SHA512: 47f58c3d5afdc48bda9dae41333206d9b06bd82a5cfe7defbe6a1432c761e6b72395655481dc6c5feb6613114d503f91900a6443112d2e69e272d05e9fb0d7a0
 Homepage: https://www.php.net/
 Description: LDAP module for PHP
  This package provides the LDAP module(s) for PHP.
@@ -836,40 +836,40 @@ Description: LDAP module for PHP
 
 Package: php7.4-litespeed-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 6929
-Depends: php7.4-litespeed (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-litespeed-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6482464
-MD5sum: f27bf43ad93a5ad6f4c5cd674b322e2b
-SHA1: 7b3f011b0176a0a9333ab7fd47f6751380a4a050
-SHA256: dcd074e46e22614289fbdcdedcc328d9e46ad0450232eba4808ced25a8842ecf
-SHA512: 3c4dabef398b5440c775fba60b1024a657fe89888ca3c026939cd32527b0aebf4dff9b7ce256deadebebfb5327183f53b71515fb8049dfc1aac9bdd0c30489a5
+Depends: php7.4-litespeed (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-litespeed-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6484800
+MD5sum: 79386134326422651ebdfdcdee803cd2
+SHA1: 431d6ed33dbc2ff10505b569dda2103d6fad7bd8
+SHA256: 4b5c771d91694c2cf40083b233e054f0295219f10ebe025f45200c90a194028e
+SHA512: f684d8e0152cd9906d7924f27cb2f2309eee505f873e34a860c8f8d27b29110d444fbf2808b265ea1e8812d891624db77af9b736bcae90c131ca0fa86b4d0bcf
 Description: debug symbols for php7.4-litespeed
-Build-Ids: 775a56d0f59426b1b78b3afd06028c885947e111
+Build-Ids: 1c4391e9e4a35ee0fc0a34ac9d4dbcc165f96ffd
 
 Package: php7.4-litespeed
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4600
 Provides: php-json, php-litespeed, php7.4-json, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), procps, systemd | systemd-tmpfiles, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Suggests: php-pear, tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-litespeed_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1398852
-MD5sum: c80da7116b04edd2c2877f04bfa75c63
-SHA1: 04f0e8676a5402f21ab072dc6a56cdc1be207071
-SHA256: ffec4b5c084c8fe396504fbc6095316b8d8a149bf52d89350633ad27bcbfff1b
-SHA512: f405db3cb501aca16614cd067d9faacb617d87a24066049255f1c74924fa14cee632f49c7c81324640b8a81f40ea51428436589aa664289d922303492567e630
+Filename: releases/download/v7.4.33-7/php7.4-litespeed_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1397124
+MD5sum: 3ebf51cfeac0664321d399ad4301e5b5
+SHA1: 6dfeb97fdfe27e46faa0be943593f007b164acd0
+SHA256: 6c17bb3c85e058a4a5de831dc828435251f9cc3a6a0df4e7aeef92bbd075a220
+SHA512: 7770550d63f7ff3cf0e0d9c493f4155dc080fdb85f4894bb28ef970b7a5350017247f41b9d3ba71c0178abaa4fe42ece6fdaf54e32bbd2858fd54866dd77e651
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
  This package provides the LiteSpeed SAPI module that provides a dedicated
@@ -884,39 +884,39 @@ Description: server-side, HTML-embedded scripting language (LiteSpeed binary)
 
 Package: php7.4-mbstring-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 396
-Depends: php7.4-mbstring (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-mbstring-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 333556
-MD5sum: eac6d44c5708f9e3425ec7b61d4b1b6b
-SHA1: e64983482bc73d670250eaea5e8f243b769aa761
-SHA256: 26714b012c62fdab6362292e56599ca96dc4b89f2b05966f43f76c13cc5d0d52
-SHA512: c8023fb59c0787e1598a599986de7856822cf0e632959bafbfc95f7e1cb8f7af5e33ac527075278a030115de915022a3edcb1aa212051370e8d26aa6d50dfc0a
+Depends: php7.4-mbstring (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-mbstring-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 333560
+MD5sum: 094c128511c14184c2924af891e0b908
+SHA1: b085f46ccb2eed47d10a76c14f869eefa96ea0fb
+SHA256: b908c197c4d26f5a0d16204dcae151378111000344dc2a862fc7f3ba9917b569
+SHA512: 3bd8654fd8219ad65bce24bf8426ea6c2130ce95475179797ad7d74800a57769af391746c60eda305b2e84f929961091f35e1931256c28f7ed62b21b2bf69250
 Description: debug symbols for php7.4-mbstring
 Build-Ids: 0bddf23cea45d53f41cca2444b89c90eb18edd18
 
 Package: php7.4-mbstring
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1053
 Provides: php-mbstring
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libonig5 (>= 6.8.1)
-Filename: releases/download/v7.4.33-6/php7.4-mbstring_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 396464
-MD5sum: cdcd79f7b5de88d47017d889a32d8ba4
-SHA1: f6059a9da05a685c88c11e68a31b6acfa3b80804
-SHA256: 4f72115b2a9836b50b0e23119917c07d13e0da53ba2933489fcdd69da27e0ee8
-SHA512: e848b7b7552fc04a25d9cedf88800d2e07a698ea5fbd65114fd54a2bddc42f0a4a72d088d48191d731becb6035727579599a6d3aab04695c9fd2e243ce2a7da1
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libonig5 (>= 6.8.1)
+Filename: releases/download/v7.4.33-7/php7.4-mbstring_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 396344
+MD5sum: 49852fb2c02604d29f603f19f217e247
+SHA1: e6dc5f2dd9ae86b7f9bef5ca73526d069189013a
+SHA256: ce56c81dc0f4e1b6a04334b1777dd525363c6b77fbd7d14fa9537f192e13515d
+SHA512: 274c784be46668dcbd9bc31bbd86c8230fab9892d518d34122d2a110007cdfe14c1d579a5f8dbb31b456c8be084c1c99065d3adb3fdb5d2a11eac666a92f2967
 Homepage: https://www.php.net/
 Description: MBSTRING module for PHP
  This package provides the MBSTRING module(s) for PHP.
@@ -927,39 +927,39 @@ Description: MBSTRING module for PHP
 
 Package: php7.4-mysql-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 1021
-Depends: php7.4-mysql (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-mysql-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 959264
-MD5sum: 75ba4841f83b1c71f108c2a47d36a6d7
-SHA1: c92032c0bd7257e4c513014f79a40b71078837a8
-SHA256: b3abc7768438a165abf54a2def01071b9e04c24c26be7fc6a508d400bf02e5b0
-SHA512: 331f3f2645108e165db9d014e16e3a22c1a1e53277116372b7d82d51486a10c511cf6c76271666d3bfe340e1d62dd310309858c9f0ad5cdad57181aa6e9641f5
+Depends: php7.4-mysql (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-mysql-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 959252
+MD5sum: 2f7cf07f14a166c804f88661e5064339
+SHA1: f1b1c57cad2a5faada381fffd9f43c825e60eef4
+SHA256: bd362ee4e8bdb965aa76da1c5891975ea94f62d0ee4c1bd4c7fbf971298b684e
+SHA512: 6eef08bd3ec761f7a02bb8b07cf1ccf2f73c574bf415a41abfa9e0265860064e100257bd1576259bef34808ad66967ea9f27c0f399257e381e4aad5afad4deb4
 Description: debug symbols for php7.4-mysql
 Build-Ids: 1455609eb58a7696467b7112755841eb4d695d1d 4eeffbe97a2bf2eefd9c016b69548347ffa4e979 c19248833906d2f0cb5dc9fca152fd57f94a3c24
 
 Package: php7.4-mysql
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 467
 Provides: php-mysqli, php-mysqlnd, php-pdo-mysql, php7.4-mysqli, php7.4-mysqlnd, php7.4-pdo-mysql
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.15)
-Filename: releases/download/v7.4.33-6/php7.4-mysql_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 121780
-MD5sum: 0ecf7121e23eb0c2dd75a97f59df0dec
-SHA1: 6dc0d6f5d66ac235b9d5773bf33e6f7d6502dd7b
-SHA256: 141b750835ea82653446b373d7bc7a5f10fb703d29dc1ba2d73b9dd1e5627fcf
-SHA512: 991eb7c2270714341d1d71b8add3b1e24e4255bb2ae08ba0a2913a120ad5007d92dd0fa18b7f3fcfcc4fc525b5562a8e7d256de53c1fdbe7761d37a5193ccc98
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.15)
+Filename: releases/download/v7.4.33-7/php7.4-mysql_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 121764
+MD5sum: d24a9e665a057640eb3d9f6b8478f5ad
+SHA1: 1906a97ce7d74bf7d26777d81ad6f0f337336943
+SHA256: f9e6cc7a68bed8a7b1da9de9a7582b290af53304f286c3e8932853c97220dfcb
+SHA512: 0bdb7e8a3295ecf7a209f5980cce5bdad9aefd59a413bb6eea00dfbd2f37574f5a45c8272a194fcdf71262d0462fed64fa99318349e3980132b47e262c635a39
 Homepage: https://www.php.net/
 Description: MySQL module for PHP
  This package provides the MySQL module(s) for PHP.
@@ -970,39 +970,39 @@ Description: MySQL module for PHP
 
 Package: php7.4-odbc-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 136
-Depends: php7.4-odbc (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-odbc-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 107372
-MD5sum: 59bc8c1f3aab1204bf4951642f128501
-SHA1: 6e501587eff02e2ea03b5deca400b22cc5dd43c3
-SHA256: a412c5d6247fbdb35b3946ec22cdbdece44ab5b6446a93ff764276f880f72aa7
-SHA512: fa0a0901050ac762f2763cfa8304fd55e88f4102e93d1bc44ec3a51b73d757dc6a1f8ec8482d1999148e166bde6166dd593917f4ad8e3e89cbca231bfbf97767
+Depends: php7.4-odbc (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-odbc-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 107368
+MD5sum: cb921c2b18a6087c82d8ee9a22a46a57
+SHA1: a768144ccfad4ffc4aaa2703ece44469757c4b8d
+SHA256: df1d9c3c32c3b3a6a168073d8cb51dad3c11d07fea317dbf7dba7ac5e47ffc14
+SHA512: 306a5a1c57e3e4ba56dfdfbe9e8edd355d525e7963c79fafba4ca9d58ac107ba50f51504cf784febd8507465b07368be6be8ca1978b2af530c5ce45cb9c28864
 Description: debug symbols for php7.4-odbc
 Build-Ids: 8bc8fc93dc4ec409f0e578bf5576ef17c0d739fe b5ff8ae701b20da886d9e3f26e6df9ccffcfe756
 
 Package: php7.4-odbc
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 131
 Provides: php-odbc, php-pdo-odbc, php7.4-pdo-odbc
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
-Filename: releases/download/v7.4.33-6/php7.4-odbc_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 31148
-MD5sum: 4d7132dcd83dc2f2f162ae2d75d8719e
-SHA1: 6533e321f62625d46a4c098690e502f870b690d7
-SHA256: d725ef7ad5416880a3d4f94fa653f9098c838c13a91c1d66c096de5c45c90db5
-SHA512: 5c657f74067a2d370cff5b5545954aed52be998a3d7456a705b1ceb2f02f392f203fd4be71075600be83577c2477a2c5372253568a66c54c85645644023e5ab3
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libodbc1 (>= 2.3.1)
+Filename: releases/download/v7.4.33-7/php7.4-odbc_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 31052
+MD5sum: 4925d91ffe6178879ba18c9eb9222083
+SHA1: a3a01fc1cc9233d2a3c9cc50216de60570ae0c94
+SHA256: fe71c8b28f1b6361c8f3958a3462c96765a524912298c1222cec0e3347daab8c
+SHA512: 9ff000d038425e499811d3dd1a523d1605d41eb1d31985a416fe550f332ad1f904e9d9a18c845c6890b6d318512e574ad46576083de8e34da39cb6608b83c226
 Homepage: https://www.php.net/
 Description: ODBC module for PHP
  This package provides the ODBC module(s) for PHP.
@@ -1013,39 +1013,39 @@ Description: ODBC module for PHP
 
 Package: php7.4-opcache-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 874
-Depends: php7.4-opcache (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-opcache-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 846996
-MD5sum: 550adb63dcec24fbbf9a60fef97e4a44
-SHA1: 3c429531221e2e995fc8297378d56f5b09488876
-SHA256: 03ad61974e1e171296ca8abfc72a7b788c088ffbeb3319b97d9d88460351765d
-SHA512: b13ad01374ba36005043306793a53f3604397f8753c7437f36cb947d2fae197e818574e17d3b9914ebb037faca2669c58e221b8d4ba798fa4c8ee170e62e0f4a
+Depends: php7.4-opcache (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-opcache-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 847012
+MD5sum: 7bcab554aed824b1b454ee91ad2180cf
+SHA1: 0e40d78847e76d34ce802a3cc109256c0e797f58
+SHA256: b377db8b3673bbf3b11b8e05acbd387566eec13d69c3e26916f72797d7b1f21a
+SHA512: c8afcf63e0fa580b735811ec6c2b633173575f520d5719a5b82d1d6531b11615c33bb8da64ba60bc2fbe2e7de21545ac2843e33d6afcfcd0e8723f1fdd350279
 Description: debug symbols for php7.4-opcache
 Build-Ids: 1aa2f5a3f375ba76bf68a988c79b6e3bfda3bcfe
 
 Package: php7.4-opcache
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 563
 Provides: php-opcache
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.27)
-Filename: releases/download/v7.4.33-6/php7.4-opcache_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 197112
-MD5sum: 6e63e80faeff350e0d744939e2d199b8
-SHA1: d07afff1e87d6ad73d8d8ba3b0d5b13a73de0121
-SHA256: 871adea98729ad5943be832fbac8817f18e27dcbdb5a21c2ec78b994ebf96c72
-SHA512: 2e12586ddee9baa6a7d857dad818539ccd4e3d61395fad0f9044ff77b5097f9bedbc2c61040a6d0cb55a75c8e03367e0e94c205c31cf7d1726ea4c64c034b74f
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.27)
+Filename: releases/download/v7.4.33-7/php7.4-opcache_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 197528
+MD5sum: d6400412b708db39ae246eefee5109a1
+SHA1: 6cd28e18e5598006569839e1ff012ab9b35cc7bd
+SHA256: ad4d38a4a01891a64fa91fd1110b1b0f1c9ff2da233530ab0118aeac3a554140
+SHA512: 3acda2e21fd52802ca1bf15492fcc69a58377d59d37d2c24b78d6bc0535f943a3d5d936b207672660387afcc3bdaaf01887b87cd4dac5706d53fa9f801bfac8a
 Homepage: https://www.php.net/
 Description: Zend OpCache module for PHP
  This package provides the Zend OpCache module(s) for PHP.
@@ -1056,39 +1056,39 @@ Description: Zend OpCache module for PHP
 
 Package: php7.4-pgsql-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 252
-Depends: php7.4-pgsql (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-pgsql-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 215796
-MD5sum: 5862e403f1440dc77078c8c5bc0211a4
-SHA1: 31bf7be109149f25bce6ecacbd25f69f31645143
-SHA256: c6764126776f60cfcbecf308b079e6280c9d8ebfbfa95cc6f12a0a8bd036de23
-SHA512: f256baaac2275a7e1fb91db76693dfdf757fd6a75487d2cb945231216ec8e5a39a942d0869347efe18247fcd634626eb5850e5a953b8935bbd7c5b15b4332d86
+Depends: php7.4-pgsql (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-pgsql-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 215804
+MD5sum: ec10b5b6785c86b8e77c773bc286a706
+SHA1: 4292d606704e4c605a384b094df774efbaba8b5f
+SHA256: 00eb11a9a49abbdb52b9d35c2f7193b815ed66ae1d401547c91a53fa003eee41
+SHA512: f86337c08279b787f4a1650f69b5d49189a94137848a658c37be988e6cccf867b39a2082d4ce7fe87d23304d0612e3dccae27342a2e4d622efd61574d4a0b3a7
 Description: debug symbols for php7.4-pgsql
 Build-Ids: 66cdebc7e26ec8aecdb7bebbdd8e13549fe7ed1b aacc0d8672a15ad69e02119e018c5ae0ea244742
 
 Package: php7.4-pgsql
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 215
 Provides: php-pdo-pgsql, php-pgsql, php7.4-pdo-pgsql
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
-Filename: releases/download/v7.4.33-6/php7.4-pgsql_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 55904
-MD5sum: ff93c8b90e61d5db8d96f8e5a0dff756
-SHA1: c99abf8f2e498b5e7b6f239c865692f40c70648a
-SHA256: 34b6868ab9e7c1bfa49adca5811367c3331293df2cfc5cf5dbe5ece09184fcf1
-SHA512: c206ed9aa9500fdbc2f31fc834cebabdb74506a2ae8fd29ab32f6ee519cf6d5e4442f68be67bed77a6f0a04c43f1008f7e76428eb2009256f66cfe65abf3040e
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libpq5 (>= 9.3~)
+Filename: releases/download/v7.4.33-7/php7.4-pgsql_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 56024
+MD5sum: 6e373746952943946be452b966cc2bb3
+SHA1: 5e6245470b8600cfefe6ff8d9d5d51f5a64b6c76
+SHA256: 860dbd74c37feaa20442b8347c8b76f722e2e14d456817b694af58c10e066176
+SHA512: f3e2437a494c010fad2e7a7b768b417d0889334b2cd53e725d370dd1860b6545890cedfddbac4dd1b37833278a623f48716f82a973eae92fecc60503626fb82a
 Homepage: https://www.php.net/
 Description: PostgreSQL module for PHP
  This package provides the PostgreSQL module(s) for PHP.
@@ -1099,41 +1099,41 @@ Description: PostgreSQL module for PHP
 
 Package: php7.4-phpdbg-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 7360
-Depends: php7.4-phpdbg (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-phpdbg-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 6904952
-MD5sum: c14f32de79f47a34de57de61814baff3
-SHA1: 8a514b63d5c541695382aee46a94ce87d0650043
-SHA256: 0f5dd833cea03445b3c2ad94144d985de4e64cffd11004ddfd2b427c2c66eac9
-SHA512: c7eb5699e5c6a2b1032f889734e5386c17b9d8431e410bd0ccb8d33d0cf9f3b253902e9fd27cd4a9388d52a914520c664b1c4455ca2404e35f01119428472419
+Depends: php7.4-phpdbg (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-phpdbg-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 6905164
+MD5sum: 72ce62088e927dca61cd665b76d128c5
+SHA1: 3040e8b28d22cb391e9b8a1f1cac435a7b52d510
+SHA256: 38f369de51eadd5df16b92fcda9c38397e04d83307121eea7a3425684c2960a0
+SHA512: 610782822e50403d1aa79ee261339055ed00b3bd424c0c8f82bcd7914d4b24374777cb84f05a14f9efd760c669f18bf1fc444f56f2be661b745ff450fde1e95f
 Description: debug symbols for php7.4-phpdbg
-Build-Ids: ffba0fe40adada27c06f34080889905cce9e78e4
+Build-Ids: 0884a42f852e302f73d6c8e6f2aa7135c2fce490
 
 Package: php7.4-phpdbg
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 4822
 Provides: php-phpdbg, phpapi-20190902
-Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
+Depends: media-types | mime-support, php7.4-cli, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), php7.4-json, php7.4-opcache, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.29), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.14), libssl1.1 (>= 1.1.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)
 Recommends: php-readline
 Suggests: tzdata-legacy
-Filename: releases/download/v7.4.33-6/php7.4-phpdbg_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 1475328
-MD5sum: c63b8cc132131bfab92741b5ba91a3a1
-SHA1: 5986028db7d1be617108cfcec18ea2da2a7fbfe0
-SHA256: ab48f203e53af11cf65435d3ad42fc704142c6260a8de24243734f9275e04ac2
-SHA512: 547a3ad78638d2a57c3dfc38a4b0a3a1e0e8a70e5ff03f5ef97b01f22ff64ebe6204fec75bd6d06b191801cd65351e8b9a9f0ad0b37c4595e9c686986c5a6df0
+Filename: releases/download/v7.4.33-7/php7.4-phpdbg_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 1476168
+MD5sum: 692fd5bfb2635ebfc2f342f1e9c83793
+SHA1: 93ec242170d5928ce584f0313b99dbadadbfdff1
+SHA256: 0c280c2c16f6eaa7afedd0965800b1b1ce49593c8fbc4c80871af1f55afef5a8
+SHA512: 6cea95f7c0efeee01bf327e3a10a646b85f661a504d7a86fe72dce99528d26c4d80d9d0b9f4e309dd0562cebc9503e691b7825c4194ce91c92913662aaeaedea
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (PHPDBG binary)
  This package provides the /usr/bin/phpdbg command interpreter, useful for
@@ -1148,39 +1148,39 @@ Description: server-side, HTML-embedded scripting language (PHPDBG binary)
 
 Package: php7.4-pspell-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 37
-Depends: php7.4-pspell (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-pspell-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 21048
-MD5sum: ab910a4b29eeda71bd3284a6fa6332eb
-SHA1: 848e2f488b9922ee7f3ec69a0f4971b5d717c184
-SHA256: 5d266ccd8b92a48adc643cdee192bd72e5a9df3c684f68db20e823de748c54d1
-SHA512: 429e354b7b1a005cb9c1641c6e29fd886621922065bcda3888dbf7de99a61115f2a0ff57916802df5fd8a75f5af9fad1f891d00e624d569962508f35c3f2649c
+Depends: php7.4-pspell (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-pspell-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 21052
+MD5sum: 34dc44ce8c1397e36f202e38f2f7d76f
+SHA1: 38ac6a4b4d1a461341d7996f8434713171f99906
+SHA256: 1fe0d3e0cc131d3147d2419a0b96866d2f4e27a566dea18357e1d6f56ed88e9a
+SHA512: ad100a092149201f170cf8138c64f6bf809e08020e718ff1ec671ec9f8624e8d5a9717b825e1eb53e4705423d08f88e7ecd40d53f657d0f8698fdfc9193ac748
 Description: debug symbols for php7.4-pspell
 Build-Ids: 73c49046334fd7029bd6f59e55bb1826a8620742
 
 Package: php7.4-pspell
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 55
 Provides: php-pspell
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
-Filename: releases/download/v7.4.33-6/php7.4-pspell_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 8344
-MD5sum: ebe9085d7ad107baae651b680257a21d
-SHA1: 48caeff7d4b1626f67d4525692b49c97f1cc2a47
-SHA256: b851af4943ef133f4c95120e31b0e2e8ab8badaacf7543ca014fb1d8d8399b63
-SHA512: a764262ff413da0582262cc886f6ae4208ab5e5fb891d2377e569077ff6eb588d7a20acb5a2a682e2bac20e7737ab7f1c1e70ff99ca41888f00d694a70cfe169
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libaspell15 (>= 0.60.8), libc6 (>= 2.4)
+Filename: releases/download/v7.4.33-7/php7.4-pspell_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 8348
+MD5sum: 3c022592a9cc9034dc92bea221171866
+SHA1: be1c967a7166527da7e81e98943c458fc58a0b3d
+SHA256: f9dd0185551381a02e158fcc62c06bd56df86212705f4f580d078c4390e5e4a0
+SHA512: b2319b4ef52545a385b408be8b004063e7e08eeafb8651c4e99131e13677b3d96f71918b2863387ad04f7ba7c5dc86fcbb4d91302a127120b06e7f72a48dea59
 Homepage: https://www.php.net/
 Description: pspell module for PHP
  This package provides the pspell module(s) for PHP.
@@ -1191,39 +1191,39 @@ Description: pspell module for PHP
 
 Package: php7.4-readline-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 64
-Depends: php7.4-readline (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-readline-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 46704
-MD5sum: 456553e604580879f27ee963b3d7dda4
-SHA1: 291b31866fdaff21ce0862138d36d45d353e7bc9
-SHA256: d24394fc0eb51869dd8e13ae01d85fe2b707fa233dbe49ea20d3201cf1651a1e
-SHA512: 746e258a733af95010b6b26c3975af2ff34c70056d1f3868f5f232d672abd0a37561415975ed9875b49d6c68b49d25cc732d31923b37131cf77958d9df036182
+Depends: php7.4-readline (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-readline-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 46708
+MD5sum: 90037cf4b06edbf2a3119dd6d1d7c9f1
+SHA1: f67c34300a7092b79808bd1489cc31b8ce802315
+SHA256: 371766b89a85ece8388be08010013aef732761ec6929645378eedad133d26b14
+SHA512: 46fbaaa748f2356be4819a9833d02509781140681ae0290215c0c17a505b7fdaee74ed33ab8ec954c57ee69113f80207c835be46be3bd1ac4fbd74197fd02df6
 Description: debug symbols for php7.4-readline
 Build-Ids: eb29dacd5e34948047d0876a000aff91f72b6fc6
 
 Package: php7.4-readline
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 63
 Provides: php-readline
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
-Filename: releases/download/v7.4.33-6/php7.4-readline_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 12172
-MD5sum: 1dd2b53dbab93d14463eb327bb4ba702
-SHA1: 65b62fba94e77dedd64a52d0f75233eb700449d7
-SHA256: f76d359dbd08c81f1111b61491f50f9b15c6cd3dfcb2af52e603b76ce736fec9
-SHA512: 7faa7bf4ab2a112254507c400f0c73043631a75267404a448900d2af4745808520f8177adaed4ea053aebaaa0129d0b5a9cde62b624bff4c6f07fef1e1020bfd
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libedit2 (>= 3.1-20160903-0)
+Filename: releases/download/v7.4.33-7/php7.4-readline_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 12168
+MD5sum: f7860c23596bbaada56836df4ccb1917
+SHA1: 26b4e9db0e8222ae234b2e741152967873558031
+SHA256: 8c533b505a0d4dc4935fc5eea1d661778d318e368354746109e80ab73965cd4f
+SHA512: 905bbec0014c60f4f1cb56cf22c2cdb02a8ba3ad4cd0fdc8da1c611b471b77f628eab47f208ad7adcfc56c2512337a8743c5e0cf1c13c541fc2b5dcbc7535554
 Homepage: https://www.php.net/
 Description: readline module for PHP
  This package provides the readline module(s) for PHP.
@@ -1234,40 +1234,40 @@ Description: readline module for PHP
 
 Package: php7.4-snmp-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 72
-Depends: php7.4-snmp (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-snmp-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 52560
-MD5sum: a76da07f04cc699afc675739d13eabfe
-SHA1: 3c481ef8c95c0eeeb0dc23f1b31457b5b76c1bfa
-SHA256: 4cad83898c7547be8663c3004fd273d6dd56e4c125a271f49d2161986c61dd9d
-SHA512: 0d1f5d067a7a1b9d1e0ea8e4e19963c31283cfdba3c6851585a2b8cdb6b360139455a1ade132afdf240e06e18bfa13f51a7a34ffbf84e16f827fb00cf249d256
+Depends: php7.4-snmp (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-snmp-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 52548
+MD5sum: d702613d9dc80594c579d1fc773bcae7
+SHA1: fcabb15ee93684ba2deac160f1af6c701abf176d
+SHA256: 28f637788a85b22db7b31353d2d8f31a77c2f018adf31934dcd08033c98e95ee
+SHA512: 1ee8ac4a840a48d8b8997f82df973e13c9113a42325a251536169f1c62f197f7388edeba51940f07825bdfc29a93e8c0138cc3abd88ecaf8340ed56a73e4c626
 Description: debug symbols for php7.4-snmp
 Build-Ids: eeeddccf0d220476e044e27f22c620c19c645b96
 
 Package: php7.4-snmp
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 83
 Provides: php-snmp
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg)
 Recommends: snmp
-Filename: releases/download/v7.4.33-6/php7.4-snmp_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 18272
-MD5sum: 5e808a35711ba5644c49e5cdb37d2866
-SHA1: 747b1d58b82facbd4c5eb361a06fd64798e0157e
-SHA256: fdc86bb11176b1a81851a1f568f7a2c75c6e0306084083c51d4c258766db0ee9
-SHA512: b6e773231c5be688bc3c23a92847e5176121d0c4d7581924fc593a58909be01d7de04da1be8294cd3cec40adf7bd2ea5f2799c9031dc994077a2f7607bf3b9a9
+Filename: releases/download/v7.4.33-7/php7.4-snmp_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 18244
+MD5sum: 26d7b7fc15c95dd45c68d0295d167ad2
+SHA1: ec335837cbae1b8a2af373591b0f25c68020bd23
+SHA256: d2c76136b858080c2012fe5bc01433d7da3fb9eeb20a9653bd52610144fc7664
+SHA512: c9de94bded2ca495c70ace6dd21edd6543fdcf6b3b97a9096ebcceeea7c8a31b71fd74ef5ef710148115a84bf94c1b314d24bdfde58bc618338c4faca1b1b6d5
 Homepage: https://www.php.net/
 Description: SNMP module for PHP
  This package provides the SNMP module(s) for PHP.
@@ -1278,39 +1278,39 @@ Description: SNMP module for PHP
 
 Package: php7.4-soap-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 592
-Depends: php7.4-soap (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-soap-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 567868
-MD5sum: abf10261e094abf2045891ac49c5be8a
-SHA1: 8400fb2ddb76d01f535669d2371ddbfefc435bdb
-SHA256: e3b87233f07e364d9f6c1f95313a83d29c7139c0ca1b616f231e153946cc0671
-SHA512: e876f1ea25f0b7d19ad2269f7dfe43b9eea90ec6441e99de7d6818f716508d9481807bbe5d4514ac1a671c658e5394825d243dbfd6920facce49b9741680495c
+Depends: php7.4-soap (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-soap-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 567876
+MD5sum: ba2e5687a5eb3a6c5b1376a18b9fa4c3
+SHA1: 7d77707afc0ed94e71b998c38bd3d533a2e91db2
+SHA256: 41a8fe7e6a87e8b1f7e669f9bcdeb6bc37a43ebca51c010c4a59597966a92032
+SHA512: 8f4c6e3dbd8271512bd910b69feb18e8584498da82ea07640b24d5d9be15eabbeaf9dc295d7ae9fb84a012994b99aaf315751698a241cf63f04baefe0b640538
 Description: debug symbols for php7.4-soap
 Build-Ids: 75657b90e5c84cbdd300cba5e5b09b4d0ea545f3
 
 Package: php7.4-soap
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 343
 Provides: php-soap
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
-Filename: releases/download/v7.4.33-6/php7.4-soap_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libxml2 (>= 2.7.4)
+Filename: releases/download/v7.4.33-7/php7.4-soap_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 117076
-MD5sum: 3d367bf3e048c37ede80de54621e151b
-SHA1: 5fd45eaa328e80a80d74a367975c52cfc0efd026
-SHA256: c7a380102034ccfcb661d71ee0642e64918d4bebad6e53ae5e8dce33f6a2d5c5
-SHA512: 8be82a8f6a33ba9dbddef2f54a1695753a8092d57406b523d349f087e0f2cd66f3739f184b0e5c11df45f8cd9ff46d7f920e037f9b8e6d8b2da7cee20c62209e
+MD5sum: d0e702f85f3f59e9deda979804cb6157
+SHA1: 746d3df73e7967819bcc8936cee434f9912f55fc
+SHA256: e73632a194bf21f4ad79019ddd308988b834d3cea6b2fad28fed9f9888df45aa
+SHA512: f941916c281b7606d0a0965f602d123601a1191959fe03a6cb6bf77ec4fa97cc29274960ae7f087ce2f505caea07725d039cbec888120124de0329fd32bea604
 Homepage: https://www.php.net/
 Description: SOAP module for PHP
  This package provides the SOAP module(s) for PHP.
@@ -1321,39 +1321,39 @@ Description: SOAP module for PHP
 
 Package: php7.4-sqlite3-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 152
-Depends: php7.4-sqlite3 (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-sqlite3-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 120872
-MD5sum: bc3b8704c2dc4d58b2663acec5dce0b1
-SHA1: 65ece0d7e7898a05ace97f1f85e9f4bcca6038c7
-SHA256: 28bc11a2e81348b87a523d932a69370e822b493efd060d7e1cc4791c07eaf1c3
-SHA512: 8de373d998e065a5b204b1761309ecc495609e5380703d02dc3b33bff34b0b84ed4940dbbe10e1380ea7298e7dde18855f14899327a9d63e1b90347effc3a420
+Depends: php7.4-sqlite3 (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-sqlite3-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 120868
+MD5sum: f748ea4bc976631d390dafd3046f50cd
+SHA1: 25002aa9bd0af0194d2925e1fe19c09e6786bb94
+SHA256: 36a94026381f705d742fb805e3681e2438913fa20fe5fd91b61860c23a37647d
+SHA512: 7e1066ff5c7f69dce5ac4231207a60872d28e5194bca3ac1353d5f4302b03a097330ce68176150cec2623dc12e11692448e9fa145271fba310eac45f081b4050
 Description: debug symbols for php7.4-sqlite3
 Build-Ids: 4a8c74b58f829ba3bda92cf022bd5785656359d7 615e1ce769050eaa24f8b8177d7007bc9661040d
 
 Package: php7.4-sqlite3
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 123
 Provides: php-pdo-sqlite, php-sqlite3, php7.4-pdo-sqlite
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
-Filename: releases/download/v7.4.33-6/php7.4-sqlite3_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 26504
-MD5sum: 0d284834c060800fa6e6545284bd5517
-SHA1: 4baa4b03297ef5b10d8d872d02d293b9dd3cfda2
-SHA256: 6c0b991a43738f147fa6d54b81fdc6fb306a739f22e0c54fa9133419567ab3c6
-SHA512: 28ae62af2d13d4e5060b2eebda0d793be130d5c129239f9821b40eb1efe5e7280e4a31fb3cd9c013d05aaa1f708f80a0c7298a78e5d3c635170a5a28d73e560f
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)
+Filename: releases/download/v7.4.33-7/php7.4-sqlite3_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 26572
+MD5sum: a494fc572a4416d71ec0d235b4458350
+SHA1: 6f14b721cf39feb3bf110fe4f5f73bdcfe46cd69
+SHA256: 8f5399bbe053fd96a5a5ac0c7ef8f15092ebb9c91e3e5b018a6ddc5a32addab4
+SHA512: 03c76fb6045794059b0a8e4382c93d3d9ebe5fe6363037268447b9a4b2d23f41b3f724005480bab3d1ba99838aa69f9c6c0430fc062b2fcbdcfdab621c5d1d48
 Homepage: https://www.php.net/
 Description: SQLite3 module for PHP
  This package provides the SQLite3 module(s) for PHP.
@@ -1364,39 +1364,39 @@ Description: SQLite3 module for PHP
 
 Package: php7.4-sybase-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 70
-Depends: php7.4-sybase (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-sybase-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php7.4-sybase (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-sybase-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 53524
-MD5sum: 7d3d5e3b389d7d2939d1374520450ff0
-SHA1: 4f59ea248d121c8acc49d3e155b20b9a65e1b407
-SHA256: 427a3e0aa00d4faf935f251a8dd84c2ad400616c95823552abeb91312279352d
-SHA512: 02938b86c1d820f9c1731d3de9f59db42e49c1057d0d4c2b8d78f2689a1503b3a3ecb5e75a0ba6a6d45199ffa6ab2a09bc91a9d71e2596525400cf2d4e45ec10
+MD5sum: 6caa2e4c2fea998fd8d0a05fcf53557b
+SHA1: 419278c8fbe2054c194bbd258cc5f3c267e8b637
+SHA256: 2acaf01056c3ba8c0e9fba44eeb2fb4f379ee9eb093b301487815f944b0706be
+SHA512: ff5f7ddc1d88082ce38e7bc960a68538a57ad427c83b1af89d4eaccb8a0fb04021751b725fd78d5f32f01dbc4ffcf17c7db710f73f36c3684c2851e0a7171e35
 Description: debug symbols for php7.4-sybase
 Build-Ids: 4cd60abbfd46f803b05e008e682ab579c17fc45f
 
 Package: php7.4-sybase
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 59
 Provides: php-pdo-dblib, php7.4-pdo-dblib
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
-Filename: releases/download/v7.4.33-6/php7.4-sybase_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 11944
-MD5sum: 070c3973efc9c2474c992d6ecaffc1a6
-SHA1: 8ebed525eee621d2df781bd4687de20cae88a918
-SHA256: a78d884a323609353df5c677542424c0786d39481f9982b882664cf22d462886
-SHA512: 3dbba5b75e9039575add916a7150e2b7da4d320c9bc05ab2fdc8985389ebd63cd73a11e987d2a932b834b0671d02c4d2a11f84a3e2dc2045d4efbf036e020c08
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libsybdb5 (>= 0.63)
+Filename: releases/download/v7.4.33-7/php7.4-sybase_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 11956
+MD5sum: 37dae3a6dfa64ec403d4084ae50fe7da
+SHA1: 05447bd78115e7f2e8d67acaa9ac1321b57844ac
+SHA256: 88b9febf701987f155d5f05a79c434a37190835f9ee634607c60c43f3a32babe
+SHA512: ad3817eb87438b4aa9d19a28ed8232ea1f102b72979889cf53c7f311136f606bc4d07c37d5ccbca31264a4089156377cbcf3c380c36470812f5b1451eeb174c8
 Homepage: https://www.php.net/
 Description: Sybase module for PHP
  This package provides the Sybase module(s) for PHP.
@@ -1407,39 +1407,39 @@ Description: Sybase module for PHP
 
 Package: php7.4-tidy-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 76
-Depends: php7.4-tidy (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-tidy-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
+Depends: php7.4-tidy (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-tidy-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
 Size: 55608
-MD5sum: d9f5ffdb2df997fecddd761e4c4bc8a6
-SHA1: 97429a3e221f5022c3aea58bc7370a509e602dda
-SHA256: 63c47a63037bf63dd6b716ca515bee959df8991d92293e1b8daf17c9d880d71d
-SHA512: b2efe2fbf51f78483c603c74aa3b5d8f8fb9b143ef85fdb52c732bbe2d12544e072b901c09c1f44ae577be1755ad79f8185d59eabecb9d7824789f1756b2ffca
+MD5sum: d6a6bb0564e383567838b5143dd74a5b
+SHA1: d988a5901f95d3e7fac4d1ee5cfb6ee0f7b034cb
+SHA256: 946d0a16726ee591e4a1813fc04fe62c0db53a79d328e7c5d976a2317e1adc8f
+SHA512: 5b2bd398f4b8783c4c5dc772aa5959be49915cf73f6465e29582a952fd7fdaf248789446784da918de577751cee8cd9b2acf204cc1dac23b78b939361736503b
 Description: debug symbols for php7.4-tidy
 Build-Ids: 693d722a9eb76114188f16b10e85398ac1622b75
 
 Package: php7.4-tidy
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 87
 Provides: php-tidy
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
-Filename: releases/download/v7.4.33-6/php7.4-tidy_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 17584
-MD5sum: 01aa239259a8f4f862218bb7d61d0943
-SHA1: 8fc76bd295fc17fa9d99b5e87dd1a132cdcbedaa
-SHA256: 35a4c0aca37e5cb93d334f7ffd592b9f019cc7eebfce50bcc294e5bc2db86e0b
-SHA512: e86fadd7d51b8b757c2a99902f46892ace56e3a80c62203897871da4d09a9ef9196c139bf90fe3e575443b73e07f8574c7db6d290499860ef1264d2b157bd484
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libtidy5deb1 (>= 1:5.2.0)
+Filename: releases/download/v7.4.33-7/php7.4-tidy_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 17576
+MD5sum: df39996792333ad7def175ec464b8ac0
+SHA1: 68c9953389d4390de8390c6eba234d3ffb82ff1b
+SHA256: 8bd9c8afda0f40182b5d1088e53e105fc6a32e572ee62aa5228c3aab626668f4
+SHA512: 61201ad89c992778245292b6b7292f986ffa44cfbedb322429fbfb927e9e541e1e27e007beb7dac0291fa59f0b24a66c2aba337cb8b1114a798d103695e86633
 Homepage: https://www.php.net/
 Description: tidy module for PHP
  This package provides the tidy module(s) for PHP.
@@ -1450,41 +1450,41 @@ Description: tidy module for PHP
 
 Package: php7.4-xml-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 689
-Depends: php7.4-xml (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-xml-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 572096
-MD5sum: 8c440b431fcd8dc28af6a4acfc48762c
-SHA1: 42a769f689c374e3fdb85b8760326a6425ddc7dc
-SHA256: d2dcd71b20a241f3bd85f9f5042ad0732452eb2c5805906df86e6ae23f1eb81a
-SHA512: a73f962bdc7081e4d2558f97100fd90d4a834d40ff2294ce12443632199c08c48368c1ccfab5a68aef0fee39082bf0c7e1ef3386da8c0b81d855ff73f853e32a
+Depends: php7.4-xml (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-xml-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 571960
+MD5sum: 4883851c522b14706f83079bce243755
+SHA1: 583a025aa89282a857b1a2b775fd05d9fb1ed4af
+SHA256: 52f9395d7f01988e15eaeff817be9b649e7de73de13ada8d300bc7e3b8f19687
+SHA512: 73bb0282d30f57b8911dbbf7edf772e68f09d9e8d9a45df8acb88221a68a2566e1c83bb53705e9fb5929c68098d0ffc7aa069fa9f84d5035ea23441f07bf3b78
 Description: debug symbols for php7.4-xml
 Build-Ids: 05c80a7af35444dd10975dacfc8927f7338d43a7 31a0ec100778ec88eef5ac3d02d14da325fb69b4 47d21425ff49a02aaef9c850bc5f8145fa2e5816 99c7b49bb038289527a5a36f01f8fa1534984098 de33d373e2679a7491668e393b8a8bfeb8a60366 ee46eef1c44bcd04066d7dfdfaf02ea536387715
 
 Package: php7.4-xml
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 433
 Provides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php7.4-dom, php7.4-simplexml, php7.4-xmlreader, php7.4-xmlwriter, php7.4-xsl
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)
 Breaks: php7.4-xsl (<< 7.0.3-6~)
 Replaces: php7.4-xsl (<< 7.0.3-6~)
-Filename: releases/download/v7.4.33-6/php7.4-xml_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 99208
-MD5sum: cd93faf9d1dc11a53e41a608515a1a69
-SHA1: b439dd72d7a4e6d505cf871ea02c99367b4567f8
-SHA256: d1879512a5abf46e69701539be51e5265d4149d557a07b045223197f5fae94cc
-SHA512: 744673642a32577495a61f38e951196265e7490d4bf61861daeb171d8d4cc4d1f71c3f8f3440634e6cb7795d2050ea2cc342578a9f5a2eebe3f83723ba6cda73
+Filename: releases/download/v7.4.33-7/php7.4-xml_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 99552
+MD5sum: f1a332195b2a7012e982a3286b42811a
+SHA1: 58b40ace22e10ef3272f95b7a9cf844679c9f7ed
+SHA256: 633f68e740a7f045601bff5171fa53bf31e2a68105c336a8afaf876e669980f1
+SHA512: a2ed8338b6d4568deada83c36d511049d383f8829b256a87aef029408138eb14472b101f325233e679aea32e5b6845a9486380a036bba41c5040b7aeedf7a7a6
 Homepage: https://www.php.net/
 Description: DOM, SimpleXML, XML, and XSL module for PHP
  This package provides the DOM, SimpleXML, XML, and XSL module(s) for PHP.
@@ -1495,39 +1495,39 @@ Description: DOM, SimpleXML, XML, and XSL module for PHP
 
 Package: php7.4-xmlrpc-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 56
-Depends: php7.4-xmlrpc (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-xmlrpc-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 38808
-MD5sum: 1f31782f195031b22e0bee9eeb11c3da
-SHA1: 9ec4640c82a5118106a68567f473f55d4e5a8184
-SHA256: c5854e95e5eb31d73985befdcd19eb1f4f3c258082f447d8470acb91bb3b0e24
-SHA512: a4563ffd132dbef7e1f2ff4d7fe76f824023f426848273d9427f446c1c8f200e8e4786999e47f824a795e640a62b248a3cdbc1fde572d9bd8537cb243154a1c8
+Depends: php7.4-xmlrpc (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-xmlrpc-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 38812
+MD5sum: c668541f69724e1df70c6a6fd28863bd
+SHA1: ca9dfe74a8dcf3957b4e028dfe77a43a141913d5
+SHA256: 4b96165b026e6ad49e75c7b3bbf18c2a88c1f8661410ef23893fbcb43a7e0548
+SHA512: 2b7378c2ee38eaf53e27d74011117a5ef1bab7229f88302fed1ca59a231527747dee8d5b2de10e8a8e5e91b49e8ee3392e665db89da2a6640664af4cdec0e1d4
 Description: debug symbols for php7.4-xmlrpc
 Build-Ids: 18b489593a6bb868a95afa5293ad15ae16136180
 
 Package: php7.4-xmlrpc
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 67
 Provides: php-xmlrpc
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.14), libxmlrpc-epi0
-Filename: releases/download/v7.4.33-6/php7.4-xmlrpc_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 12896
-MD5sum: 7b4c156df6d5522c88d8f83517f8509b
-SHA1: 8fff6e17ae2b6b681781b9c68af9e8c93c789506
-SHA256: 0a8847044c99c3e7f56e55af7688e44962ac67af402ca4e8dbc6c2441a29385f
-SHA512: da575f16ce8915e93a5307894eeffd51d99f58796ae23fe22bdd1cee9ca98ee11b14fe07ad8c01c9ea83d43fb9a6c7c958e1525978faaae44783f8b82fe16ea4
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.14), libxmlrpc-epi0
+Filename: releases/download/v7.4.33-7/php7.4-xmlrpc_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 12908
+MD5sum: 8142e7657cc525837781ae5ee8195165
+SHA1: a0700e6aa704ec188a1da8722709dbc1675d6edc
+SHA256: ecb125eff1c4a03c2e43f7b6da96720c4126ba4132c6d2357b7febad286e05c1
+SHA512: 59eda61491126fddb6112dfe99f9dc64963c5047d9b0ff5025c060b5d0b1b3fd807dc19a6fbcda2dee6f311bbb40dce809254b953d725d3829dcc2dc02c31a78
 Homepage: https://www.php.net/
 Description: XMLRPC-EPI module for PHP
  This package provides the XMLRPC-EPI module(s) for PHP.
@@ -1538,19 +1538,19 @@ Description: XMLRPC-EPI module for PHP
 
 Package: php7.4-xsl
 Architecture: all
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 90
+Installed-Size: 91
 Depends: php7.4-common, php7.4-xml
-Filename: releases/download/v7.4.33-6/php7.4-xsl_7.4.33-43+php7.6.debian11.1_all.deb
-Size: 60412
-MD5sum: 7c38ab6e7357d73a7086d68393f56493
-SHA1: b0d121cf2d331473b664202dafa41d2c83f4c64d
-SHA256: 1bb2d45e805186673ab4dda6105bc8d8c24f3f6e4e3b68d71e808007c7c14cfc
-SHA512: 62138ebf59c35226f40e0ba97cf80e1cbdf066a72e2026486c4d2d4a1d3cc5bfd962fcca763c5dcb92674337b427b87876c4bac86f5b2e50b0794ccf24609183
+Filename: releases/download/v7.4.33-7/php7.4-xsl_7.4.33-44+php7.7.debian11.1_all.deb
+Size: 60696
+MD5sum: 0b09a22b106de7da578c1159e1dabde5
+SHA1: 9b2cb2fb2da4181a7510dd2d89d0a1ce7c0f75ab
+SHA256: d0b364b606ee6e38d6e666c5723341082d0fd6450ef620cf1285934f5a8cad7f
+SHA512: b87a8190d86c1a6b3df7ab6990cd93a59b622d75d18f8259d2eca0932c59b6cd64e948d725989ff59f076f8d4e9d92bae8c8711ae6947763965cb5977f929af7
 Homepage: https://www.php.net/
 Description: XSL module for PHP (dummy)
  This package is a transitional dummy package and can be safely
@@ -1558,39 +1558,39 @@ Description: XSL module for PHP (dummy)
 
 Package: php7.4-zip-dbgsym
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 101
-Depends: php7.4-zip (= 1:7.4.33-43+php7.6~debian11.1)
-Filename: releases/download/v7.4.33-6/php7.4-zip-dbgsym_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 78432
-MD5sum: b0e99d34deca102267ed45bb829bddd5
-SHA1: 4fc3b8c53cbfcb3573f5600bafae1d43698a4d57
-SHA256: adff6a46ded467fc4007b5bf7522c6c94e6908d29056de074377276a3f498dce
-SHA512: c29160f21ea184253204d3778f3e15ebbf69b7d852f33de1ccd7ec3e9778004a3dd0b7646bc408117d1aeea87eedd5ad64a4319f6ba3451e2483462aa76a5ac1
+Depends: php7.4-zip (= 1:7.4.33-44+php7.7~debian11.1)
+Filename: releases/download/v7.4.33-7/php7.4-zip-dbgsym_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 78440
+MD5sum: 41d35e302369c84f28f55e5a755f2ae2
+SHA1: 6d4d8e02f322db3cad7bcda542aae4f3e3135d12
+SHA256: 8cd616713ec76a4206d67d8f2b90190d2774253a753e6ed8e08cb3e07f294d52
+SHA512: c294a1cf0757d9407e95a9c7488ac4e910ee6e301915575f90d4581edcf9d5f90c92d8c30fb071cb42754c1da9df1801db89ab72638fbac0986a394531fd1506
 Description: debug symbols for php7.4-zip
 Build-Ids: 37b42d8b7dc21993e1a394c9a568b6d7fecd8d64
 
 Package: php7.4-zip
 Architecture: amd64
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Source: php7.4
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
 Installed-Size: 95
 Provides: php-zip
-Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-43+php7.6~debian11.1), libc6 (>= 2.27), libzip4 (>= 1.3.2)
-Filename: releases/download/v7.4.33-6/php7.4-zip_7.4.33-43+php7.6.debian11.1_amd64.deb
-Size: 21220
-MD5sum: 7e2e369d428207765b31f4eee2351a3f
-SHA1: d6b6fa03678d2272bbc1fa9965ccab1cae424294
-SHA256: bce67e310c14ceeba94d6e652d7b62b4e1a13583ceec7d867542283944d0651b
-SHA512: 53d75d2fb5ae3d244e8dda47c40255bd205c5608a9c9e8c03af01a515227c9ab662730d64b65ca118f391577bf8f88b238bd09bd8b1a2126c3a85fea1fb982b2
+Depends: php-common (>= 1:35), ucf, php7.4-common (= 1:7.4.33-44+php7.7~debian11.1), libc6 (>= 2.27), libzip4 (>= 1.3.2)
+Filename: releases/download/v7.4.33-7/php7.4-zip_7.4.33-44+php7.7.debian11.1_amd64.deb
+Size: 21224
+MD5sum: 803930a6bcb229a1da0e2c0c527b754c
+SHA1: c0e6143719fd19d3ebd485d8083ba86158c534a5
+SHA256: 89964b210eedc93a324d55bb4996c9fc1a0485de5655a0fc7eaa3d088e34cbe5
+SHA512: b80b8c2e6e57e0b30af59a0afacb3ae5f7c2d932d25af3b974168ea354b2784e612ce6d2580c77d336b9e9b4c540959ad97557f5bda5819e08f49de17d563a11
 Homepage: https://www.php.net/
 Description: Zip module for PHP
  This package provides the Zip module(s) for PHP.
@@ -1601,19 +1601,19 @@ Description: Zip module for PHP
 
 Package: php7.4
 Architecture: all
-Version: 1:7.4.33-43+php7.6~debian11.1
+Version: 1:7.4.33-44+php7.7~debian11.1
 Priority: optional
 Section: php
 Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>
-Installed-Size: 93
+Installed-Size: 94
 Provides: php
 Depends: libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common
-Filename: releases/download/v7.4.33-6/php7.4_7.4.33-43+php7.6.debian11.1_all.deb
-Size: 60792
-MD5sum: 44bcd4c14940c603780fe73295205a24
-SHA1: 00d307fa2c403bf55bb66b9089f1728412764078
-SHA256: 8d069e6a61747e52fc69f057bee593347d24d2aab8994b7448527cd9a46fb5f7
-SHA512: f1d6c8d29d68a43ae0cbd15199d7650bd71954bd9e98fdaa711e013a8a2d7747485a7adfb7d798a768cb42a6f133aede45e9c44943a4943595e95b656ba49934
+Filename: releases/download/v7.4.33-7/php7.4_7.4.33-44+php7.7.debian11.1_all.deb
+Size: 61064
+MD5sum: 6133489cf50fc297b4d8b04ff01d51db
+SHA1: c08f4d43f9202516a30606012e0a126e1a429f73
+SHA256: 1cb42fe75fa7992eb71b1a42370556582fabf3835c196306eb3895cbad93c176
+SHA512: b4722cad38f560cf16999255c9ece2317333783e6fa3252ef071edc939b527d3b687315120e4001b6123b54b6c04e5b62c22771379748562fb7b1826d88095f2
 Homepage: https://www.php.net/
 Description: server-side, HTML-embedded scripting language (metapackage)
  This package is a metapackage that, when installed, guarantees that you
